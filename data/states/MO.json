@@ -39,6 +39,12 @@
    "items": [
     "The amendment required automatic expungement of most nonviolent marijuana offenses that are now legal."
    ]
+  },
+  {
+   "title": "Hemp THC (delta-8)",
+   "items": [
+    "Since November 12, 2026, Missouri treats intoxicating hemp products such as delta-8 as marijuana, so only licensed dispensaries may sell them."
+   ]
   }
  ],
  "laws": [
@@ -81,7 +87,27 @@
   {
    "date": "2023-02-03",
    "title": "Recreational sales begin"
+  },
+  {
+   "date": "2026-11-12",
+   "title": "Intoxicating hemp moved into dispensaries",
+   "text": "Delta-8 and similar hemp THC products became regulated as marijuana and can only be sold by licensed dispensaries."
   }
  ],
- "outlook": "Because legalization is in the constitution, changing it requires another statewide vote."
+ "outlook": "Because legalization is in the constitution, changing it requires another statewide vote.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in Missouri? (Dec 9, 2026)",
+    "url": "https://settlementinsight.com/missouri-marijuana-laws",
+    "confirmed": "3 oz since Dec 8, 2022; patients 6 oz per 30 days; delta-8 treated as marijuana since Nov 12, 2026"
+   },
+   {
+    "name": "The Marijuana Herald – Missouri Marijuana Laws 2026",
+    "url": "https://themarijuanaherald.com/marijuana-laws-by-state/missouri/",
+    "confirmed": "6 flowering, 6 nonflowering, 6 clones with cultivation card"
+   }
+  ]
+ }
 }

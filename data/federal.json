@@ -110,5 +110,47 @@
    "text": "Congress did not include a delay in its December funding bills.",
    "type": "pending"
   }
+ ],
+ "rulings": [
+  {
+   "date": "2026-04-28",
+   "status": "in-effect",
+   "title": "State-licensed medical marijuana moved to Schedule III",
+   "text": "Marijuana sold under a qualifying state medical license, and FDA-approved cannabis drugs, are now in Schedule III instead of Schedule I. This is not legalization, and recreational marijuana is unchanged.",
+   "source": {
+    "name": "Federal Register, 91 FR 22714",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-28/html/2026-08178.htm"
+   }
+  },
+  {
+   "date": "2026-12-11",
+   "status": "in-effect",
+   "title": "Federal hemp THC limits take effect",
+   "text": "Starting December 11, 2026, hemp products are limited to 0.4 mg of total THC per container, which takes most delta-8, THCA and hemp THC drinks off non-dispensary shelves. Congress did not delay the change.",
+   "source": {
+    "name": "Congressional Research Service IF13136",
+    "url": "https://www.congress.gov/crs-product/IF13136"
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "status": "in-effect",
+   "title": "Synthetic cannabinoids removed from hemp",
+   "text": "Products with cannabinoids that the cannabis plant can't make naturally no longer count as legal hemp.",
+   "source": {
+    "name": "Congressional Research Service IF13136",
+    "url": "https://www.congress.gov/crs-product/IF13136"
+   }
+  },
+  {
+   "date": "2026-07",
+   "status": "pending",
+   "title": "DEA decision on moving all marijuana to Schedule III",
+   "text": "Hearings ended in July 2026. The judge's recommended decision, then a final DEA decision, are still to come. Until then, recreational marijuana stays in Schedule I.",
+   "source": {
+    "name": "DEA: Marijuana rescheduling actions",
+    "url": "https://www.dea.gov/marijuana-rescheduling"
+   }
+  }
  ]
 }

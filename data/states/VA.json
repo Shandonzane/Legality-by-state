@@ -9,7 +9,7 @@
  "glance": {
   "recreational": "Yes – age 21+ (stores open July 1, 2027)",
   "medical": "Yes",
-  "possession": "1 oz (rising to 2 oz under the 2026 law)",
+  "possession": "2 oz in public",
   "homeGrow": "4 plants per household",
   "purchase": "Medical dispensaries now; retail stores from July 1, 2027",
   "decriminalized": "N/A – legal"
@@ -18,7 +18,7 @@
   {
    "title": "How much you can have",
    "items": [
-    "Up to 1 ounce in public; more than 1 oz up to 1 pound is a civil fine. The 2026 law raises the limit to 2 ounces."
+    "Up to 2 ounces in public (raised from 1 ounce by the 2026 law). Larger amounts bring a civil fine, then misdemeanor and felony charges above 4 ounces and 1 pound."
    ]
   },
   {
@@ -90,5 +90,20 @@
    "type": "pending"
   }
  ],
- "outlook": "Watch for Cannabis Control Authority rules and the start of license applications in February 2027."
+ "outlook": "Watch for Cannabis Control Authority rules and the start of license applications in February 2027.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Code of Virginia §4.1-1100 (Virginia LIS, Nov 2026)",
+    "url": "https://law.lis.virginia.gov/vacode/4.1-1100/",
+    "confirmed": "adults 21+ may possess not more than two ounces in public (amended 2026 Sp. Sess. I c. 1)"
+   },
+   {
+    "name": "AP via ABC News – Virginia to allow retail marijuana sales beginning in 2027 (June 29, 2026)",
+    "url": "https://abcnews.com/US/wireStory/virginia-recreational-marijuana-sold-retail-stores-beginning-2027-134324816",
+    "confirmed": "retail sales July 1, 2027; license applications Feb 1; up to 350 shops"
+   }
+  ]
+ }
 }

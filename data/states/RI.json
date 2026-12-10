@@ -80,5 +80,20 @@
    "title": "Retail sales begin"
   }
  ],
- "outlook": "The new Cannabis Control Commission is issuing additional retail licenses."
+ "outlook": "The new Cannabis Control Commission is issuing additional retail licenses.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Rhode Island Department of Health – Cannabis Information for Adults",
+    "url": "https://health.ri.gov/cannabis-safety/information/cannabis-information-adults",
+    "confirmed": "1 oz on person, 10 oz at home; 3 mature + 3 immature plants"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Rhode Island?",
+    "url": "https://settlementinsight.com/rhode-island-marijuana-laws",
+    "confirmed": "Cannabis Act effective May 25, 2022; sales since Dec 1, 2022; over 10 oz at home is a misdemeanor"
+   }
+  ]
+ }
 }

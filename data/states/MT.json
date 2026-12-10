@@ -79,5 +79,20 @@
    "title": "Retail sales begin"
   }
  ],
- "outlook": "Lawmakers periodically revisit how tax revenue is spent and licensing limits."
+ "outlook": "Lawmakers periodically revisit how tax revenue is spent and licensing limits.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Elevated MT – Is Weed Legal in Montana? 2026",
+    "url": "https://www.elevatedmt.com/is-weed-legal-in-montana",
+    "confirmed": "1 oz (8 g concentrate, 800 mg edibles) under 16-12-106 MCA; 2 mature + 2 seedlings; 20% tax"
+   },
+   {
+    "name": "The Marijuana Herald – Montana Marijuana Laws 2026",
+    "url": "https://themarijuanaherald.com/marijuana-laws-by-state/montana/",
+    "confirmed": "I-190 (2020); sales since Jan 1, 2022"
+   }
+  ]
+ }
 }

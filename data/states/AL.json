@@ -96,5 +96,20 @@
    "text": "Patients could finally buy medical cannabis in Alabama, almost five years after the law passed."
   }
  ],
- "outlook": "More dispensaries are expected to open as licensees finish setup. Recreational legalization has no meaningful support in the Legislature."
+ "outlook": "More dispensaries are expected to open as licensees finish setup. Recreational legalization has no meaningful support in the Legislature.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Alabama Legal Hub – Is Weed Legal in Alabama?",
+    "url": "https://www.alabamalegalhub.com/is-weed-legal-in-alabama/",
+    "confirmed": "medical only; first dispensary June 2026; non-patient possession Class A misdemeanor (1 yr, $6,000)"
+   },
+   {
+    "name": "Lawful.com – Alabama Marijuana Laws (2026)",
+    "url": "https://lawful.com/articles/alabama-marijuana-laws",
+    "confirmed": "non-smokable forms only; dispensaries opened June 2026; repeat offenses felonies"
+   }
+  ]
+ }
 }

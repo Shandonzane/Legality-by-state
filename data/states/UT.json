@@ -68,5 +68,20 @@
    "text": "HB 389 shifts oversight of the medical cannabis program to the Department of Agriculture and Food."
   }
  ],
- "outlook": "Changes are usually small adjustments to the medical program."
+ "outlook": "Changes are usually small adjustments to the medical program.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Utah DHHS Center for Medical Cannabis – Patient Guide",
+    "url": "https://medicalcannabis.utah.gov/wp-content/uploads/Medical-Cannabis-Patient-Guide-1.pdf",
+    "confirmed": "30-day supply; cap 113 g flower and 20 g total THC in other forms"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Utah? (Dec 2026)",
+    "url": "https://settlementinsight.com/utah-marijuana-laws",
+    "confirmed": "non-patient possession class B misdemeanor (Utah Code 58-37-8); medical only"
+   }
+  ]
+ }
 }

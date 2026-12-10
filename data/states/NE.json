@@ -80,10 +80,30 @@
    "text": "Gov. Jim Pillen signed off on the commission's rules after the attorney general's review."
   },
   {
+   "date": "2026-09",
+   "title": "Nebraska Supreme Court upholds the medical initiatives",
+   "text": "The court rejected a lawsuit by a former state senator that sought to overturn Initiatives 437 and 438."
+  },
+  {
    "date": "2026-11",
    "title": "Rule amendments forwarded for approval",
    "type": "pending"
   }
  ],
- "outlook": "Licensing and the first harvests are expected before patients can buy products. Timing remains uncertain."
+ "outlook": "Licensing and the first harvests are expected before patients can buy products. Timing remains uncertain.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Mom Puffs – Nebraska Cannabis Laws 2026",
+    "url": "https://www.mompuffs.com/cannabis-laws/nebraska",
+    "confirmed": "patients 5 oz under Initiative 437; Supreme Court upheld initiatives Sept 2026; non-patients ≤1 oz $300 infraction"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Nebraska? (Dec 2026)",
+    "url": "https://settlementinsight.com/nebraska-marijuana-laws",
+    "confirmed": "no dispensary selling as of Dec 2026; over 1 lb felony"
+   }
+  ]
+ }
 }

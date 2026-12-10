@@ -18,7 +18,7 @@
   {
    "title": "How much you can have",
    "items": [
-    "Up to 2.5 ounces, of which no more than 5 grams can be concentrate."
+    "Up to 2.5 ounces in total. Concentrate is capped within that amount (5 grams in the possession section of the law; stores may sell up to 10 grams per purchase)."
    ]
   },
   {
@@ -81,5 +81,20 @@
    "text": "A petition to repeal legalization did not make the 2026 ballot."
   }
  ],
- "outlook": "Lawmakers continue to adjust testing and tracking rules for the medical program."
+ "outlook": "Lawmakers continue to adjust testing and tracking rules for the medical program.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Maine Revised Statutes, Title 28-B §1502 (Maine Legislature)",
+    "url": "https://legislature.maine.gov/statutes/28-B/title28-Bsec1502.html",
+    "confirmed": "6 mature plants, 12 immature, unlimited seedlings per adult (PL 2023 c. 220)"
+   },
+   {
+    "name": "Maine Revised Statutes, Title 28-B Chapter 3 (§1501)",
+    "url": "https://legislature.maine.gov/statutes/28-B/title28-Bch3.pdf",
+    "confirmed": "2.5 oz possession; stores may sell 2.5 oz including up to 10 g concentrate"
+   }
+  ]
+ }
 }

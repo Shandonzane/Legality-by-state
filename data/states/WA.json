@@ -79,5 +79,20 @@
    "title": "Medical market merged into recreational"
   }
  ],
- "outlook": "Home grow bills have been introduced repeatedly without passing."
+ "outlook": "Home grow bills have been introduced repeatedly without passing.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Permit by State – Washington Cannabis Laws (2026)",
+    "url": "https://permitbystate.com/cannabis-laws-washington",
+    "confirmed": "RCW 69.50.360: 1 oz, 7 g concentrate, 16 oz solid, 72 oz liquid; no recreational home grow"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Washington?",
+    "url": "https://settlementinsight.com/washington-marijuana-laws",
+    "confirmed": "I-502 approved Nov 6, 2012; medical patients may grow; public use illegal"
+   }
+  ]
+ }
 }

@@ -79,5 +79,20 @@
    "title": "Retail sales begin"
   }
  ],
- "outlook": "Regulators are focused on market oversight and enforcement against unlicensed growers."
+ "outlook": "Regulators are focused on market oversight and enforcement against unlicensed growers.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "NM Dept. of Health / Cannabis Control Division – adult-use comparison sheet",
+    "url": "https://www.nmhealth.org/publication/view/general/7462/",
+    "confirmed": "2 oz, 16 g extract, 800 mg in public; unlimited at home; 6 mature + 6 seedlings, max 12 mature per household"
+   },
+   {
+    "name": "UZIO – New Mexico Cannabis Laws",
+    "url": "https://www.uzio.com/new-mexico-cannabis-laws/",
+    "confirmed": "14% excise plus gross receipts; medical exempt"
+   }
+  ]
+ }
 }

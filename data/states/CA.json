@@ -108,5 +108,20 @@
    "text": "AB 2188 limited firing workers for off-duty cannabis use."
   }
  ],
- "outlook": "Ongoing issues include the large unlicensed market, taxes, and local bans that leave much of the state without stores."
+ "outlook": "Ongoing issues include the large unlicensed market, taxes, and local bans that leave much of the state without stores.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Shouse Law Group – California Marijuana Laws",
+    "url": "https://www.shouselaw.com/ca/defense/laws/marijuana/",
+    "confirmed": "28.5 g flower, 8 g concentrate, 6 plants; legal sales since Jan 1, 2018"
+   },
+   {
+    "name": "The Marijuana Herald – California Marijuana Laws 2026",
+    "url": "https://themarijuanaherald.com/marijuana-laws-by-state/california/",
+    "confirmed": "6 plants per residence; medical generally 8 oz"
+   }
+  ]
+ }
 }

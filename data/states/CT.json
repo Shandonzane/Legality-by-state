@@ -45,7 +45,7 @@
    "title": "2026 changes",
    "items": [
     "A 2026 law moved adult-use cannabis to a flat 10.75% retail tax and lets qualifying out-of-state patients join Connecticut's medical program.",
-    "Lawmakers briefly removed, then restored, the 35% THC limit on cannabis flower.",
+    "Lawmakers kept the 35% THC limit on cannabis flower but removed the potency cap on concentrates (effective October 1, 2026).",
     "New definitions starting December 1, 2026 treat many hemp-derived THC products as cannabis."
    ]
   }
@@ -99,5 +99,20 @@
    "text": "Public Acts 26-8 and 26-100 changed taxes, hemp rules and medical access."
   }
  ],
- "outlook": "The market is established; lawmakers continue adjusting potency rules and hemp regulation."
+ "outlook": "The market is established; lawmakers continue adjusting potency rules and hemp regulation.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Higher Collective – Connecticut Cannabis Laws in 2026",
+    "url": "https://highercollective.com/blog/ct-cannabis-laws-2026",
+    "confirmed": "1.5 oz in public, 5 oz locked; flat 10.75% tax from Oct 1, 2026; concentrate potency cap removed"
+   },
+   {
+    "name": "The Marijuana Herald – Connecticut Marijuana Laws 2026",
+    "url": "https://themarijuanaherald.com/marijuana-laws-by-state/connecticut/",
+    "confirmed": "3 mature + 3 immature plants per adult; sales since Jan 2023"
+   }
+  ]
+ }
 }

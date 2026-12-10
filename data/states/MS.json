@@ -74,5 +74,20 @@
    "title": "First dispensary sales"
   }
  ],
- "outlook": "The state has no working citizen initiative process right now, so further changes depend on the Legislature."
+ "outlook": "The state has no working citizen initiative process right now, so further changes depend on the Legislature.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Mississippi State Dept. of Health – Medical Cannabis Program patient rights toolkit (Aug 2026)",
+    "url": "https://www.mmcp.ms.gov/sites/default/files/2026/MMCP%20Tool%20Kit%20-%20August%202026/MSDH_Medical_Cannabis_Patient%27s%20Rights.pdf",
+    "confirmed": "up to 30 g is a civil offense; first offense $250; second offense $250 and 5–60 days jail"
+   },
+   {
+    "name": "The Marijuana Herald – Mississippi Marijuana Laws 2026",
+    "url": "https://themarijuanaherald.com/marijuana-laws-by-state/mississippi/",
+    "confirmed": "first offense ≤30 g fine $100–$250; medical dispensaries operating"
+   }
+  ]
+ }
 }

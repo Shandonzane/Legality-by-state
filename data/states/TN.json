@@ -74,5 +74,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Medical bills are filed most years but have not advanced."
+ "outlook": "Medical bills are filed most years but have not advanced.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Tennessee Lookout – Tennessee finalizes hemp rules banning the sale of THCA starting July 1",
+    "url": "https://tennesseelookout.com/2026/05/28/tennessee-finalizes-hemp-rules-banning-the-sale-of-thca-starting-july-1/",
+    "confirmed": "THCA sales banned July 1, 2026; TABC took over hemp regulation"
+   },
+   {
+    "name": "Cannabis Tennessee – TN law overview (T.C.A. 39-17-415/418)",
+    "url": "https://cannabistennessee.org/tn-law/overview",
+    "confirmed": "≤1/2 oz Class A misdemeanor (up to 11 months 29 days); cultivation felony; no medical program"
+   }
+  ]
+ }
 }

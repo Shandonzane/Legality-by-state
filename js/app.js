@@ -73,6 +73,42 @@
     return '<span class="badge badge-outline" title="Possessing a small amount is a civil fine, not a crime">Decriminalized</span>';
   }
 
+  // ---------- federal rulings box ----------
+  var federalPromise = null;
+  function loadFederal() {
+    if (!federalPromise) federalPromise = getJSON("data/federal.json").catch(function () { federalPromise = null; return null; });
+    return federalPromise;
+  }
+  function rulingStatus(r) {
+    var today = new Date().toISOString().slice(0, 10);
+    if (r.status === "pending") return { cls: "pending", label: "Pending" };
+    if (String(r.date).length >= 10 && r.date > today) return { cls: "upcoming", label: "Upcoming" };
+    return { cls: "in-effect", label: "In effect" };
+  }
+  function rulingsBox(f, compact) {
+    if (!f || !f.rulings) return "";
+    return '<section class="rulings' + (compact ? " compact" : "") + '" aria-label="Federal rulings">' +
+      '<div class="rulings-head"><h2>Federal rulings &amp; changes</h2>' +
+      '<a href="#/federal">How federal law works →</a></div>' +
+      (compact ? '<p class="small muted">These federal rules apply in every state, including this one.</p>' : "") +
+      '<ul>' + f.rulings.map(function (r) {
+        var st = rulingStatus(r);
+        return '<li><div class="ruling-top"><span class="chip chip-' + st.cls + '">' + esc(st.label) + "</span>" +
+          '<span class="ruling-date">' + esc(fmtDate(r.date)) + "</span></div>" +
+          "<h3>" + esc(r.title) + "</h3>" + (compact ? "" : "<p>" + esc(r.text) + "</p>") +
+          (r.source ? '<a class="small" href="' + esc(r.source.url) + '" target="_blank" rel="noopener">Source: ' + esc(r.source.name) + "</a>" : "") +
+          "</li>";
+      }).join("") + "</ul>" +
+      '<p class="small muted">Cannabis is still illegal on federal land and across state lines, even between two legal states. Last checked ' + esc(fmtDate(f.lastVerified)) + ".</p></section>";
+  }
+
+  function fillRulings(compact) {
+    loadFederal().then(function (f) {
+      var slot = document.getElementById("rulings-slot");
+      if (slot && f) slot.innerHTML = rulingsBox(f, compact);
+    });
+  }
+
   // ---------- data ----------
   function loadIndex() {
     if (state.index) return Promise.resolve(state.index);
@@ -147,6 +183,7 @@
           '<div id="map" class="map-wrap" aria-label="Map of the United States"></div>' +
           '<div id="tooltip" class="tooltip" role="status" hidden></div>' +
         '</section>' +
+        '<div id="rulings-slot"></div>' +
         '<section class="list-card">' +
           '<div class="list-head"><h2>All states</h2>' +
           '<input id="search" type="search" placeholder="Search states…" aria-label="Search states" value="' + esc(state.search) + '"></div>' +
@@ -173,6 +210,7 @@
 
       drawMap();
       drawList();
+      fillRulings(false);
     }).catch(fail);
   }
 
@@ -305,8 +343,14 @@
           }).join("") +
           (s.agency ? '<li><a href="' + esc(s.agency.url) + '" target="_blank" rel="noopener">' + esc(s.agency.name) + '</a><span class="citation">State agency that runs the program</span></li>' : "") +
         "</ul></section>" +
-        '<aside class="fed-note"><strong>Federal law still applies.</strong> Even where a state allows cannabis, it is illegal on federal land and to carry across state lines. ' +
-        '<a href="#/federal">How federal law works →</a></aside>';
+        (s.verification && s.verification.sources && s.verification.sources.length ?
+          '<section class="sources checks"><h3>Independently cross-checked</h3><p class="small muted">On ' + esc(fmtDate(s.verification.date)) +
+          ", this page was compared against these additional sources:</p><ul>" +
+          s.verification.sources.map(function (v) {
+            return '<li><a href="' + esc(v.url) + '" target="_blank" rel="noopener">' + esc(v.name) + "</a>" +
+              (v.confirmed ? '<span class="muted small">Confirmed: ' + esc(v.confirmed) + "</span>" : "") + "</li>";
+          }).join("") + "</ul></section>" : "") +
+        '<div id="rulings-slot"></div>';
 
       var historyTab =
         '<ol class="timeline">' + (s.history || []).map(function (h) {
@@ -330,6 +374,7 @@
           "</div>" +
           '<div class="tab-panel" role="tabpanel">' + (tab === "history" ? historyTab : lawsTab) + "</div>" +
         "</article>" + neighborsNav(code);
+      fillRulings(true);
     }).catch(fail);
   }
 
@@ -343,11 +388,13 @@
   // ---------- federal ----------
   function renderFederal() {
     document.title = "Federal Cannabis Law – Cannabis Laws by State";
-    getJSON("data/federal.json").then(function (f) {
+    loadFederal().then(function (f) {
+      if (!f) throw new Error("Could not load federal law data.");
       app.innerHTML = '<a class="back" href="#/">← Back to map</a><article class="state-page">' +
         '<header class="state-head" style="--c:#555"><div><p class="eyebrow">United States</p><h1>Federal law</h1></div></header>' +
         '<p class="summary">' + esc(f.summary) + "</p>" +
         '<p class="verified">Last checked: ' + esc(fmtDate(f.lastVerified)) + "</p>" +
+        rulingsBox(f, false).replace('<a href="#/federal">How federal law works →</a>', "") +
         (f.sections || []).map(function (sec) {
           return '<section class="rule"><h3>' + esc(sec.title) + "</h3><ul>" + sec.items.map(function (it) { return "<li>" + esc(it) + "</li>"; }).join("") + "</ul></section>";
         }).join("") +

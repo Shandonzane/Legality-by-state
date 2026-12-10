@@ -91,5 +91,20 @@
    "text": "Question 8, which sought to repeal adult-use sales, failed with about 76% voting no."
   }
  ],
- "outlook": "The vote settles legalization for now; debate continues over Cannabis Control Commission governance."
+ "outlook": "The vote settles legalization for now; debate continues over Cannabis Control Commission governance.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "All About Lawyer – Massachusetts Question 8 results (2026)",
+    "url": "https://allaboutlawyer.com/massachusetts-marijuana-law-question-8-2026/",
+    "confirmed": "Chapter 65 of the Acts of 2026 (Apr 19) doubled limit to 2 oz; 10 oz home; 6 plants/12 household; Question 8 did not end sales"
+   },
+   {
+    "name": "CannaBase – Massachusetts (Oct 2026)",
+    "url": "https://canna-base.ai/massachusetts/",
+    "confirmed": "2 oz public / 10 oz home since April 2026; 6 plants, 12 per household"
+   }
+  ]
+ }
 }

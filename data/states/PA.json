@@ -75,5 +75,20 @@
    "type": "pending"
   }
  ],
- "outlook": "With both chambers and the governor now aligned, many observers see 2027 as Pennsylvania's best chance yet."
+ "outlook": "With both chambers and the governor now aligned, many observers see 2027 as Pennsylvania's best chance yet.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Spotlight PA – Where Shapiro and Garrity stand on marijuana (2026)",
+    "url": "https://www.spotlightpa.org/news/2026/07/josh-shapiro-stacy-garrity-legal-medical-marijuana-hemp-elections/",
+    "confirmed": "≤30 g misdemeanor, up to 30 days and $500; more is up to 1 year and $5,000"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Pennsylvania? (Dec 9, 2026)",
+    "url": "https://settlementinsight.com/pennsylvania-marijuana-laws",
+    "confirmed": "medical only; House bill passed by one vote May 2025, stalled in Senate; no home grow"
+   }
+  ]
+ }
 }

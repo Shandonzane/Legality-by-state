@@ -70,3 +70,10 @@ A GitHub Action runs the same validation on every push and pull request.
 ## Sources and accuracy
 
 Content was compiled in December 2026 from state legislature websites, state regulatory agencies, and reporting on 2025–2026 legislative sessions and the November 2026 election. Some statute links point to a state's code search page because that state doesn't offer stable links to individual sections; the citation tells you exactly what to look up. Corrections are welcome as issues or pull requests.
+
+Fact-check logs:
+
+- [FACT-CHECK.md](FACT-CHECK.md): second pass, with corrections from new sources.
+- [FACT-CHECK-3.md](FACT-CHECK-3.md): third pass. Each state was checked against two more independent sources, which are also listed on that state's page under "Independently cross-checked."
+
+The home page and every state page also show a **Federal rulings** box. It tracks federal changes that are in effect, coming up, or still pending, such as the April 2026 move of state-licensed medical marijuana to Schedule III and the December 11, 2026 hemp THC limits.

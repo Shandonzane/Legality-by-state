@@ -52,5 +52,20 @@
    "type": "setback"
   }
  ],
- "outlook": "No major reform is expected soon."
+ "outlook": "No major reform is expected soon.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "All About Lawyer – Is Weed Legal in Wyoming? (2026)",
+    "url": "https://allaboutlawyer.com/is-weed-legal-in-wyoming/",
+    "confirmed": "≤3 oz misdemeanor (12 months, $1,000) under 35-7-1031; >3 oz felony; delta-8/THCA banned since July 2024, ban upheld by 10th Circuit Oct 2025"
+   },
+   {
+    "name": "Cannabis Regulations AI – Is Delta-9 Legal in Wyoming? (Oct 16, 2026)",
+    "url": "https://www.cannabisregulations.ai/state-legality/wyoming-delta-9",
+    "confirmed": "W.S. 35-7-1031(c) penalties; hemp capped at 0.3% total THC (SF 32)"
+   }
+  ]
+ }
 }

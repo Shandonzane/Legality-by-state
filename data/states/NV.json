@@ -79,5 +79,20 @@
    "text": "SB 277 raised limits to 2.5 oz and 1/4 oz of concentrate starting January 1, 2024."
   }
  ],
- "outlook": "Lounge licensing is expanding."
+ "outlook": "Lounge licensing is expanding.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Nevada Cannabis Compliance Board – Laws & Regulations",
+    "url": "https://ccb.nv.gov/laws-regulations/",
+    "confirmed": "2.5 oz; 1/4 oz concentrate; home grow only if no store within 25 miles"
+   },
+   {
+    "name": "702 Defense – Nevada Marijuana Laws (2026)",
+    "url": "https://702defense.com/laws/marijuana/",
+    "confirmed": "NRS 678D.200 limits; public use misdemeanor up to $600"
+   }
+  ]
+ }
 }

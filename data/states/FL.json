@@ -88,5 +88,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Supporters may try again for a future ballot. The 60% threshold makes passage difficult."
+ "outlook": "Supporters may try again for a future ballot. The 60% threshold makes passage difficult.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Cannigma – Is Weed Legal in Florida? (updated Nov 20, 2026)",
+    "url": "https://cannigma.com/us-regulation/florida/",
+    "confirmed": "20 g or less first-degree misdemeanor (1 yr, $1,000); over 20 g third-degree felony"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Florida? (Dec 2026)",
+    "url": "https://settlementinsight.com/florida-marijuana-laws",
+    "confirmed": "medical only; 2026 ballot push failed"
+   }
+  ]
+ }
 }

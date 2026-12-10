@@ -75,5 +75,20 @@
    "type": "pending"
   }
  ],
- "outlook": "Medical cannabis is the most likely next step; it has passed the Senate before but stalled in the House."
+ "outlook": "Medical cannabis is the most likely next step; it has passed the Senate before but stalled in the House.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in North Carolina? (Dec 2026)",
+    "url": "https://settlementinsight.com/north-carolina-marijuana-laws",
+    "confirmed": "≤1/2 oz Class 3 misdemeanor, jail suspended (G.S. 90-95(d)(4)); >1.5 oz Class I felony; no medical program"
+   },
+   {
+    "name": "THC City Guides – North Carolina weed laws and the Cherokee dispensary",
+    "url": "https://thccityguides.com/states/north-carolina/",
+    "confirmed": "Great Smoky Cannabis Co. on Qualla Boundary sells to 21+; HB 1011 stalled in House Rules"
+   }
+  ]
+ }
 }

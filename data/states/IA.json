@@ -75,5 +75,20 @@
    "type": "pending"
   }
  ],
- "outlook": "With a new governor in 2027, expansion or legalization bills may get more attention, depending on the Legislature."
+ "outlook": "With a new governor in 2027, expansion or legalization bills may get more attention, depending on the Legislature.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "CertaMD – Cannabis Laws in Iowa (2026)",
+    "url": "https://certamd.com/cannabis-laws-in-iowa/",
+    "confirmed": "4.5 g THC per 90 days; waiver for terminal or insufficient cases; no recreational"
+   },
+   {
+    "name": "Cannabis Market Cap – Iowa possession limits",
+    "url": "https://cannabismarketcap.io/possession-limits/iowa",
+    "confirmed": "no smokable flower; first offense serious misdemeanor up to 6 months"
+   }
+  ]
+ }
 }

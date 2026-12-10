@@ -61,5 +61,20 @@
    "title": "First dispensary sales"
   }
  ],
- "outlook": "Recreational bills have been filed but have not advanced."
+ "outlook": "Recreational bills have been filed but have not advanced.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Cannabis West Virginia – W. Va. Code §60A-4-401(c) penalties",
+    "url": "https://cannabiswestvirginia.org/wv-law/possession-penalties",
+    "confirmed": "possession without card misdemeanor, 90 days–6 months and up to $1,000; conditional discharge for first offense under 15 g"
+   },
+   {
+    "name": "The Marijuana Herald – West Virginia Marijuana Laws 2026",
+    "url": "https://themarijuanaherald.com/marijuana-laws-by-state/west-virginia/",
+    "confirmed": "patients up to 6 oz flower or 60 g concentrate per rolling 30 days; dry leaf for vaporizing"
+   }
+  ]
+ }
 }

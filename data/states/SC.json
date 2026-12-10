@@ -59,5 +59,20 @@
    "type": "setback"
   }
  ],
- "outlook": "A comprehensive medical bill remains possible; the House has been the obstacle."
+ "outlook": "A comprehensive medical bill remains possible; the House has been the obstacle.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Mom Puffs – South Carolina Cannabis Laws 2026",
+    "url": "https://www.mompuffs.com/cannabis-laws/south-carolina",
+    "confirmed": "1 oz or less first offense misdemeanor, up to 30 days and $200; medical bill died in 2026; CBD-only law"
+   },
+   {
+    "name": "MyCannabis – Is CBD Legal in South Carolina? (2026)",
+    "url": "https://www.mycannabis.com/is-cbd-legal-in-south-carolina/",
+    "confirmed": "Section 44-53-370(d)(4): up to 30 days or $100–$200 fine; Julians Law epilepsy exception"
+   }
+  ]
+ }
 }

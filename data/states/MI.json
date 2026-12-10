@@ -80,5 +80,20 @@
    "title": "Clean Slate automatic expungements begin"
   }
  ],
- "outlook": "A 24% wholesale tax took effect January 1, 2026 and is being challenged in court. Bills to raise home possession limits are pending."
+ "outlook": "A 24% wholesale tax took effect January 1, 2026 and is being challenged in court. Bills to raise home possession limits are pending.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Michigan Cannabis Regulatory Agency – MRTMA page",
+    "url": "https://www.michigan.gov/cra/sections/adult-use/michigan-regulation-and-taxation-of-marihuana-act",
+    "confirmed": "2.5 oz possession; up to 12 plants in a home"
+   },
+   {
+    "name": "Flowhub – Michigan Marijuana Laws 2026",
+    "url": "https://www.flowhub.com/michigan-cannabis-laws",
+    "confirmed": "24% wholesale tax since Jan 1, 2026; 10% excise; 15 g concentrate"
+   }
+  ]
+ }
 }

@@ -68,5 +68,20 @@
    "title": "Early sales through medical dispensaries"
   }
  ],
- "outlook": "Oversupply and low prices remain key industry issues."
+ "outlook": "Oversupply and low prices remain key industry issues.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Respect My Region – Oregon Cannabis Laws 2026",
+    "url": "https://respectmyregion.com/oregon-cannabis-laws/",
+    "confirmed": "2 oz public (since Dec 2021), 8 oz home, 4 plants per household; patients 24 oz"
+   },
+   {
+    "name": "Responsible Cannabis Use – Oregon",
+    "url": "https://responsiblecannabisuse.com/states/oregon/",
+    "confirmed": "16 oz solids, 72 oz liquids, 1 oz extract; 4 plants per household"
+   }
+  ]
+ }
 }

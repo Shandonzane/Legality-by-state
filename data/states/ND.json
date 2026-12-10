@@ -80,5 +80,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Supporters may try another initiative, but voters have rejected three attempts."
+ "outlook": "Supporters may try another initiative, but voters have rejected three attempts.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Justia – Cannabis Laws: 50-State Survey (North Dakota)",
+    "url": "https://www.justia.com/cannabis-law/cannabis-laws-50-state-survey/",
+    "confirmed": "patients possess 3 oz, buy 2.5 oz per 30 days; enhanced 7.5 oz; under 1/2 oz infraction"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in North Dakota? (Dec 2026)",
+    "url": "https://settlementinsight.com/north-dakota-marijuana-laws",
+    "confirmed": "under 1/2 oz infraction up to $1,000; third in a year class B misdemeanor; Measure 5 failed 2024"
+   }
+  ]
+ }
 }

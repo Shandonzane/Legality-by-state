@@ -92,5 +92,20 @@
    "text": "Gov. Phil Scott signed S.278, raising the limit to 2 ounces and allowing cannabis events."
   }
  ],
- "outlook": "The Cannabis Control Board continues to refine licensing."
+ "outlook": "The Cannabis Control Board continues to refine licensing.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Vermont Legislature – S.278 (2026) as passed",
+    "url": "http://legislature.vermont.gov/Documents/2026/Docs/BILLS/S-0278/S-0278%20As%20Passed%20by%20the%20Senate%20Unofficial.pdf",
+    "confirmed": "raises limit from 1 oz to 2 oz and 5 g to 10 g hash; 2 mature / 4 immature plants unchanged"
+   },
+   {
+    "name": "CannaBase – Vermont (Oct 2026)",
+    "url": "https://canna-base.ai/vermont/",
+    "confirmed": "S.278 signed June 18, 2026, effective July 1, 2026"
+   }
+  ]
+ }
 }

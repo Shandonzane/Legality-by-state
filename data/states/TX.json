@@ -20,7 +20,7 @@
    "items": [
     "Doctors registered with the state can prescribe low-THC cannabis for epilepsy, seizure disorders, MS, spasticity, ALS, autism, cancer, PTSD and incurable neurodegenerative diseases. Since September 1, 2025 (HB 46), chronic pain lasting over 90 days, traumatic brain injury, Crohn's disease, terminal illness and hospice care also qualify.",
     "HB 46 replaced the old 1%-by-weight THC limit with a cap of 10 mg THC per dose and about 1 gram per package, and allowed vaporized/inhaled products.",
-    "Up to 15 dispensing organizations can be licensed, with satellite locations. Smoking flower is not allowed."
+    "Up to 15 dispensing organizations can be licensed. Three were operating in 2026; the 12 new licensees chosen by April 2026 were still awaiting final approval to dispense. Smoking flower is not allowed."
    ]
   },
   {
@@ -88,5 +88,20 @@
    "type": "pending"
   }
  ],
- "outlook": "New statewide leadership takes office in January 2027, and the 2027 session will likely revisit hemp rules and medical expansion."
+ "outlook": "New statewide leadership takes office in January 2027, and the 2027 session will likely revisit hemp rules and medical expansion.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "McCarty-Larson – Marijuana Possession in Texas (2026)",
+    "url": "https://www.mccartylarson.com/marijuana-possession-in-texas/",
+    "confirmed": "≤2 oz Class B misdemeanor (180 days, $2,000); HB 46 signed June 2025, effective Sept 2025"
+   },
+   {
+    "name": "Miracle Leaf – Medical marijuana dispensaries in Texas (TCUP)",
+    "url": "https://mymiracleleaf.com/blog/medical-marijuana-dispensaries-in-texas/",
+    "confirmed": "3 active dispensing orgs; 12 more selected by April 2026 but still conditional"
+   }
+  ]
+ }
 }

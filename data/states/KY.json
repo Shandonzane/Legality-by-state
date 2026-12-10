@@ -69,10 +69,25 @@
    "title": "Program takes effect"
   },
   {
-   "date": "2026-05",
+   "date": "2026-08",
    "title": "Dispensaries expand",
-   "text": "About a dozen dispensaries were open by spring 2026, with more licensed."
+   "text": "By late August 2026, roughly 16 to 24 of the 48 licensed dispensaries were open (counts vary by source), serving about 24,000 registered patients."
   }
  ],
- "outlook": "Dispensaries will keep opening. Recreational and decriminalization bills have not advanced."
+ "outlook": "Dispensaries will keep opening. Recreational and decriminalization bills have not advanced.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in Kentucky?",
+    "url": "https://settlementinsight.com/kentucky-marijuana-laws",
+    "confirmed": "program since Jan 1, 2025; 30-day home, 10-day carry; non-patient possession Class B misdemeanor, 45 days max"
+   },
+   {
+    "name": "CannaBase – Kentucky (Oct 2026)",
+    "url": "https://canna-base.ai/kentucky/",
+    "confirmed": "24 of 48 licensed dispensaries open by Aug 28, 2026; ~24,000 patients"
+   }
+  ]
+ }
 }

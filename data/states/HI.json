@@ -18,7 +18,7 @@
   {
    "title": "Medical program",
    "items": [
-    "Patients with a qualifying condition and a provider's certification can register with the Department of Health.",
+    "Since 2025, a physician or advanced practice nurse can certify a patient for any condition they believe cannabis may help; patients then register with the Department of Health.",
     "Patients can buy up to 4 ounces in 15 days and 8 ounces in 30 days, possess up to 4 ounces, or grow up to 10 plants (any stage) at a registered site.",
     "Visitors with a medical card from another state can apply for a Hawaii out-of-state patient card."
    ]
@@ -27,7 +27,7 @@
    "title": "Penalties for non-patients",
    "items": [
     "3 grams or less: civil violation with a $130 fine.",
-    "More than 3 grams: petty misdemeanor or higher, with possible jail time."
+    "More than 3 grams up to 1 ounce: petty misdemeanor (up to 30 days in jail). Larger amounts are misdemeanors or felonies."
    ]
   }
  ],
@@ -82,5 +82,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Legalization bills keep being introduced. Advocates hope new legislators elected in 2026 change the outcome."
+ "outlook": "Legalization bills keep being introduced. Advocates hope new legislators elected in 2026 change the outcome.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in Hawaii? (Dec 9, 2026)",
+    "url": "https://settlementinsight.com/hawaii-marijuana-laws",
+    "confirmed": "3 g or less = $130 violation (HRS 712-1249); patients 4 oz, 10 plants"
+   },
+   {
+    "name": "Marijuana and the Law – Hawaii Marijuana Laws 2026",
+    "url": "https://marijuanaandthelaw.com/state-laws/hawaii/",
+    "confirmed": "decriminalized 3 g; medical since 2000; qualifying-condition list replaced by provider discretion in 2025"
+   }
+  ]
+ }
 }

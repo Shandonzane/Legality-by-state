@@ -75,5 +75,20 @@
    "type": "setback"
   }
  ],
- "outlook": "The House has passed legalization many times. Passage depends on the Senate and governor."
+ "outlook": "The House has passed legalization many times. Passage depends on the Senate and governor.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in New Hampshire? (Dec 2026)",
+    "url": "https://settlementinsight.com/new-hampshire-marijuana-laws",
+    "confirmed": "3/4 oz or less $100 violation for first/second offense (RSA 318-B:2-c); HB 186 died in Senate 2026; no home grow"
+   },
+   {
+    "name": "Cannabis NH – Possession & Penalties (RSA 318-B)",
+    "url": "https://cannabisnh.org/nh-law/possession-penalties",
+    "confirmed": "decriminalized since 2017; third offense escalates; sales felony"
+   }
+  ]
+ }
 }

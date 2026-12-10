@@ -31,7 +31,8 @@
   {
    "title": "Where you can use it",
    "items": [
-    "Private property only. Using cannabis in public or in a moving vehicle is still a criminal offense (misdemeanor)."
+    "Private property only. Using cannabis in public or in a moving vehicle is still a misdemeanor, punishable by a fine of up to $200 and up to 5 days in jail.",
+    "A 2026 bill would reduce public use to a civil fine, but it had not become law."
    ]
   },
   {
@@ -94,5 +95,20 @@
    "text": "Allows terminally ill patients to use medical cannabis in health care facilities (effective 2027)."
   }
  ],
- "outlook": "New retail licenses continue to open; home growing remains a top advocate request."
+ "outlook": "New retail licenses continue to open; home growing remains a top advocate request.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Marijuana Index – Is Weed Legal in Delaware? 2026",
+    "url": "https://marijuanaindex.com/articles/cannabis-legalization-in-delaware/",
+    "confirmed": "1 oz / 12 g / 750 mg; public use unclassified misdemeanor, max $200 fine and 5 days; no home grow"
+   },
+   {
+    "name": "Delaware General Assembly – HB 1 (2023) bill text",
+    "url": "https://legis.delaware.gov/json/BillDetail/GetHtmlDocument?fileAttachmentId=49303",
+    "confirmed": "public use of an ounce or less: fine up to $200 or up to 5 days"
+   }
+  ]
+ }
 }

@@ -85,5 +85,20 @@
    "text": "Vape products and flower for vaporizing became available at dispensaries and approved pharmacies the same day."
   }
  ],
- "outlook": "More dispensary licenses open as patient enrollment grows. The governor has said he does not support recreational legalization."
+ "outlook": "More dispensary licenses open as patient enrollment grows. The governor has said he does not support recreational legalization.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "11Alive – July 1 changes to Georgia medical cannabis law",
+    "url": "https://www.11alive.com/article/news/health/medical-cannabis-law-changes-in-georgia-july-1-sb-220/85-6fb8d915-24c9-4275-bd1c-c2c7cd1c47a8",
+    "confirmed": "possession limit changed to 12,000 mg THC under SB 220"
+   },
+   {
+    "name": "Settlement Insight – Is Weed Legal in Georgia? (Dec 2026)",
+    "url": "https://settlementinsight.com/georgia-marijuana-laws",
+    "confirmed": "1 oz or less misdemeanor (12 months, $1,000); more is felony; 12,000 mg patient limit since July 1, 2026"
+   }
+  ]
+ }
 }

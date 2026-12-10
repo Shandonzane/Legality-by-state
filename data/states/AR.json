@@ -78,5 +78,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Advocates may try again for medical expansion or adult use through future ballot initiatives."
+ "outlook": "Advocates may try again for medical expansion or adult use through future ballot initiatives.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in Arkansas? (Dec 9, 2026)",
+    "url": "https://settlementinsight.com/arkansas-marijuana-laws",
+    "confirmed": "medical only; 2.5 oz per 14 days; under 4 oz without card is Class A misdemeanor"
+   },
+   {
+    "name": "MMJ.com – Arkansas Marijuana Laws 2026",
+    "url": "https://www.mmj.com/arkansas-medical-marijuana-card/laws/",
+    "confirmed": "<4 oz Class A misdemeanor (1 yr, $2,500); larger amounts felonies"
+   }
+  ]
+ }
 }

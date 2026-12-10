@@ -70,5 +70,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Lawmakers are focused on tightening oversight of the large medical market."
+ "outlook": "Lawmakers are focused on tightening oversight of the large medical market.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Oklahoma Legislature – Enrolled SB 1039 (2025-26)",
+    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20ENR/SB/SB1039%20ENR.PDF",
+    "confirmed": "patients: 3 oz on person, 6 mature + 6 seedlings, 1 oz concentrate, 72 oz edibles, 8 oz at home"
+   },
+   {
+    "name": "Oklahoma Legislature – SB 1039 engrossed House amendment (63 O.S. 420(B))",
+    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20AMENDMENTS/Amendment%20and%20Engr/SB1039%20HASB%20AND%20ENGR.PDF",
+    "confirmed": "up to 1.5 oz without license but stating a medical condition: misdemeanor, fine up to $400, no jail"
+   }
+  ]
+ }
 }

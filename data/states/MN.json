@@ -91,5 +91,20 @@
    "text": "Merges the medical and adult-use supply chains and creates a new license type starting January 1, 2027."
   }
  ],
- "outlook": "The Office of Cannabis Management continues licensing; Minnesota regulates hemp THC products under its own state framework."
+ "outlook": "The Office of Cannabis Management continues licensing; Minnesota regulates hemp THC products under its own state framework.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "Settlement Insight – Is Weed Legal in Minnesota?",
+    "url": "https://settlementinsight.com/minnesota-marijuana-laws",
+    "confirmed": "2 oz public, 2 lb home, 8 g concentrate, 800 mg; 8 plants (4 flowering) under ch. 342"
+   },
+   {
+    "name": "MN Cannabis Hub – Is Weed Legal in Minnesota? (reviewed Sep 26, 2026)",
+    "url": "https://mncannabishub.com/legal",
+    "confirmed": "legal since Aug 1, 2023; 274+ licensed dispensaries"
+   }
+  ]
+ }
 }

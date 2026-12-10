@@ -61,5 +61,20 @@
    "type": "setback"
   }
  ],
- "outlook": "Federal rescheduling of medical cannabis has renewed calls for a medical program, but legislative leaders have been reluctant."
+ "outlook": "Federal rescheduling of medical cannabis has renewed calls for a medical program, but legislative leaders have been reluctant.",
+ "verification": {
+  "date": "2026-12-10",
+  "sources": [
+   {
+    "name": "mmjnow – Indiana cannabis laws",
+    "url": "https://mmjnow.com/states/indiana",
+    "confirmed": "no medical program; first-offense possession Class B misdemeanor (180 days, $1,000)"
+   },
+   {
+    "name": "CannaBase – Indiana (Oct 2026)",
+    "url": "https://canna-base.ai/indiana/",
+    "confirmed": "2026 session ended without medical, decriminalization or legalization bill"
+   }
+  ]
+ }
 }
