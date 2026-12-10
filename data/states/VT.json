@@ -107,5 +107,16 @@
     "confirmed": "S.278 signed June 18, 2026, effective July 1, 2026"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 10 grams of hash or concentrate (raised from 5 grams on July 1, 2026).",
+  "hemp": {
+   "status": "licensed",
+   "text": "Intoxicating hemp, including converted delta-8, may be sold only as registered, taxed cannabis."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

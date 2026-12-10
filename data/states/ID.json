@@ -86,5 +86,16 @@
     "confirmed": "voters rejected HJR 4 on Nov 3, 2026"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Any THC, including concentrates, is illegal. Larger amounts are felonies.",
+  "hemp": {
+   "status": "unclear",
+   "text": "Hemp must stay under 0.3% total THC including isomers; the state says retail products must be zero THC."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

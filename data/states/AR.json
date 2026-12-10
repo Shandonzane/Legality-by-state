@@ -93,5 +93,16 @@
     "confirmed": "<4 oz Class A misdemeanor (1 yr, $2,500); larger amounts felonies"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates and vape cartridges within the 2.5-ounce-per-14-days limit. Without a card, concentrates are illegal.",
+  "hemp": {
+   "status": "banned",
+   "text": "Delta-8 and hemp converted into THC are in Schedule VI (Act 629 of 2023)."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

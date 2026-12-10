@@ -97,5 +97,16 @@
     "confirmed": "decriminalized 3 g; medical since 2000; qualifying-condition list replaced by provider discretion in 2025"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates within the 4-ounce limit. Without a card, concentrate is a crime even in amounts under the 3-gram fine-only threshold for flower.",
+  "hemp": {
+   "status": "banned",
+   "text": "State rule bars selling cannabinoids artificially converted from CBD, such as delta-8."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -83,5 +83,16 @@
     "confirmed": "non-patient possession class B misdemeanor (Utah Code 58-37-8); medical only"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can have up to 20 grams of total THC in non-flower products (on top of the 113-gram flower cap).",
+  "hemp": {
+   "status": "regulated",
+   "text": "Delta-8 is allowed only within serving, package and percentage limits; chemical conversion is treated as adulteration."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

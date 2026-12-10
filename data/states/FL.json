@@ -103,5 +103,16 @@
     "confirmed": "medical only; 2026 ballot push failed"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates and vapes within their 70-day supply. Without a card, concentrates are a felony in any amount (the 20-gram misdemeanor line applies only to flower).",
+  "hemp": {
+   "status": "regulated",
+   "text": "Hemp THC products need lab certificates and may be sold only to adults 21+ (Fla. Stat. 581.217)."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

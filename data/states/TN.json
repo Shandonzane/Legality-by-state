@@ -89,5 +89,16 @@
     "confirmed": "≤1/2 oz Class A misdemeanor (up to 11 months 29 days); cultivation felony; no medical program"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Concentrates are weighed on a separate, stricter scale than flower.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Since July 1, 2026, products over 0.3% total THC (including THCA flower) are banned; others need a license, 21+, max 300 mg per package."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

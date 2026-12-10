@@ -103,5 +103,16 @@
     "confirmed": "3 active dispensing orgs; 12 more selected by April 2026 but still conditional"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "THC concentrates (vape oil, wax, most edibles) are a felony at any amount — less than 1 gram is a state jail felony (180 days to 2 years). Medical patients get low-THC products capped at 10 mg per dose.",
+  "hemp": {
+   "status": "banned",
+   "text": "State health officials list delta-8 and THCA flower as controlled since July 31, 2026; THC vapes have been banned from sale since September 2025."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

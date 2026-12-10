@@ -85,5 +85,16 @@
     "confirmed": "up to 1.5 oz without license but stating a medical condition: misdemeanor, fine up to $400, no jail"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can possess up to 1 ounce of concentrate and 72 ounces of edibles.",
+  "hemp": {
+   "status": "banned",
+   "text": "Since November 1, 2026 (SB 1257), THC made from hemp is Schedule I; enforcement against shops is still unclear."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

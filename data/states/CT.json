@@ -114,5 +114,16 @@
     "confirmed": "3 mature + 3 immature plants per adult; sales since Jan 2023"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "5 grams of concentrate counts as 1 ounce, so the 1.5-ounce public limit equals 7.5 grams of concentrate. Since October 1, 2026, there is no potency cap on concentrates.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Delta-8 counts toward total THC. Low-dose hemp products (0.5–5 mg) sell to adults 21+ through registered sellers."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

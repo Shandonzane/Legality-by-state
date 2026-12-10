@@ -123,5 +123,16 @@
     "confirmed": "6 plants per residence; medical generally 8 oz"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 8 grams of concentrate, in addition to 28.5 grams of flower.",
+  "hemp": {
+   "status": "banned",
+   "text": "Converting CBD into THC is treated as making a synthetic cannabinoid. Stricter hemp food and drink rules started in 2026 (AB 8)."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -109,5 +109,16 @@
     "confirmed": "SB 56 kept 6 plants per adult, 12 per household; 2.5 oz + 15,000 mg daily purchase"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 15 grams of extract, and only if it came from an Ohio dispensary or your own Ohio home grow.",
+  "hemp": {
+   "status": "licensed",
+   "text": "Since March 2026 (SB 56) intoxicating hemp products are treated as marijuana and sold only in licensed dispensaries."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

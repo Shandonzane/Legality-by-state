@@ -33,7 +33,16 @@ for (const file of readdirSync(dir).filter((f) => f.endsWith(".json")).sort()) {
   (s.sections || []).forEach((sec, i) => {
     if (!sec.title || !Array.isArray(sec.items) || !sec.items.length) where(`sections[${i}] needs a title and items`);
   });
-  states.push({ code: s.code, name: s.name, status: s.status, decriminalized: s.decriminalized, headline: s.headline, lastVerified: s.lastVerified });
+  const HEMP = ["banned", "licensed", "regulated", "unclear", "none"];
+  if (s.thc) {
+    if (!s.thc.concentrates) where(`"thc.concentrates" is required when "thc" is present`);
+    if (!s.thc.hemp || !HEMP.includes(s.thc.hemp.status)) where(`"thc.hemp.status" must be one of ${HEMP.join(", ")}`);
+  }
+  const year = String(s.lastVerified || "").slice(0, 4);
+  const recent = (s.history || []).filter((h) => String(h.date).startsWith(year) && h.type !== "pending").length;
+  const pending = (s.history || []).some((h) => h.type === "pending");
+  states.push({ code: s.code, name: s.name, status: s.status, decriminalized: s.decriminalized, headline: s.headline,
+    lastVerified: s.lastVerified, hemp: s.thc ? s.thc.hemp.status : null, changesThisYear: recent, pending });
 }
 
 if (states.length !== 51) errors.push(`expected 51 jurisdictions (50 states + DC), found ${states.length}`);

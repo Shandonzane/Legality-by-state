@@ -7,7 +7,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program (no smokable flower); first dispensaries opened 2026",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 2,
+   "pending": false
   },
   {
    "code": "AK",
@@ -15,7 +18,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2015",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "AZ",
@@ -23,7 +29,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2020 (Prop 207)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "licensed",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "AR",
@@ -31,7 +40,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program in the state constitution; recreational rejected in 2022",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "CA",
@@ -39,7 +51,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2016 (Prop 64)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "CO",
@@ -47,7 +62,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2012 (Amendment 64)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "CT",
@@ -55,7 +73,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2021",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "DE",
@@ -63,7 +84,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2023; sales began August 2025",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "FL",
@@ -71,7 +95,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Large medical program; recreational failed at the 2024 ballot",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "GA",
@@ -79,7 +106,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program expanded in 2026 (no THC cap, vaping allowed, no smoking)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 2,
+   "pending": false
   },
   {
    "code": "HI",
@@ -87,7 +117,10 @@
    "status": "medical",
    "decriminalized": true,
    "headline": "Medical since 2000; up to 3 grams decriminalized",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "ID",
@@ -95,7 +128,10 @@
    "status": "illegal",
    "decriminalized": false,
    "headline": "No medical program; among the strictest states",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "IL",
@@ -103,7 +139,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2020; possession limits doubled in 2026",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "licensed",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "IN",
@@ -111,7 +150,10 @@
    "status": "illegal",
    "decriminalized": false,
    "headline": "No medical program; only low-THC hemp CBD is legal",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "IA",
@@ -119,7 +161,10 @@
    "status": "limited",
    "decriminalized": false,
    "headline": "Limited medical cannabidiol program (THC capped)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": true
   },
   {
    "code": "KS",
@@ -127,7 +172,10 @@
    "status": "illegal",
    "decriminalized": false,
    "headline": "No medical program; limited legal defense for CBD oil",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "KY",
@@ -135,7 +183,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program launched in 2025 (no smoking)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "LA",
@@ -143,7 +194,10 @@
    "status": "medical",
    "decriminalized": true,
    "headline": "Medical program (flower allowed); 14 g or less decriminalized",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "ME",
@@ -151,7 +205,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2016",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "MD",
@@ -159,7 +216,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since July 2023",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "MA",
@@ -167,7 +227,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2016; limit raised to 2 oz in 2026; repeal rejected",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 2,
+   "pending": false
   },
   {
    "code": "MI",
@@ -175,7 +238,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2018",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "licensed",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "MN",
@@ -183,7 +249,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since August 2023",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "MS",
@@ -191,7 +260,10 @@
    "status": "medical",
    "decriminalized": true,
    "headline": "Medical program since 2022; first-offense small possession is a fine",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "MO",
@@ -199,7 +271,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since December 2022",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "licensed",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "MT",
@@ -207,7 +282,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2021",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "NE",
@@ -215,7 +293,10 @@
    "status": "medical",
    "decriminalized": true,
    "headline": "Medical approved by voters in 2024; not yet operational",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 2,
+   "pending": true
   },
   {
    "code": "NV",
@@ -223,7 +304,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2017",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "NH",
@@ -231,7 +315,10 @@
    "status": "medical",
    "decriminalized": true,
    "headline": "Medical only; small amounts decriminalized; legalization keeps stalling",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "NJ",
@@ -239,7 +326,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2021; up to 6 oz",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "NM",
@@ -247,7 +337,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2021",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "NY",
@@ -255,7 +348,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2021",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "NC",
@@ -263,7 +359,10 @@
    "status": "limited",
    "decriminalized": true,
    "headline": "CBD for epilepsy only; small amounts are a fine; tribal land is different",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "none",
+   "changesThisYear": 0,
+   "pending": true
   },
   {
    "code": "ND",
@@ -271,7 +370,10 @@
    "status": "medical",
    "decriminalized": true,
    "headline": "Medical program; voters rejected recreational three times",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "OH",
@@ -279,7 +381,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2023; Legislature revised the law in 2026",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "licensed",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "OK",
@@ -287,7 +392,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "One of the most open medical programs; recreational rejected in 2023",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "OR",
@@ -295,7 +403,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2015",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "PA",
@@ -303,7 +414,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical only; legalization stalled again in 2026",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 1,
+   "pending": true
   },
   {
    "code": "RI",
@@ -311,7 +425,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2022",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "SC",
@@ -319,7 +436,10 @@
    "status": "limited",
    "decriminalized": false,
    "headline": "CBD for seizures only; medical bills keep stalling",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "SD",
@@ -327,7 +447,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program; recreational rejected or overturned three times",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "TN",
@@ -335,7 +458,10 @@
    "status": "limited",
    "decriminalized": false,
    "headline": "Very limited CBD law; possession can bring jail",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "TX",
@@ -343,7 +469,10 @@
    "status": "limited",
    "decriminalized": false,
    "headline": "Low-THC medical program expanded in 2025; hemp THC widely sold",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": true
   },
   {
    "code": "UT",
@@ -351,7 +480,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program run through cannabis pharmacies",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "VT",
@@ -359,7 +491,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2018; limit raised to 2 oz in 2026",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "licensed",
+   "changesThisYear": 1,
+   "pending": false
   },
   {
    "code": "VA",
@@ -367,7 +502,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Possession legal since 2021; retail sales start July 1, 2027",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 1,
+   "pending": true
   },
   {
    "code": "WA",
@@ -375,7 +513,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Legal for adults 21+ since 2012 (I-502)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "unclear",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "DC",
@@ -383,7 +524,10 @@
    "status": "recreational",
    "decriminalized": false,
    "headline": "Possession and home growing legal; Congress blocks recreational sales",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "none",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "WV",
@@ -391,7 +535,10 @@
    "status": "medical",
    "decriminalized": false,
    "headline": "Medical program since 2017 (no smoking)",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "regulated",
+   "changesThisYear": 0,
+   "pending": false
   },
   {
    "code": "WI",
@@ -399,7 +546,10 @@
    "status": "limited",
    "decriminalized": false,
    "headline": "CBD only; a few cities have local fines",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "none",
+   "changesThisYear": 0,
+   "pending": true
   },
   {
    "code": "WY",
@@ -407,7 +557,10 @@
    "status": "limited",
    "decriminalized": false,
    "headline": "Hemp extract for epilepsy only",
-   "lastVerified": "2026-12-10"
+   "lastVerified": "2026-12-10",
+   "hemp": "banned",
+   "changesThisYear": 0,
+   "pending": false
   }
  ]
 }

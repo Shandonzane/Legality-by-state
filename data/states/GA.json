@@ -100,5 +100,16 @@
     "confirmed": "1 oz or less misdemeanor (12 months, $1,000); more is felony; 12,000 mg patient limit since July 1, 2026"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Since 2026, patients 21+ can buy medical cannabis vapes, within a 12,000 mg total-THC limit. Without a card, THC oil, wax and vape cartridges are often charged as felonies at any amount.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Licensed sellers only, 21+, with delta-9 capped by product type. Retail hemp flower is banned."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

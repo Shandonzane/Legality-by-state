@@ -111,5 +111,16 @@
     "confirmed": "non-smokable forms only; dispensaries opened June 2026; repeat offenses felonies"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can't get flower, vape cartridges or edibles; products are tablets, capsules, tinctures, patches and similar. For everyone else, hash and THC concentrates are treated as a Schedule I drug, which is a felony.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Age 21+, licensed retail and testing; edibles and drinks are capped and chemically converted cannabinoids are banned (Act 2025-385)."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

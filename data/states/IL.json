@@ -115,5 +115,16 @@
     "confirmed": "home grow only for registered patients, 5 plants per household"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Residents: up to 10 grams of concentrate. Visitors: up to 5 grams.",
+  "hemp": {
+   "status": "licensed",
+   "text": "Since November 12, 2026, hemp products over 0.4 mg total THC per container count as cannabis and need a cannabis license."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -100,5 +100,16 @@
     "confirmed": "self-certification since 2022; only legal purchase is through medical program"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "There are no adult-use stores. Adults can self-certify for a medical card and buy concentrates at medical dispensaries.",
+  "hemp": {
+   "status": "none",
+   "text": "No rule specifically names hemp-derived delta-8."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

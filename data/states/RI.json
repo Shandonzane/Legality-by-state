@@ -95,5 +95,16 @@
     "confirmed": "Cannabis Act effective May 25, 2022; sales since Dec 1, 2022; over 10 oz at home is a misdemeanor"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Stores sell up to 5 grams of concentrate per purchase; it counts toward the 1-ounce limit.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Total THC including isomers is capped at 1 mg per serving and 5 mg per package; 21+ through licensees."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

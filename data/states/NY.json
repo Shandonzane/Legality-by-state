@@ -95,5 +95,16 @@
     "confirmed": "home grow for all adults since June 26, 2024; max 6 mature per household"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 24 grams of concentrate in public.",
+  "hemp": {
+   "status": "banned",
+   "text": "Retail hemp products can't contain isomerized cannabinoids such as delta-8 and delta-10."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

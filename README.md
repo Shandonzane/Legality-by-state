@@ -67,6 +67,11 @@ A GitHub Action runs the same validation on every push and pull request.
 | `history` | Timeline entries: `{ "date": "YYYY[-MM[-DD]]", "title", "text"?, "type"? }` where `type` is `setback` or `pending` |
 | `outlook` | "What's next" paragraph |
 
+## National picture and THC page
+
+- **Where the country stands** (home page): share of states and of the U.S. population by legal status, plus line charts of how that grew since 1996. Built from `data/national.json` (approximate 2024 Census population and the year each law was approved) and `data/index.json`.
+- **THC & concentrates** (`#/thc`): plain-language definitions (concentrates, delta-9, THCA, delta-8, synthetics, total THC), the federal hemp changes, and a filterable table of every state's concentrate limits and hemp-THC rules. Each state page also has a "Concentrates & THC products" box. Data lives in the optional `thc` field of each state file: `{ "concentrates": "...", "hemp": { "status": "banned | licensed | regulated | unclear | none", "text": "..." } }`.
+
 ## Sources and accuracy
 
 Content was compiled in December 2026 from state legislature websites, state regulatory agencies, and reporting on 2025–2026 legislative sessions and the November 2026 election. Some statute links point to a state's code search page because that state doesn't offer stable links to individual sections; the citation tells you exactly what to look up. Corrections are welcome as issues or pull requests.
@@ -76,4 +81,4 @@ Fact-check logs:
 - [FACT-CHECK.md](FACT-CHECK.md): second pass, with corrections from new sources.
 - [FACT-CHECK-3.md](FACT-CHECK-3.md): third pass. Each state was checked against two more independent sources, which are also listed on that state's page under "Independently cross-checked."
 
-The home page and every state page also show a **Federal rulings** box. It tracks federal changes that are in effect, coming up, or still pending, such as the April 2026 move of state-licensed medical marijuana to Schedule III and the December 11, 2026 hemp THC limits.
+A **Federal updates** ribbon runs across the top of every page, and a collapsible **Federal rulings** panel (tap to open) sits on the home page and each state page. It tracks federal changes that are in effect, coming up, or still pending, such as the April 2026 move of state-licensed medical marijuana to Schedule III and the December 11, 2026 hemp THC limits.

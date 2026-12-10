@@ -95,5 +95,16 @@
     "confirmed": "under 1/2 oz infraction up to $1,000; third in a year class B misdemeanor; Measure 5 failed 2024"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy up to 6,000 mg of THC in concentrates and other products per 30 days.",
+  "hemp": {
+   "status": "banned",
+   "text": "Selling hemp products with delta-8 or chemically derived cannabinoids is prohibited."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

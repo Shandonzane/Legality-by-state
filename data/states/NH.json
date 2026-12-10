@@ -90,5 +90,16 @@
     "confirmed": "decriminalized since 2017; third offense escalates; sales felony"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates from the state's alternative treatment centers. Without a card, 5 grams or less of hash is handled like 3/4 ounce of flower (a fine).",
+  "hemp": {
+   "status": "unclear",
+   "text": "State law doesn't authorize sales over 0.3% THC; a separate ban takes effect January 1, 2027."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -84,5 +84,16 @@
     "confirmed": "second offense Class I felony ($10,000 / 3.5 years); any prior drug conviction counts"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Concentrates are treated like other THC: first offense a misdemeanor, second a felony.",
+  "hemp": {
+   "status": "none",
+   "text": "No law specifically names delta-8; hemp is defined by delta-9 content."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

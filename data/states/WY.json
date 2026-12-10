@@ -67,5 +67,16 @@
     "confirmed": "W.S. 35-7-1031(c) penalties; hemp capped at 0.3% total THC (SF 32)"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Concentrate over 0.3 grams is a felony.",
+  "hemp": {
+   "status": "banned",
+   "text": "Delta-8 is listed in the state drug schedule and synthetic substances can't be in hemp (2024 SF 32)."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

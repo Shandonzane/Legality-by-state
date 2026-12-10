@@ -76,5 +76,16 @@
     "confirmed": "2026 session ended without medical, decriminalization or legalization bill"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Any amount is a crime. Five grams or more of hash or concentrate with a prior drug conviction is a felony.",
+  "hemp": {
+   "status": "banned",
+   "text": "An attorney general opinion places delta-8 in the THC entry of the state drug schedule, though it is still widely sold."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -81,5 +81,16 @@
     "confirmed": "up to 6 months and $1,000; every 2026 reform bill died in committee"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Any THC, including concentrates, is illegal. A first offense is a misdemeanor.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Hemp products must stay at or under 0.3% total THC including isomers; smokable and vape forms are unlawful."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

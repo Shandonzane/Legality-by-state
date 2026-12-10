@@ -89,5 +89,16 @@
     "confirmed": "first offense ≤30 g fine $100–$250; medical dispensaries operating"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates within monthly limits. Without a card, possession is a crime.",
+  "hemp": {
+   "status": "unclear",
+   "text": "State law doesn't clearly address retail delta-8."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

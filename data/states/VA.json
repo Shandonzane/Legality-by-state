@@ -105,5 +105,16 @@
     "confirmed": "retail sales July 1, 2027; license applications Feb 1; up to 350 shops"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Concentrate counts toward the 2-ounce limit as an equivalent amount. Stores open July 1, 2027.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Retail hemp products may contain no more than 2 mg total THC per package, counting isomers."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -76,5 +76,16 @@
     "confirmed": "patients up to 6 oz flower or 60 g concentrate per rolling 30 days; dry leaf for vaporizing"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy up to 60 grams of concentrate (or 6 ounces of flower) per 30 days unless their doctor sets less.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Delta-8 is allowed for adults 21+ with a permit and testing."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

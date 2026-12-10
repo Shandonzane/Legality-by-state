@@ -105,5 +105,16 @@
     "confirmed": "no dispensary selling as of Dec 2026; over 1 lb felony"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients may possess up to 5 ounces under the 2024 law, but no dispensaries are open yet.",
+  "hemp": {
+   "status": "unclear",
+   "text": "The attorney general has sued over converted delta-8, but no final court ruling settles it."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

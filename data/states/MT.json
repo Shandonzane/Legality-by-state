@@ -94,5 +94,16 @@
     "confirmed": "I-190 (2020); sales since Jan 1, 2022"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 8 grams of concentrate.",
+  "hemp": {
+   "status": "banned",
+   "text": "Making or selling synthetic cannabinoids, including converted delta-8, is prohibited."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

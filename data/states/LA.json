@@ -104,5 +104,16 @@
     "confirmed": "medical legal; 14 g decriminalized; larger amounts misdemeanor or felony"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates and vapes from licensed pharmacies. Without a card, the 14-gram fine-only rule is written for marijuana; concentrates may be charged differently.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Permit required, 21+, serving caps; inhalable products and hemp flower are not approved retail forms."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

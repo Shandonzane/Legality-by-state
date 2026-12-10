@@ -98,5 +98,16 @@
     "confirmed": "2 plants per household; legal since July 1, 2023"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 12 grams of concentrate. 12 to 20 grams brings a civil fine; more is a misdemeanor.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Products above 0.5 mg THC per serving or 2.5 mg per package must be sold by a licensed cannabis business."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

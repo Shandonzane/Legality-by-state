@@ -94,5 +94,16 @@
     "confirmed": "I-502 approved Nov 6, 2012; medical patients may grow; public use illegal"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 7 grams of concentrate.",
+  "hemp": {
+   "status": "unclear",
+   "text": "Synthetic cannabinoids are banned and unlicensed stores can't sell detectable THC; rules for licensed shops are unsettled."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

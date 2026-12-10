@@ -89,5 +89,16 @@
     "confirmed": "24 of 48 licensed dispensaries open by Aug 28, 2026; ~24,000 patients"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Patients can buy concentrates and vape products (smoking is not allowed) within their 30-day supply. Without a card, possession is a misdemeanor.",
+  "hemp": {
+   "status": "regulated",
+   "text": "Delta-8 and similar products require registration and can't be sold to anyone under 21."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

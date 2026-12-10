@@ -106,5 +106,16 @@
     "confirmed": "legal since Aug 1, 2023; 274+ licensed dispensaries"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 8 grams of concentrate in public.",
+  "hemp": {
+   "status": "banned",
+   "text": "Only hemp-derived delta-9 is approved for edibles; THC made from CBD is not allowed."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

@@ -94,5 +94,16 @@
     "confirmed": "14% excise plus gross receipts; medical exempt"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "Up to 16 grams of extract in public.",
+  "hemp": {
+   "status": "unclear",
+   "text": "Hemp facilities can't sell semi-synthetic cannabinoids, but the rule's reach to all retailers is unclear."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }

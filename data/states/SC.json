@@ -74,5 +74,16 @@
     "confirmed": "Section 44-53-370(d)(4): up to 30 days or $100–$200 fine; Julians Law epilepsy exception"
    }
   ]
+ },
+ "thc": {
+  "concentrates": "10 grams or less of hash or concentrate is a misdemeanor (up to 30 days). Larger amounts can be charged as possession with intent to distribute.",
+  "hemp": {
+   "status": "unclear",
+   "text": "A 2021 attorney general opinion says state law doesn't allow delta-8; a 2026 ban bill did not pass."
+  },
+  "source": {
+   "name": "This Is Why I'm High – state-by-state delta-8 table (statutes checked Oct–Dec 2026)",
+   "url": "https://thisiswhyimhigh.com/learn/is-delta-8-legal"
+  }
  }
 }
