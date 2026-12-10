@@ -674,6 +674,20 @@
       '<a href="' + REPO_URL + '" target="_blank" rel="noopener">GitHub repository</a>. Corrections and updates are welcome as issues or pull requests.</p></article>';
   }
 
+  // theme buttons in the footer
+  function syncTheme() {
+    var cur = document.documentElement.getAttribute("data-theme") || "sage";
+    document.querySelectorAll("[data-theme-set]").forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-theme-set") === cur); });
+  }
+  document.querySelectorAll("[data-theme-set]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var t = b.getAttribute("data-theme-set");
+      if (t === "sage") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", t);
+      writePref("theme", t); syncTheme();
+    });
+  });
+  syncTheme();
+
   renderRibbon();
   route();
 })();
