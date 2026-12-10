@@ -1,0 +1,68 @@
+{
+ "code": "OK",
+ "name": "Oklahoma",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "One of the most open medical programs; recreational rejected in 2023",
+ "lastVerified": "2026-12-10",
+ "summary": "Oklahoma has no list of qualifying conditions — any doctor can recommend medical marijuana. Patients can carry 3 ounces and grow plants at home. Voters rejected recreational legalization in 2023.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes – doctor's discretion",
+  "possession": "Patients: 3 oz on person, 8 oz at home",
+  "homeGrow": "Patients: 6 mature + 6 seedlings",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "There are no qualifying conditions; any board-certified physician can recommend it.",
+    "Patients can have 3 ounces on them, 8 ounces at home, 1 ounce of concentrate, 72 ounces of edibles, and grow 6 mature plants and 6 seedlings.",
+    "Temporary licenses are available to out-of-state patients."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "Someone without a card who can show a medical condition faces a misdemeanor with a fine up to $400 for up to 1.5 oz.",
+    "Otherwise, possession is a misdemeanor with up to 1 year in jail."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "State Question 788 and Medical Marijuana Act",
+   "citation": "63 O.S. § 420 et seq.",
+   "url": "https://www.oscn.net/applications/oscn/index.asp?ftdb=STOKST63"
+  }
+ ],
+ "agency": {
+  "name": "Oklahoma Medical Marijuana Authority",
+  "url": "https://oklahoma.gov/omma.html"
+ },
+ "history": [
+  {
+   "date": "2018-06-26",
+   "title": "SQ 788 passes",
+   "text": "About 57% approved medical marijuana."
+  },
+  {
+   "date": "2018-10",
+   "title": "First dispensaries open"
+  },
+  {
+   "date": "2023-03-07",
+   "title": "SQ 820 fails",
+   "text": "About 62% voted no on recreational legalization.",
+   "type": "setback"
+  },
+  {
+   "date": "2022–2026",
+   "title": "Moratorium on new businesses",
+   "text": "The state paused new business licenses and stepped up enforcement against illegal grows."
+  }
+ ],
+ "outlook": "Lawmakers are focused on tightening oversight of the large medical market."
+}

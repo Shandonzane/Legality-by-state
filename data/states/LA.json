@@ -1,0 +1,80 @@
+{
+ "code": "LA",
+ "name": "Louisiana",
+ "status": "medical",
+ "decriminalized": true,
+ "headline": "Medical program (flower allowed); 14 g or less decriminalized",
+ "lastVerified": "2026-12-10",
+ "summary": "Louisiana has a medical program that lets doctors recommend cannabis for any condition they think it will help. Patients buy from licensed pharmacies, including raw flower. Recreational use is illegal, but possessing 14 grams or less only brings a fine.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Non-patients: ≤14 g is a $100 fine",
+  "homeGrow": "No",
+  "purchase": "Licensed marijuana pharmacies (patients only)",
+  "decriminalized": "Yes – 14 grams or less"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Any Louisiana-licensed physician (or certain nurse practitioners) can recommend cannabis for a condition they believe it will help.",
+    "Products include tinctures, edibles, vaporized products and raw flower (up to 2.5 ounces every 14 days).",
+    "Home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "14 grams or less: fine of up to $100, no jail.",
+    "More than 14 grams, or repeat offenses: misdemeanor with possible jail time."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Therapeutic use of marijuana",
+   "citation": "La. R.S. 40:1046",
+   "url": "https://legis.la.gov/legis/LawSearch.aspx",
+   "note": "Search Revised Statutes for 40:1046."
+  },
+  {
+   "name": "Possession penalties (decriminalization, Act 247 of 2021)",
+   "citation": "La. R.S. 40:966",
+   "url": "https://legis.la.gov/legis/LawSearch.aspx"
+  }
+ ],
+ "agency": {
+  "name": "Louisiana Department of Health – Medical Marijuana",
+  "url": "https://ldh.la.gov"
+ },
+ "history": [
+  {
+   "date": "1978",
+   "title": "Early medical law",
+   "text": "A law allowed medical use for some conditions but provided no way to get it."
+  },
+  {
+   "date": "2015",
+   "title": "Workable medical program (Act 261)"
+  },
+  {
+   "date": "2019-08",
+   "title": "First sales at pharmacies"
+  },
+  {
+   "date": "2021-08-01",
+   "title": "Decriminalization takes effect",
+   "text": "Possession of 14 grams or less became a fine-only offense."
+  },
+  {
+   "date": "2022-01-01",
+   "title": "Raw flower allowed for patients"
+  },
+  {
+   "date": "2024",
+   "title": "Oversight moves to Department of Health"
+  }
+ ],
+ "outlook": "Recreational bills have been introduced but have not passed."
+}

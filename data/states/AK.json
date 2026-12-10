@@ -1,0 +1,108 @@
+{
+ "code": "AK",
+ "name": "Alaska",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2015",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older can legally have up to 1 ounce of cannabis and grow a few plants at home. Licensed stores sell it, and some stores have on-site consumption areas. Using it in public is still against the law.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz",
+  "homeGrow": "6 plants per adult (3 flowering), 12 per home",
+  "purchase": "Licensed retail stores",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "Who can use it",
+   "items": [
+    "Anyone 21 or older, resident or visitor.",
+    "Medical patients registered with the state have extra protections."
+   ]
+  },
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 1 ounce in public.",
+    "You can give (not sell) up to 1 ounce to another adult 21+."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 6 plants per adult, no more than 3 flowering at once, with a cap of 12 plants per household.",
+    "Plants must be out of public view and secured."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Only on private property with the owner's permission, or in a licensed on-site consumption area.",
+    "Using cannabis in public is a violation with a fine of up to $100.",
+    "Landlords and employers can still ban it."
+   ]
+  },
+  {
+   "title": "Driving",
+   "items": [
+    "Driving while impaired by marijuana is a DUI. Open containers in a vehicle are not allowed."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Regulation of Marijuana (Ballot Measure 2)",
+   "citation": "Alaska Stat. ch. 17.38",
+   "url": "https://www.akleg.gov/basis/statutes.asp#17.38"
+  },
+  {
+   "name": "Medical Uses of Marijuana",
+   "citation": "Alaska Stat. ch. 17.37",
+   "url": "https://www.akleg.gov/basis/statutes.asp#17.37"
+  }
+ ],
+ "agency": {
+  "name": "Alcohol & Marijuana Control Office (AMCO)",
+  "url": "https://www.commerce.alaska.gov/web/amco/"
+ },
+ "history": [
+  {
+   "date": "1975",
+   "title": "Ravin v. State",
+   "text": "The Alaska Supreme Court ruled that the state constitution's privacy right protects adults possessing small amounts at home."
+  },
+  {
+   "date": "1990",
+   "title": "Voters re-criminalize possession",
+   "text": "A ballot measure made all possession illegal again.",
+   "type": "setback"
+  },
+  {
+   "date": "1998",
+   "title": "Medical marijuana approved",
+   "text": "Ballot Measure 8 legalized medical use."
+  },
+  {
+   "date": "2014-11-04",
+   "title": "Ballot Measure 2 passes",
+   "text": "About 53% of voters approved legalizing and regulating cannabis for adults."
+  },
+  {
+   "date": "2015-02-24",
+   "title": "Possession becomes legal",
+   "text": "Adults 21+ could legally possess and grow cannabis."
+  },
+  {
+   "date": "2016-10",
+   "title": "First retail stores open"
+  },
+  {
+   "date": "2019",
+   "title": "On-site consumption approved",
+   "text": "Regulators adopted rules letting licensed stores offer consumption areas."
+  }
+ ],
+ "outlook": "The legal market is mature. Recent debate focuses on taxes and on-site consumption rules rather than legality."
+}

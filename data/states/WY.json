@@ -1,0 +1,56 @@
+{
+ "code": "WY",
+ "name": "Wyoming",
+ "status": "limited",
+ "decriminalized": false,
+ "headline": "Hemp extract for epilepsy only",
+ "lastVerified": "2026-12-10",
+ "summary": "Wyoming has no medical marijuana program. A narrow law allows hemp extract for people with intractable epilepsy. Possessing 3 ounces or less is a misdemeanor that can bring up to a year in jail.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Limited – hemp extract for epilepsy",
+  "possession": "≤3 oz: misdemeanor, up to 1 year",
+  "homeGrow": "No",
+  "purchase": "None legal (hemp CBD only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical (limited)",
+   "items": [
+    "People with intractable epilepsy can register to use hemp extract with low THC, with a neurologist's recommendation."
+   ]
+  },
+  {
+   "title": "Penalties",
+   "items": [
+    "3 ounces or less: misdemeanor (up to 1 year in jail and $1,000 fine). More than 3 ounces: felony."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Possession penalties",
+   "citation": "Wyo. Stat. § 35-7-1031",
+   "url": "https://wyoleg.gov/StateStatutes/StatutesConstitution"
+  },
+  {
+   "name": "Supervised Use of Hemp Extract Act",
+   "citation": "Wyo. Stat. § 35-7-1901 et seq.",
+   "url": "https://wyoleg.gov/StateStatutes/StatutesConstitution"
+  }
+ ],
+ "history": [
+  {
+   "date": "2015",
+   "title": "Hemp extract law for epilepsy"
+  },
+  {
+   "date": "2022",
+   "title": "Ballot initiatives fall short",
+   "text": "Medical and decriminalization initiatives did not gather enough signatures.",
+   "type": "setback"
+  }
+ ],
+ "outlook": "No major reform is expected soon."
+}

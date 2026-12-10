@@ -1,0 +1,92 @@
+{
+ "code": "DE",
+ "name": "Delaware",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2023; sales began August 2025",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older can legally have up to 1 ounce of cannabis. Licensed stores began selling to adults in August 2025. Growing cannabis at home is not allowed.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz",
+  "homeGrow": "No",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 1 ounce of flower, 12 grams of concentrate, or 750 mg of THC in edibles.",
+    "Adults can share these amounts with other adults for free."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Not allowed for recreational users."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Using in public is a civil violation with a fine."
+   ]
+  },
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients 65+ can self-certify, and since 2023 doctors can recommend cannabis for any condition they think it may help."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Delaware Marijuana Control Act",
+   "citation": "4 Del. C. ch. 13 (HB 2, 2023)",
+   "url": "https://delcode.delaware.gov/title4/c013/index.html"
+  },
+  {
+   "name": "Personal use and possession (HB 1, 2023)",
+   "citation": "16 Del. C. § 4701 et seq.",
+   "url": "https://delcode.delaware.gov/title16/c047/index.html"
+  },
+  {
+   "name": "Delaware Medical Marijuana Act",
+   "citation": "16 Del. C. ch. 49A",
+   "url": "https://delcode.delaware.gov/title16/c049a/index.html"
+  }
+ ],
+ "agency": {
+  "name": "Delaware Office of the Marijuana Commissioner",
+  "url": "https://omc.delaware.gov"
+ },
+ "history": [
+  {
+   "date": "2011",
+   "title": "Medical marijuana law signed"
+  },
+  {
+   "date": "2015-12",
+   "title": "Decriminalization",
+   "text": "Possession of up to 1 oz became a civil fine."
+  },
+  {
+   "date": "2022-05",
+   "title": "Legalization vetoed",
+   "text": "Gov. John Carney vetoed HB 371.",
+   "type": "setback"
+  },
+  {
+   "date": "2023-04-23",
+   "title": "Legalization becomes law",
+   "text": "HB 1 and HB 2 became law without the governor's signature after lawmakers passed them with large margins."
+  },
+  {
+   "date": "2025-08-01",
+   "title": "Retail sales begin"
+  }
+ ],
+ "outlook": "New retail licenses continue to open; home growing remains a top advocate request."
+}

@@ -1,0 +1,72 @@
+{
+ "code": "OR",
+ "name": "Oregon",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2015",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21+ can carry 2 ounces, keep 8 ounces at home and grow up to 4 plants per home. Oregon was the first state to decriminalize marijuana, in 1973. Cities and counties can ban stores.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "2 oz in public; 8 oz at home",
+  "homeGrow": "4 plants per household",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "2 ounces in public, 8 ounces of usable cannabis at home, plus limits on extracts and edibles."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 4 plants per household, out of public view."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Public use is a violation."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis regulation",
+   "citation": "ORS ch. 475C",
+   "url": "https://www.oregonlegislature.gov/bills_laws/ors/ors475C.html"
+  }
+ ],
+ "agency": {
+  "name": "Oregon Liquor and Cannabis Commission",
+  "url": "https://www.oregon.gov/olcc/marijuana/"
+ },
+ "history": [
+  {
+   "date": "1973",
+   "title": "First state to decriminalize"
+  },
+  {
+   "date": "1998-11",
+   "title": "Medical marijuana approved (Measure 67)"
+  },
+  {
+   "date": "2014-11-04",
+   "title": "Measure 91 passes",
+   "text": "About 56% approved legalization."
+  },
+  {
+   "date": "2015-07-01",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2015-10-01",
+   "title": "Early sales through medical dispensaries"
+  }
+ ],
+ "outlook": "Oversupply and low prices remain key industry issues."
+}

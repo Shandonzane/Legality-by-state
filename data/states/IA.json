@@ -1,0 +1,79 @@
+{
+ "code": "IA",
+ "name": "Iowa",
+ "status": "limited",
+ "decriminalized": false,
+ "headline": "Limited medical cannabidiol program (THC capped)",
+ "lastVerified": "2026-12-10",
+ "summary": "Iowa has a limited medical program that sells cannabis products to registered patients, but caps how much THC they can buy. Smokable flower is not allowed and recreational use is illegal. Iowa's newly elected governor has called for regulating marijuana like alcohol.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Limited – 4.5 g THC per 90 days",
+  "possession": "Non-patients: first offense up to 6 months in jail",
+  "homeGrow": "No",
+  "purchase": "Licensed medical cannabidiol dispensaries",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients need a health care provider's certification and a state registration card.",
+    "Patients can buy up to 4.5 grams of total THC every 90 days (more if a provider certifies it's needed).",
+    "Allowed forms include capsules, tinctures, creams, and vaporizable products. Smoking flower is not allowed.",
+    "A 2026 law raised the cap on dispensary licenses from 5 to 10."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "First offense possession: serious misdemeanor (up to 6 months in jail, up to $1,000 fine).",
+    "Penalties rise for second and third offenses."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Cannabidiol Act",
+   "citation": "Iowa Code ch. 124E",
+   "url": "https://www.legis.iowa.gov/docs/code/124E.pdf"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "Iowa Code § 124.401",
+   "url": "https://www.legis.iowa.gov/docs/code/124.401.pdf"
+  }
+ ],
+ "agency": {
+  "name": "Iowa HHS – Medical Cannabidiol Program",
+  "url": "https://hhs.iowa.gov/public-health/medical-cannabidiol-program"
+ },
+ "history": [
+  {
+   "date": "2014",
+   "title": "CBD oil for epilepsy allowed"
+  },
+  {
+   "date": "2017",
+   "title": "Medical Cannabidiol Act",
+   "text": "Created in-state manufacturing and dispensing with a 3% THC cap."
+  },
+  {
+   "date": "2020",
+   "title": "THC cap changed",
+   "text": "Replaced the percentage cap with a 4.5-gram THC limit per 90 days."
+  },
+  {
+   "date": "2026",
+   "title": "Dispensary cap doubled",
+   "text": "HF 990 allowed up to 10 dispensaries."
+  },
+  {
+   "date": "2026-11-03",
+   "title": "New governor supports legalization",
+   "text": "Governor-elect Rob Sand has said he wants to regulate marijuana like alcohol.",
+   "type": "pending"
+  }
+ ],
+ "outlook": "With a new governor in 2027, expansion or legalization bills may get more attention, depending on the Legislature."
+}

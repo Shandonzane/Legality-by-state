@@ -1,0 +1,65 @@
+{
+ "code": "IN",
+ "name": "Indiana",
+ "status": "illegal",
+ "decriminalized": false,
+ "headline": "No medical program; only low-THC hemp CBD is legal",
+ "lastVerified": "2026-12-10",
+ "summary": "Indiana has no medical marijuana program and recreational use is illegal. CBD made from hemp with no more than 0.3% THC can be sold. Possession of even small amounts is a criminal misdemeanor.",
+ "glance": {
+  "recreational": "No",
+  "medical": "No",
+  "possession": "Under 30 g is a misdemeanor",
+  "homeGrow": "No",
+  "purchase": "None legal (hemp CBD only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Penalties",
+   "items": [
+    "Less than 30 grams: Class B misdemeanor (up to 180 days in jail, $1,000 fine).",
+    "With a prior drug conviction it becomes a Class A misdemeanor; 30 grams or more with a prior conviction can be a felony.",
+    "Some county prosecutors (such as in Indianapolis) have chosen not to charge small possession cases."
+   ]
+  },
+  {
+   "title": "CBD and hemp",
+   "items": [
+    "Hemp-derived CBD with 0.3% THC or less is legal and must meet labeling rules.",
+    "Federal changes to the definition of hemp take effect December 11, 2026."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Possession of marijuana",
+   "citation": "Ind. Code § 35-48-4-11",
+   "url": "https://iga.in.gov/laws/2025/ic/titles/35"
+  },
+  {
+   "name": "Low THC hemp extract",
+   "citation": "Ind. Code § 15-15-13; § 24-4-21",
+   "url": "https://iga.in.gov/laws/2025/ic/titles/15"
+  }
+ ],
+ "history": [
+  {
+   "date": "2017",
+   "title": "CBD for epilepsy",
+   "text": "HEA 1148 allowed CBD oil for people with treatment-resistant epilepsy."
+  },
+  {
+   "date": "2018-03",
+   "title": "CBD legal for all",
+   "text": "SEA 52 allowed anyone to buy low-THC hemp extract."
+  },
+  {
+   "date": "2023–2026",
+   "title": "Medical bills stall",
+   "text": "Medical cannabis bills have been filed each session but have not received votes.",
+   "type": "setback"
+  }
+ ],
+ "outlook": "Federal rescheduling of medical cannabis has renewed calls for a medical program, but legislative leaders have been reluctant."
+}

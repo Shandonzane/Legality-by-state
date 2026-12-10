@@ -1,0 +1,89 @@
+{
+ "code": "MA",
+ "name": "Massachusetts",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2016; voters rejected repeal in 2026",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21+ can carry up to 1 ounce and keep up to 10 ounces at home. Home growing is allowed. In November 2026, about 76% of voters rejected a ballot question to repeal adult-use sales.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz in public; 10 oz at home",
+  "homeGrow": "6 plants per adult; 12 per home",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1 ounce (or 5 grams of concentrate) in public, up to 10 ounces at home locked away."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 6 plants per adult and 12 per household, not visible from public places."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Public use is a civil fine of up to $100."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "People can petition to seal or expunge old possession convictions. Gov. Maura Healey pardoned all state misdemeanor possession convictions in 2024."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Adult Use of Marijuana",
+   "citation": "M.G.L. ch. 94G",
+   "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94G"
+  },
+  {
+   "name": "Medical Use of Marijuana",
+   "citation": "M.G.L. ch. 94I",
+   "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94I"
+  }
+ ],
+ "agency": {
+  "name": "Cannabis Control Commission",
+  "url": "https://masscannabiscontrol.com"
+ },
+ "history": [
+  {
+   "date": "2008",
+   "title": "Decriminalization",
+   "text": "Question 2 made possession of 1 oz or less a civil fine."
+  },
+  {
+   "date": "2012",
+   "title": "Medical marijuana approved (Question 3)"
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Question 4 passes",
+   "text": "About 54% approved adult-use legalization."
+  },
+  {
+   "date": "2018-11-20",
+   "title": "First retail sales on the East Coast"
+  },
+  {
+   "date": "2024-03",
+   "title": "Mass pardon of possession convictions"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Repeal rejected",
+   "text": "Question 8, which sought to repeal adult-use sales, failed with about 76% voting no."
+  }
+ ],
+ "outlook": "The vote settles legalization for now; debate continues over Cannabis Control Commission governance."
+}

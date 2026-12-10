@@ -1,0 +1,86 @@
+{
+ "code": "HI",
+ "name": "Hawaii",
+ "status": "medical",
+ "decriminalized": true,
+ "headline": "Medical since 2000; up to 3 grams decriminalized",
+ "lastVerified": "2026-12-10",
+ "summary": "Hawaii was the first state to legalize medical marijuana through its legislature. Registered patients can buy from dispensaries or grow up to 10 plants. Recreational use is illegal, but having 3 grams or less only brings a $130 fine.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes (out-of-state patients can register)",
+  "possession": "Patients: 4 oz per 15 days. Non-patients: ≤3 g is a $130 fine",
+  "homeGrow": "Patients: up to 10 plants",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "Yes – 3 grams or less"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients with a qualifying condition and a provider's certification can register with the Department of Health.",
+    "Patients can buy up to 4 ounces in 15 days and 8 ounces in 30 days, or grow up to 10 plants.",
+    "Visitors with a medical card from another state can apply for a Hawaii out-of-state patient card."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "3 grams or less: civil violation with a $130 fine.",
+    "More than 3 grams: petty misdemeanor or higher, with possible jail time."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Use of Cannabis",
+   "citation": "Haw. Rev. Stat. ch. 329, Part IX",
+   "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329/"
+  },
+  {
+   "name": "Medical Cannabis Dispensary System",
+   "citation": "Haw. Rev. Stat. ch. 329D",
+   "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329D/"
+  },
+  {
+   "name": "Promoting a detrimental drug (decriminalization)",
+   "citation": "Haw. Rev. Stat. § 712-1249",
+   "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1249.htm"
+  }
+ ],
+ "agency": {
+  "name": "Hawaii Department of Health – Medical Cannabis Program",
+  "url": "https://health.hawaii.gov/medicalcannabis/"
+ },
+ "history": [
+  {
+   "date": "2000-06",
+   "title": "Medical marijuana law (Act 228)",
+   "text": "First state to legalize medical use through the legislature rather than a ballot vote."
+  },
+  {
+   "date": "2015",
+   "title": "Dispensary system created (Act 241)"
+  },
+  {
+   "date": "2017-08",
+   "title": "First dispensary sales"
+  },
+  {
+   "date": "2020-01-11",
+   "title": "Decriminalization takes effect",
+   "text": "Possession of 3 grams or less became a $130 fine."
+  },
+  {
+   "date": "2024",
+   "title": "Legalization passes Senate, stalls in House",
+   "type": "setback"
+  },
+  {
+   "date": "2026",
+   "title": "Legalization bills stall again",
+   "type": "setback"
+  }
+ ],
+ "outlook": "Legalization bills keep being introduced. Advocates hope new legislators elected in 2026 change the outcome."
+}

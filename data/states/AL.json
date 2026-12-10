@@ -1,0 +1,94 @@
+{
+ "code": "AL",
+ "name": "Alabama",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program (no smokable flower); first dispensaries opened 2026",
+ "lastVerified": "2026-12-10",
+ "summary": "Alabama allows medical cannabis for patients with specific conditions, but only in non-smokable forms like tablets, oils and gummies. Recreational use is illegal and possession can bring jail time. After years of lawsuits, the first medical dispensaries opened in 2026.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes – non-smokable products only",
+  "possession": "Non-patients: any amount is a crime",
+  "homeGrow": "No",
+  "purchase": "State-licensed medical dispensaries (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients need a certification from a registered Alabama doctor and a state medical cannabis card.",
+    "Qualifying conditions include cancer-related pain or nausea, chronic pain that doesn't respond to other treatment, Crohn's disease, epilepsy or seizure conditions, HIV/AIDS-related nausea, MS, PTSD, Parkinson's, sickle cell anemia, Tourette's, autism, depression and terminal illness.",
+    "Allowed forms: tablets, capsules, tinctures, gummies/cubes, oils, creams, patches, suppositories and nebulizer/inhaler products. Smoking, vaping, raw flower and baked goods are not allowed.",
+    "Patients can buy up to a 70-day supply at a time (limited by daily THC dose the doctor sets)."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "Possessing marijuana for personal use is a Class A misdemeanor (up to 1 year in jail and a fine up to $6,000).",
+    "A second offense, or possession that isn't for personal use, can be a felony.",
+    "Driving under the influence of marijuana is a DUI."
+   ]
+  },
+  {
+   "title": "Hemp products",
+   "items": [
+    "Hemp-derived CBD is legal. Alabama tightened rules on intoxicating hemp products (like delta-8 and THC drinks) starting January 1, 2026, including a 21+ age limit.",
+    "A federal change to the definition of hemp takes effect December 11, 2026, which removes most intoxicating hemp THC products from federal protection."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Darren Wesley 'Ato' Hall Compassion Act",
+   "citation": "Ala. Code § 20-2A-1 et seq. (SB 46, 2021)",
+   "url": "https://alison.legislature.state.al.us/code-of-alabama",
+   "note": "Search the Code of Alabama for Title 20, Chapter 2A."
+  },
+  {
+   "name": "Possession of marijuana (penalties)",
+   "citation": "Ala. Code §§ 13A-12-213, 13A-12-214",
+   "url": "https://alison.legislature.state.al.us/code-of-alabama"
+  }
+ ],
+ "agency": {
+  "name": "Alabama Medical Cannabis Commission",
+  "url": "https://amcc.alabama.gov"
+ },
+ "history": [
+  {
+   "date": "2014",
+   "title": "Carly's Law",
+   "text": "Allowed a UAB study of CBD oil for children with severe seizures."
+  },
+  {
+   "date": "2016",
+   "title": "Leni's Law",
+   "text": "Made it a legal defense to possess CBD oil for certain seizure conditions."
+  },
+  {
+   "date": "2021-05-17",
+   "title": "Compassion Act signed",
+   "text": "Gov. Kay Ivey signed SB 46, creating a full medical cannabis program and the Alabama Medical Cannabis Commission."
+  },
+  {
+   "date": "2023",
+   "title": "Licensing delays and lawsuits",
+   "text": "License awards were voided and re-done several times after legal challenges from applicants, delaying the program for years.",
+   "type": "setback"
+  },
+  {
+   "date": "2026-04",
+   "title": "Patient registry opens",
+   "text": "Doctors began certifying patients for state medical cannabis cards."
+  },
+  {
+   "date": "2026-06",
+   "title": "First dispensary opens",
+   "text": "Patients could finally buy medical cannabis in Alabama, almost five years after the law passed."
+  }
+ ],
+ "outlook": "More dispensaries are expected to open as licensees finish setup. Recreational legalization has no meaningful support in the Legislature."
+}

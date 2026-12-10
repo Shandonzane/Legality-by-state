@@ -1,0 +1,92 @@
+{
+ "code": "FL",
+ "name": "Florida",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Large medical program; recreational failed at the 2024 ballot",
+ "lastVerified": "2026-12-10",
+ "summary": "Florida has one of the largest medical marijuana programs in the country. Patients with qualifying conditions can buy smokable flower and other products from licensed treatment centers. Recreational use is illegal; a 2024 legalization amendment got 56% of the vote but needed 60%.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Non-patients: 20 g or less is a misdemeanor",
+  "homeGrow": "No",
+  "purchase": "Medical Marijuana Treatment Centers (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients need a qualified physician's certification and a state ID card.",
+    "Conditions include cancer, epilepsy, glaucoma, HIV/AIDS, PTSD, ALS, Crohn's, Parkinson's, MS, chronic pain tied to a qualifying condition, terminal illness, and other comparable conditions.",
+    "Patients can buy up to 2.5 ounces of smokable flower every 35 days, plus other forms in 70-day supplies.",
+    "Patients under 18 can only use smokable flower if terminally ill and with a second doctor's approval."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "20 grams or less: first-degree misdemeanor (up to 1 year in jail, $1,000 fine).",
+    "More than 20 grams: third-degree felony (up to 5 years).",
+    "Several cities and counties issue civil citations instead of arrests for small amounts."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical marijuana amendment (Amendment 2, 2016)",
+   "citation": "Fla. Const. art. X, § 29",
+   "url": "https://www.flsenate.gov/Laws/Constitution"
+  },
+  {
+   "name": "Medical use of marijuana",
+   "citation": "Fla. Stat. § 381.986",
+   "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0300-0399/0381/Sections/0381.986.html"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "Fla. Stat. § 893.13",
+   "url": "http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0800-0899/0893/Sections/0893.13.html"
+  }
+ ],
+ "agency": {
+  "name": "Office of Medical Marijuana Use",
+  "url": "https://knowthefactsmmj.com"
+ },
+ "history": [
+  {
+   "date": "2014",
+   "title": "Low-THC 'Charlotte's Web' law",
+   "text": "Allowed non-euphoric cannabis for certain seizure and cancer patients."
+  },
+  {
+   "date": "2014-11-04",
+   "title": "Medical amendment falls short",
+   "text": "Got 58% but needed 60%.",
+   "type": "setback"
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Amendment 2 passes with 71%"
+  },
+  {
+   "date": "2019-03",
+   "title": "Smokable flower allowed",
+   "text": "The Legislature repealed the smoking ban after a court fight."
+  },
+  {
+   "date": "2024-11-05",
+   "title": "Amendment 3 fails",
+   "text": "Adult-use legalization got about 56%, short of the 60% required.",
+   "type": "setback"
+  },
+  {
+   "date": "2026",
+   "title": "No legalization on the 2026 ballot",
+   "text": "A new petition effort did not make the November 2026 ballot.",
+   "type": "setback"
+  }
+ ],
+ "outlook": "Supporters may try again for a future ballot. The 60% threshold makes passage difficult."
+}

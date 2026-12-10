@@ -1,0 +1,112 @@
+{
+ "code": "CA",
+ "name": "California",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2016 (Prop 64)",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older can have up to 28.5 grams (about 1 ounce) of cannabis and 8 grams of concentrate, and grow up to 6 plants per home. California was the first state to legalize medical marijuana in 1996. Many cities and counties still ban cannabis stores.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes (age 18+ with recommendation)",
+  "possession": "28.5 g flower + 8 g concentrate",
+  "homeGrow": "6 plants per residence",
+  "purchase": "Licensed retailers (where the city allows them)",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 28.5 grams of cannabis and 8 grams of concentrate.",
+    "Medical patients can usually have more (8 oz, or more with a doctor's note)."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 6 plants per residence (not per person), in a locked space not visible from public places.",
+    "Cities can regulate but cannot fully ban indoor growing."
+   ]
+  },
+  {
+   "title": "Buying it",
+   "items": [
+    "Only from state-licensed businesses. Local governments decide whether to allow stores, so many towns have none.",
+    "Some cities allow consumption lounges and cannabis cafés."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Not in public, not where tobacco smoking is banned, and not within 1,000 feet of a school or youth center while kids are present.",
+    "Landlords can ban smoking on their property."
+   ]
+  },
+  {
+   "title": "Work and records",
+   "items": [
+    "Since 2024, most employers can't punish workers for off-duty use or for tests that only detect inactive THC.",
+    "Old marijuana convictions that would be legal or lesser offenses today are being automatically cleared or reduced."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Personal use and possession",
+   "citation": "Cal. Health & Safety Code § 11362.1",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.1"
+  },
+  {
+   "name": "Compassionate Use Act (Prop 215)",
+   "citation": "Cal. Health & Safety Code § 11362.5",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=11362.5"
+  },
+  {
+   "name": "Medicinal and Adult-Use Cannabis Regulation and Safety Act",
+   "citation": "Cal. Bus. & Prof. Code § 26000 et seq.",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=26000"
+  }
+ ],
+ "agency": {
+  "name": "California Department of Cannabis Control",
+  "url": "https://cannabis.ca.gov"
+ },
+ "history": [
+  {
+   "date": "1913",
+   "title": "Early ban",
+   "text": "California was among the first states to outlaw cannabis."
+  },
+  {
+   "date": "1975",
+   "title": "Moscone Act",
+   "text": "Reduced possession of 1 oz or less to a fine-only misdemeanor."
+  },
+  {
+   "date": "1996-11-05",
+   "title": "Prop 215 – first medical marijuana law in the U.S."
+  },
+  {
+   "date": "2010-11-02",
+   "title": "Prop 19 fails",
+   "text": "An early legalization measure lost about 53% to 47%.",
+   "type": "setback"
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Prop 64 passes",
+   "text": "About 57% approved the Adult Use of Marijuana Act."
+  },
+  {
+   "date": "2018-01-01",
+   "title": "Licensed recreational sales begin"
+  },
+  {
+   "date": "2024-01-01",
+   "title": "Employment protections take effect",
+   "text": "AB 2188 limited firing workers for off-duty cannabis use."
+  }
+ ],
+ "outlook": "Ongoing issues include the large unlicensed market, taxes, and local bans that leave much of the state without stores."
+}

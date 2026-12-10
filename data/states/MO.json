@@ -1,0 +1,82 @@
+{
+ "code": "MO",
+ "name": "Missouri",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since December 2022",
+ "lastVerified": "2026-12-10",
+ "summary": "Missouri voters added legalization to the state constitution in 2022. Adults 21+ can have up to 3 ounces and can grow plants at home if they register with the state. Many past marijuana offenses were automatically expunged.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "3 oz",
+  "homeGrow": "6 flowering, 6 non-flowering, 6 clones – with a state cultivation card",
+  "purchase": "Licensed dispensaries",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 3 ounces of flower or the equivalent in other products.",
+    "Having 3–6 ounces is a civil fine for a first offense."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Adults must buy a personal cultivation registration card from the state. It allows 6 flowering plants, 6 non-flowering plants and 6 clones in a locked space."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property. Public use is an infraction with a fine."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "The amendment required automatic expungement of most nonviolent marijuana offenses that are now legal."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Amendment 3 (2022) and Amendment 2 (2018)",
+   "citation": "Mo. Const. art. XIV",
+   "url": "https://revisor.mo.gov/main/Home.aspx",
+   "note": "Missouri Constitution, Article XIV."
+  }
+ ],
+ "agency": {
+  "name": "Missouri Division of Cannabis Regulation",
+  "url": "https://cannabis.mo.gov"
+ },
+ "history": [
+  {
+   "date": "2014",
+   "title": "Possession of small amounts reduced",
+   "text": "First offense of 10 grams or less became a no-jail misdemeanor."
+  },
+  {
+   "date": "2018-11-06",
+   "title": "Amendment 2 – medical marijuana",
+   "text": "About 66% approved."
+  },
+  {
+   "date": "2022-11-08",
+   "title": "Amendment 3 passes",
+   "text": "About 53% approved adult-use legalization."
+  },
+  {
+   "date": "2022-12-08",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2023-02-03",
+   "title": "Recreational sales begin"
+  }
+ ],
+ "outlook": "Because legalization is in the constitution, changing it requires another statewide vote."
+}

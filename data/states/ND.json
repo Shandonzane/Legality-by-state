@@ -1,0 +1,82 @@
+{
+ "code": "ND",
+ "name": "North Dakota",
+ "status": "medical",
+ "decriminalized": true,
+ "headline": "Medical program; voters rejected recreational three times",
+ "lastVerified": "2026-12-10",
+ "summary": "North Dakota has a medical cannabis program run by the state. Recreational legalization has failed at the ballot in 2018, 2022 and 2024. Possessing up to half an ounce is an infraction with a fine, not jail.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Patients: 3 oz per 30 days. Non-patients: ≤1/2 oz is an infraction",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "Yes – 1/2 oz or less"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Qualifying conditions include cancer, PTSD, epilepsy, chronic pain, MS, Crohn's, glaucoma, fibromyalgia, migraines, anxiety disorder, autism, terminal illness and others.",
+    "Patients can buy up to 3 ounces of flower every 30 days. Home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "1/2 ounce or less: infraction with a fine up to $1,000, no jail.",
+    "1/2 ounce to 500 grams: Class B misdemeanor."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Marijuana",
+   "citation": "N.D. Cent. Code ch. 19-24.1",
+   "url": "https://ndlegis.gov/cencode/t19c24-1.pdf"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "N.D. Cent. Code § 19-03.1-23",
+   "url": "https://ndlegis.gov/cencode/t19c03-1.pdf"
+  }
+ ],
+ "agency": {
+  "name": "ND Health & Human Services – Medical Marijuana",
+  "url": "https://www.hhs.nd.gov/mm"
+ },
+ "history": [
+  {
+   "date": "2016-11-08",
+   "title": "Measure 5 – medical marijuana",
+   "text": "About 64% approved."
+  },
+  {
+   "date": "2018-11-06",
+   "title": "Recreational Measure 3 fails",
+   "type": "setback"
+  },
+  {
+   "date": "2019",
+   "title": "Decriminalization",
+   "text": "HB 1050 made 1/2 oz or less an infraction."
+  },
+  {
+   "date": "2019-03",
+   "title": "First dispensary opens"
+  },
+  {
+   "date": "2022-11-08",
+   "title": "Recreational Measure 2 fails",
+   "type": "setback"
+  },
+  {
+   "date": "2024-11-05",
+   "title": "Recreational Measure 5 fails",
+   "text": "About 53% voted no.",
+   "type": "setback"
+  }
+ ],
+ "outlook": "Supporters may try another initiative, but voters have rejected three attempts."
+}

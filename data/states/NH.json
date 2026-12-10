@@ -1,0 +1,79 @@
+{
+ "code": "NH",
+ "name": "New Hampshire",
+ "status": "medical",
+ "decriminalized": true,
+ "headline": "Medical only; small amounts decriminalized; legalization keeps stalling",
+ "lastVerified": "2026-12-10",
+ "summary": "New Hampshire is the only New England state without legal recreational cannabis. Registered patients can buy from nonprofit treatment centers. Possessing 3/4 ounce or less is a civil fine, not a crime.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Patients: 2 oz. Non-patients: ≤3/4 oz is a $100 fine",
+  "homeGrow": "No",
+  "purchase": "Alternative Treatment Centers (patients only)",
+  "decriminalized": "Yes – 3/4 oz or less"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Since 2024, providers can certify patients for any debilitating condition they believe cannabis may help.",
+    "Patients buy from Alternative Treatment Centers, up to 2 ounces per 10 days. Home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "3/4 ounce or less: violation with a $100 fine (first and second offense).",
+    "Larger amounts: misdemeanor or felony."
+   ]
+  },
+  {
+   "title": "Hemp products",
+   "items": [
+    "A 2026 state law adds THCA products to the banned list and sets a 21+ age limit for hemp THC products starting January 1, 2027."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Use of Cannabis for Therapeutic Purposes",
+   "citation": "RSA 126-X",
+   "url": "https://www.gencourt.state.nh.us/rsa/html/X/126-X/126-X-mrg.htm"
+  },
+  {
+   "name": "Possession of small amounts (decriminalization)",
+   "citation": "RSA 318-B:2-c",
+   "url": "https://www.gencourt.state.nh.us/rsa/html/XXX/318-B/318-B-2-c.htm"
+  }
+ ],
+ "agency": {
+  "name": "NH Therapeutic Cannabis Program",
+  "url": "https://www.dhhs.nh.gov/programs-services/population-health/therapeutic-cannabis"
+ },
+ "history": [
+  {
+   "date": "2013-07",
+   "title": "Medical cannabis law signed (HB 573)"
+  },
+  {
+   "date": "2017-09-16",
+   "title": "Decriminalization takes effect",
+   "text": "HB 640 made 3/4 oz or less a civil violation."
+  },
+  {
+   "date": "2024",
+   "title": "Legalization deal collapses",
+   "text": "House and Senate couldn't agree on a state-run store model.",
+   "type": "setback"
+  },
+  {
+   "date": "2026-01-07",
+   "title": "House passes legalization again",
+   "text": "The Senate later voted it down; Gov. Kelly Ayotte opposes legalization.",
+   "type": "setback"
+  }
+ ],
+ "outlook": "The House has passed legalization many times. Passage depends on the Senate and governor."
+}

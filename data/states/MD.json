@@ -1,0 +1,87 @@
+{
+ "code": "MD",
+ "name": "Maryland",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since July 2023",
+ "lastVerified": "2026-12-10",
+ "summary": "Maryland voters approved legalization in 2022, and legal sales started July 1, 2023. Adults 21+ can have up to 1.5 ounces and grow 2 plants per household. Many old possession convictions were automatically cleared.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1.5 oz flower, 12 g concentrate, 750 mg THC edibles",
+  "homeGrow": "2 plants per household",
+  "purchase": "Licensed dispensaries",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1.5 ounces of flower, 12 grams of concentrate, or 750 mg of THC in edibles.",
+    "Possessing over that but under 2.5 ounces is a civil fine."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "2 plants per household, out of public view."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property. Smoking in public is a civil fine."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Convictions for possession alone were automatically expunged. Gov. Wes Moore pardoned more than 175,000 convictions in 2024."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis Reform Act (2023)",
+   "citation": "Md. Code, Alcoholic Beverages and Cannabis, Div. II",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/Statutes",
+   "note": "Select the Alcoholic Beverages and Cannabis article."
+  },
+  {
+   "name": "Question 4 constitutional amendment",
+   "citation": "Md. Const. art. XX",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/Constitution"
+  }
+ ],
+ "agency": {
+  "name": "Maryland Cannabis Administration",
+  "url": "https://cannabis.maryland.gov"
+ },
+ "history": [
+  {
+   "date": "2014",
+   "title": "Medical program and decriminalization",
+   "text": "Under 10 grams became a civil fine."
+  },
+  {
+   "date": "2017-12",
+   "title": "First medical dispensaries open"
+  },
+  {
+   "date": "2022-11-08",
+   "title": "Question 4 passes",
+   "text": "About 67% approved legalization."
+  },
+  {
+   "date": "2023-07-01",
+   "title": "Legal possession and sales begin"
+  },
+  {
+   "date": "2024-06-17",
+   "title": "Mass pardon",
+   "text": "Gov. Moore pardoned over 175,000 marijuana convictions."
+  }
+ ],
+ "outlook": "The state continues to license social equity businesses."
+}

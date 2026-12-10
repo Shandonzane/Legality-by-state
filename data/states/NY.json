@@ -1,0 +1,84 @@
+{
+ "code": "NY",
+ "name": "New York",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2021",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21+ can have up to 3 ounces of cannabis and 24 grams of concentrate. You can smoke it in many places where tobacco smoking is allowed. Home growing is allowed with plant limits.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "3 oz flower, 24 g concentrate",
+  "homeGrow": "3 mature + 3 immature per adult; 12 per home",
+  "purchase": "Licensed dispensaries",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "3 ounces of cannabis and 24 grams of concentrate in public; up to 5 pounds at home."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 3 mature and 3 immature plants per adult, max 6 mature/6 immature per household."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Generally where tobacco smoking is allowed, except in vehicles, schools, workplaces, parks, beaches and other places local law bans it."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Records for possession that is now legal were automatically expunged."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Marihuana Regulation and Taxation Act – Cannabis Law",
+   "citation": "N.Y. Cannabis Law (CAN)",
+   "url": "https://www.nysenate.gov/legislation/laws/CAN"
+  },
+  {
+   "name": "Penal Law – cannabis offenses",
+   "citation": "N.Y. Penal Law art. 222",
+   "url": "https://www.nysenate.gov/legislation/laws/PEN/P3TMA222"
+  }
+ ],
+ "agency": {
+  "name": "New York Office of Cannabis Management",
+  "url": "https://cannabis.ny.gov"
+ },
+ "history": [
+  {
+   "date": "1977",
+   "title": "Decriminalization of small amounts"
+  },
+  {
+   "date": "2014-07",
+   "title": "Compassionate Care Act (medical)"
+  },
+  {
+   "date": "2021-03-31",
+   "title": "MRTA signed",
+   "text": "Gov. Andrew Cuomo signed the Marihuana Regulation and Taxation Act; possession became legal immediately."
+  },
+  {
+   "date": "2022-12-29",
+   "title": "First legal sale"
+  },
+  {
+   "date": "2024",
+   "title": "Crackdown on unlicensed shops",
+   "text": "New laws gave New York City and the state more power to shut illegal stores."
+  }
+ ],
+ "outlook": "Licensing continues to expand as the state works through a backlog."
+}

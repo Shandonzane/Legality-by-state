@@ -1,0 +1,78 @@
+{
+ "code": "NV",
+ "name": "Nevada",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2017",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21+ can buy and possess up to 2.5 ounces of cannabis. Home growing is allowed only if you live more than 25 miles from a dispensary. Licensed consumption lounges are allowed.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "2.5 oz flower; 1/4 oz concentrate",
+  "homeGrow": "Only if 25+ miles from a store: 6 plants (12 per home)",
+  "purchase": "Licensed dispensaries and lounges",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Since 2024, up to 2.5 ounces of flower and 1/4 ounce of concentrate."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Only allowed if you live more than 25 miles from the nearest dispensary."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private residences and licensed consumption lounges. Not in casinos, on the Las Vegas Strip, or in public."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Adult use of cannabis",
+   "citation": "NRS ch. 678D",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-678D.html"
+  },
+  {
+   "name": "Medical use of cannabis",
+   "citation": "NRS ch. 678C",
+   "url": "https://www.leg.state.nv.us/NRS/NRS-678C.html"
+  }
+ ],
+ "agency": {
+  "name": "Nevada Cannabis Compliance Board",
+  "url": "https://ccb.nv.gov"
+ },
+ "history": [
+  {
+   "date": "2000",
+   "title": "Medical marijuana approved (Question 9)"
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Question 2 passes",
+   "text": "About 54% approved legalization."
+  },
+  {
+   "date": "2017-01-01",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2017-07-01",
+   "title": "Retail sales begin"
+  },
+  {
+   "date": "2023",
+   "title": "Consumption lounges approved; possession limit raised",
+   "text": "SB 277 raised limits to 2.5 oz starting in 2024."
+  }
+ ],
+ "outlook": "Lounge licensing is expanding."
+}

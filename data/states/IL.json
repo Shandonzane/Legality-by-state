@@ -1,0 +1,87 @@
+{
+ "code": "IL",
+ "name": "Illinois",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2020",
+ "lastVerified": "2026-12-10",
+ "summary": "Illinois was the first state to legalize retail cannabis sales through its legislature. Residents 21+ can have up to 30 grams of flower; visitors can have half that. Only registered medical patients can grow at home.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "Residents: 30 g flower, 5 g concentrate, 500 mg THC edibles. Visitors: half",
+  "homeGrow": "Medical patients only (5 plants)",
+  "purchase": "Licensed dispensaries",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Illinois residents: 30 grams of flower, 5 grams of concentrate and 500 mg of THC in infused products.",
+    "Non-residents: 15 grams flower, 2.5 grams concentrate, 250 mg THC in products."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Only registered medical patients may grow, up to 5 plants, in a locked space."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private residences, and licensed consumption lounges where towns allow them.",
+    "Not in public, in vehicles, near schools, or near anyone under 21."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "The 2019 law led to hundreds of thousands of low-level marijuana records being expunged or pardoned automatically."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis Regulation and Tax Act",
+   "citation": "410 ILCS 705",
+   "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3992&ChapterID=35"
+  },
+  {
+   "name": "Compassionate Use of Medical Cannabis Program Act",
+   "citation": "410 ILCS 130",
+   "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3503&ChapterID=35"
+  }
+ ],
+ "agency": {
+  "name": "Illinois Cannabis Regulation Oversight Office",
+  "url": "https://cannabis.illinois.gov"
+ },
+ "history": [
+  {
+   "date": "2013-08",
+   "title": "Medical cannabis pilot program signed"
+  },
+  {
+   "date": "2016",
+   "title": "Decriminalization",
+   "text": "Possession of up to 10 grams became a civil fine."
+  },
+  {
+   "date": "2019-06-25",
+   "title": "Cannabis Regulation and Tax Act signed",
+   "text": "Gov. J.B. Pritzker signed HB 1438."
+  },
+  {
+   "date": "2020-01-01",
+   "title": "Legal sales begin"
+  },
+  {
+   "date": "2020-12-31",
+   "title": "Mass pardons",
+   "text": "The governor pardoned over 9,000 low-level convictions; hundreds of thousands of arrest records were expunged."
+  }
+ ],
+ "outlook": "Lawmakers have repeatedly considered allowing home growing for all adults."
+}

@@ -1,0 +1,83 @@
+{
+ "code": "MT",
+ "name": "Montana",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2021",
+ "lastVerified": "2026-12-10",
+ "summary": "Montana voters approved legalization in 2020. Adults 21+ can have 1 ounce and grow up to 2 mature plants. Counties that voted against legalization can block stores.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz (8 g concentrate)",
+  "homeGrow": "2 mature + 2 seedlings per adult; 4 + 4 per home",
+  "purchase": "Licensed dispensaries (in counties that allow them)",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1 ounce of flower, or 8 grams of concentrate."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 2 mature plants and 2 seedlings per adult, max 4 and 4 per residence, out of public view."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Public use is a civil fine."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "People can petition to have past convictions for now-legal conduct expunged or resentenced."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Montana Marijuana Regulation and Taxation Act",
+   "citation": "Mont. Code Ann. Title 16, ch. 12",
+   "url": "https://leg.mt.gov/bills/mca/title_0160/chapter_0120/parts_index.html"
+  }
+ ],
+ "agency": {
+  "name": "Montana Department of Revenue – Cannabis Control Division",
+  "url": "https://revenue.mt.gov/cannabis"
+ },
+ "history": [
+  {
+   "date": "2004",
+   "title": "Medical marijuana approved (I-148)"
+  },
+  {
+   "date": "2011",
+   "title": "Legislature restricts medical program",
+   "type": "setback"
+  },
+  {
+   "date": "2016",
+   "title": "Medical program restored (I-182)"
+  },
+  {
+   "date": "2020-11-03",
+   "title": "I-190 passes",
+   "text": "About 57% approved adult-use legalization."
+  },
+  {
+   "date": "2021-01-01",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2022-01-01",
+   "title": "Retail sales begin"
+  }
+ ],
+ "outlook": "Lawmakers periodically revisit how tax revenue is spent and licensing limits."
+}

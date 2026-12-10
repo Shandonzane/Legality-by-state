@@ -1,0 +1,78 @@
+{
+ "code": "MS",
+ "name": "Mississippi",
+ "status": "medical",
+ "decriminalized": true,
+ "headline": "Medical program since 2022; first-offense small possession is a fine",
+ "lastVerified": "2026-12-10",
+ "summary": "Mississippi's medical cannabis program was created by the Legislature in 2022 after the state Supreme Court struck down a voter-approved initiative. Patients with qualifying conditions can buy flower and other products. A first offense for 30 grams or less is a fine, not jail.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Non-patients: first offense ≤30 g is a $250 fine",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "Yes – first offense, 30 g or less"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients with conditions such as cancer, PTSD, chronic pain, epilepsy, Crohn's, MS, glaucoma, sickle cell disease and others can get a card from a certified practitioner.",
+    "Patients can buy up to 3.5 grams of flower per day, up to 3 ounces per month.",
+    "Smoking is allowed only on private property; home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "First offense, 30 grams or less: civil fine of $100–$250.",
+    "Second and later offenses, or larger amounts, are misdemeanors or felonies with possible jail."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Mississippi Medical Cannabis Act (SB 2095)",
+   "citation": "Miss. Code Ann. § 41-137-1 et seq.",
+   "url": "https://www.legislature.ms.gov/"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "Miss. Code Ann. § 41-29-139",
+   "url": "https://www.legislature.ms.gov/"
+  }
+ ],
+ "agency": {
+  "name": "Mississippi Medical Cannabis Program",
+  "url": "https://www.mmcp.ms.gov"
+ },
+ "history": [
+  {
+   "date": "1978",
+   "title": "Decriminalization",
+   "text": "First-offense possession of small amounts became a fine."
+  },
+  {
+   "date": "2020-11-03",
+   "title": "Initiative 65 passes",
+   "text": "About 74% approved medical cannabis."
+  },
+  {
+   "date": "2021-05-14",
+   "title": "Supreme Court voids initiative",
+   "text": "The court struck down Initiative 65 over a technical flaw in the ballot initiative process.",
+   "type": "setback"
+  },
+  {
+   "date": "2022-02-02",
+   "title": "Medical Cannabis Act signed",
+   "text": "Gov. Tate Reeves signed SB 2095."
+  },
+  {
+   "date": "2023-01",
+   "title": "First dispensary sales"
+  }
+ ],
+ "outlook": "The state has no working citizen initiative process right now, so further changes depend on the Legislature."
+}

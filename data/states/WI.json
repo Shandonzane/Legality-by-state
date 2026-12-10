@@ -1,0 +1,73 @@
+{
+ "code": "WI",
+ "name": "Wisconsin",
+ "status": "limited",
+ "decriminalized": false,
+ "headline": "CBD only; a few cities have local fines",
+ "lastVerified": "2026-12-10",
+ "summary": "Wisconsin has no medical marijuana program, only a law allowing CBD oil with a doctor's letter. Recreational use is illegal, and a second possession offense can be a felony. Milwaukee, Madison and other cities have local ordinances with small fines.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Limited – CBD oil only",
+  "possession": "First offense: misdemeanor, up to 6 months",
+  "homeGrow": "No",
+  "purchase": "None legal (hemp CBD only)",
+  "decriminalized": "No (local fines in some cities)"
+ },
+ "sections": [
+  {
+   "title": "Medical (limited)",
+   "items": [
+    "CBD oil can be possessed with a doctor's certification that it treats a medical condition."
+   ]
+  },
+  {
+   "title": "Penalties",
+   "items": [
+    "First offense: misdemeanor (up to 6 months in jail, $1,000 fine).",
+    "Second offense: felony (up to 3.5 years).",
+    "Madison, Milwaukee and other cities issue small local fines instead of state charges in many cases."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Possession of THC",
+   "citation": "Wis. Stat. § 961.41(3g)(e)",
+   "url": "https://docs.legis.wisconsin.gov/statutes/statutes/961/iii/41"
+  },
+  {
+   "name": "CBD oil exception",
+   "citation": "Wis. Stat. § 961.32(2m)",
+   "url": "https://docs.legis.wisconsin.gov/statutes/statutes/961/iii/32"
+  }
+ ],
+ "history": [
+  {
+   "date": "2014",
+   "title": "Lydia's Law",
+   "text": "Allowed CBD oil for seizure disorders."
+  },
+  {
+   "date": "2017",
+   "title": "CBD law expanded to any medical condition"
+  },
+  {
+   "date": "2018-11",
+   "title": "Advisory referendums",
+   "text": "Voters in 16 counties supported legalization questions."
+  },
+  {
+   "date": "2024",
+   "title": "Republican medical bill stalls",
+   "type": "setback"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Election shifts Legislature",
+   "text": "Advocates say results put legalization within reach in 2027.",
+   "type": "pending"
+  }
+ ],
+ "outlook": "Medical or adult-use legislation could advance in 2027 depending on the new Legislature."
+}

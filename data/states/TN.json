@@ -1,0 +1,70 @@
+{
+ "code": "TN",
+ "name": "Tennessee",
+ "status": "limited",
+ "decriminalized": false,
+ "headline": "Very limited CBD law; possession can bring jail",
+ "lastVerified": "2026-12-10",
+ "summary": "Tennessee has no medical marijuana program. A narrow law lets people with seizure disorders possess CBD oil with low THC. Possessing even a small amount of marijuana is a misdemeanor that can bring up to a year in jail.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Limited – low-THC CBD oil for seizures",
+  "possession": "≤1/2 oz: misdemeanor, up to 1 year",
+  "homeGrow": "No",
+  "purchase": "None legal (hemp products regulated separately)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical (limited)",
+   "items": [
+    "People with seizure disorders (and some other conditions) may possess CBD oil with up to 0.9% THC if bought legally in another state with a doctor's recommendation. There's no in-state program."
+   ]
+  },
+  {
+   "title": "Penalties",
+   "items": [
+    "1/2 ounce or less: Class A misdemeanor (up to 11 months 29 days in jail and a $2,500 fine).",
+    "A third offense can be a felony. More than 1/2 oz is presumed for sale."
+   ]
+  },
+  {
+   "title": "Hemp products",
+   "items": [
+    "Tennessee regulates hemp-derived cannabinoid products, which must be sold to adults 21+. Federal hemp changes take effect December 11, 2026."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Simple possession",
+   "citation": "Tenn. Code Ann. § 39-17-418",
+   "url": "https://www.capitol.tn.gov/"
+  },
+  {
+   "name": "Cannabis oil for seizures",
+   "citation": "Tenn. Code Ann. § 39-17-402",
+   "url": "https://www.capitol.tn.gov/"
+  }
+ ],
+ "history": [
+  {
+   "date": "2014",
+   "title": "CBD study law"
+  },
+  {
+   "date": "2015",
+   "title": "CBD oil possession allowed for seizures"
+  },
+  {
+   "date": "2021",
+   "title": "CBD law expanded slightly",
+   "text": "Added certain cancers and other conditions and raised THC to 0.9%."
+  },
+  {
+   "date": "2023",
+   "title": "Hemp-derived THC regulated"
+  }
+ ],
+ "outlook": "Medical bills are filed most years but have not advanced."
+}

@@ -1,0 +1,66 @@
+{
+ "code": "UT",
+ "name": "Utah",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program run through cannabis pharmacies",
+ "lastVerified": "2026-12-10",
+ "summary": "Utah has a medical cannabis program created after voters approved it in 2018. Patients buy products at state-licensed cannabis pharmacies. Smoking is not allowed, and recreational use is illegal.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes – no smoking",
+  "possession": "Non-patients: <1 oz is a misdemeanor",
+  "homeGrow": "No",
+  "purchase": "Licensed medical cannabis pharmacies",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Conditions include chronic pain, PTSD, cancer, epilepsy, MS, autism, Crohn's, terminal illness and others.",
+    "Patients can buy unprocessed flower (to vaporize, not smoke) and processed products, up to a 30-day supply.",
+    "Out-of-state patients can get a temporary card."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "Less than 1 ounce: Class B misdemeanor (up to 6 months in jail and $1,000 fine)."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Utah Medical Cannabis Act",
+   "citation": "Utah Code Title 26B, ch. 4, part 2",
+   "url": "https://le.utah.gov/xcode/Title26B/Chapter4/26B-4-P2.html"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "Utah Code § 58-37-8",
+   "url": "https://le.utah.gov/xcode/Title58/Chapter37/58-37-S8.html"
+  }
+ ],
+ "agency": {
+  "name": "Utah Center for Medical Cannabis",
+  "url": "https://medicalcannabis.utah.gov"
+ },
+ "history": [
+  {
+   "date": "2018-11-06",
+   "title": "Proposition 2 passes",
+   "text": "About 53% approved medical cannabis."
+  },
+  {
+   "date": "2018-12-03",
+   "title": "Legislature replaces Prop 2",
+   "text": "A compromise law (HB 3001) replaced the voter-approved measure with stricter rules."
+  },
+  {
+   "date": "2020-03",
+   "title": "First pharmacies open"
+  }
+ ],
+ "outlook": "Changes are usually small adjustments to the medical program."
+}

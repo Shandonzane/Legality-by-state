@@ -1,0 +1,89 @@
+{
+ "code": "DC",
+ "name": "Washington, DC",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Possession and home growing legal; Congress blocks recreational sales",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older in DC can have up to 2 ounces and grow plants at home. But Congress has blocked DC from creating recreational stores, so the only legal place to buy is a licensed medical dispensary. Adults 21+ can self-certify to get a medical card.",
+ "glance": {
+  "recreational": "Yes – possession and growing only",
+  "medical": "Yes (adults 21+ can self-certify)",
+  "possession": "2 oz",
+  "homeGrow": "6 plants (3 mature) per adult; 12 per home",
+  "purchase": "Medical dispensaries only",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 2 ounces. You can give (not sell) up to 1 ounce to another adult."
+   ]
+  },
+  {
+   "title": "Buying it",
+   "items": [
+    "Recreational sales are illegal because a congressional budget rider blocks DC from regulating them.",
+    "Adults 21+ can self-certify for a medical card online and then shop at licensed dispensaries.",
+    "'Gifting' shops that 'give' cannabis with a purchase are illegal unless licensed; the city has been shutting unlicensed ones down."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Public use is a misdemeanor.",
+    "Federal land (including the National Mall and many parks) is under federal law, where cannabis is illegal."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Initiative 71 – possession and cultivation",
+   "citation": "D.C. Code § 48-904.01",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/48-904.01"
+  },
+  {
+   "name": "Legalization of Marijuana for Medical Treatment",
+   "citation": "D.C. Code § 7-1671.01 et seq.",
+   "url": "https://code.dccouncil.gov/us/dc/council/code/sections/7-1671.01"
+  }
+ ],
+ "agency": {
+  "name": "DC Alcoholic Beverage and Cannabis Administration",
+  "url": "https://abca.dc.gov"
+ },
+ "history": [
+  {
+   "date": "1998-11",
+   "title": "Medical marijuana approved",
+   "text": "Initiative 59 passed with 69%, but Congress blocked it for over a decade."
+  },
+  {
+   "date": "2010",
+   "title": "Medical program enacted after Congress lifts block"
+  },
+  {
+   "date": "2014-11-04",
+   "title": "Initiative 71 passes",
+   "text": "About 65% approved legal possession and home growing."
+  },
+  {
+   "date": "2015-02-26",
+   "title": "Possession becomes legal",
+   "text": "Congress's rider prevented DC from setting up recreational sales.",
+   "type": "setback"
+  },
+  {
+   "date": "2022",
+   "title": "Self-certification for adults",
+   "text": "DC let adults 21+ self-certify for medical cards."
+  },
+  {
+   "date": "2023",
+   "title": "Crackdown on unlicensed shops",
+   "text": "The Medical Cannabis Amendment Act created a path for 'gifting' shops to get licensed and penalties for those that don't."
+  }
+ ],
+ "outlook": "Recreational sales depend on Congress removing the budget rider that blocks DC from regulating them."
+}

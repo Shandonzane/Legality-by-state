@@ -1,0 +1,104 @@
+{
+ "code": "AZ",
+ "name": "Arizona",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2020 (Prop 207)",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older can legally have up to 1 ounce of cannabis and grow up to 6 plants. Licensed dispensaries sell to adults and medical patients. People with older marijuana convictions can ask a court to expunge them.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz (no more than 5 g concentrate)",
+  "homeGrow": "6 plants per adult, 12 per home",
+  "purchase": "Licensed dispensaries",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 1 ounce, of which no more than 5 grams can be concentrate.",
+    "Having more than 1 ounce but less than 2.5 ounces is a petty offense (fine only) for a first offense."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 6 plants per adult, max 12 per household, in a locked area out of public view."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Smoking in public is a petty offense.",
+    "Not allowed in vehicles, schools, or where the owner prohibits it."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Since July 2021, people can petition to expunge past arrests or convictions for possessing up to 2.5 oz or growing up to 6 plants."
+   ]
+  },
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients with a qualifying condition can get a card, buy up to 2.5 oz every 14 days, and pay lower taxes than recreational buyers."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Smart and Safe Arizona Act (Prop 207)",
+   "citation": "A.R.S. § 36-2850 et seq.",
+   "url": "https://www.azleg.gov/arsDetail/?title=36"
+  },
+  {
+   "name": "Arizona Medical Marijuana Act (Prop 203)",
+   "citation": "A.R.S. § 36-2801 et seq.",
+   "url": "https://www.azleg.gov/arsDetail/?title=36"
+  }
+ ],
+ "agency": {
+  "name": "Arizona Department of Health Services – Marijuana",
+  "url": "https://www.azdhs.gov/licensing/marijuana/"
+ },
+ "history": [
+  {
+   "date": "1996",
+   "title": "Prop 200",
+   "text": "Voters approved a medical marijuana measure, but it required a prescription doctors couldn't legally write, so it never worked."
+  },
+  {
+   "date": "2010-11-02",
+   "title": "Prop 203 – medical marijuana",
+   "text": "Passed by just over 4,000 votes."
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Prop 205 fails",
+   "text": "A legalization measure lost about 51% to 49%.",
+   "type": "setback"
+  },
+  {
+   "date": "2020-11-03",
+   "title": "Prop 207 passes",
+   "text": "About 60% of voters approved adult-use legalization."
+  },
+  {
+   "date": "2020-11-30",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2021-01-22",
+   "title": "First recreational sales"
+  },
+  {
+   "date": "2026-05",
+   "title": "Repeal effort dropped",
+   "text": "A proposed 2026 initiative to repeal parts of Prop 207 was abandoned before reaching the ballot."
+  }
+ ],
+ "outlook": "Legalization is well established. Because Prop 207 was voter-approved, the Legislature can only change it with a three-fourths vote that furthers its purpose."
+}

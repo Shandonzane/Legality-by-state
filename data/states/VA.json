@@ -1,0 +1,94 @@
+{
+ "code": "VA",
+ "name": "Virginia",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Possession legal since 2021; retail sales start July 1, 2027",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21+ in Virginia have been able to legally possess and grow cannabis since 2021, but there were no legal stores for recreational buyers. A 2026 law signed by Gov. Abigail Spanberger creates a retail market starting July 1, 2027. Medical patients can already buy from licensed dispensaries.",
+ "glance": {
+  "recreational": "Yes – age 21+ (stores open July 1, 2027)",
+  "medical": "Yes",
+  "possession": "1 oz (rising to 2 oz under the 2026 law)",
+  "homeGrow": "4 plants per household",
+  "purchase": "Medical dispensaries now; retail stores from July 1, 2027",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 1 ounce in public; more than 1 oz up to 1 pound is a civil fine. The 2026 law raises the limit to 2 ounces."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 4 plants per household, labeled and out of public view."
+   ]
+  },
+  {
+   "title": "Buying it",
+   "items": [
+    "Until retail opens, the only legal sales are to medical patients.",
+    "Regulators begin accepting retail license applications February 1, 2027; up to 350 stores may open from July 1, 2027.",
+    "Oversight of hemp products moved to the Cannabis Control Authority in 2026, with new limits on intoxicating hemp."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property. Using in public or while driving is illegal; the 2026 law sets fines for public consumption."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis Control Act",
+   "citation": "Va. Code Title 4.1, Subtitle II",
+   "url": "https://law.lis.virginia.gov/vacode/title4.1/"
+  },
+  {
+   "name": "Possession by adults",
+   "citation": "Va. Code § 4.1-1100",
+   "url": "https://law.lis.virginia.gov/vacode/title4.1/chapter11/section4.1-1100/"
+  }
+ ],
+ "agency": {
+  "name": "Virginia Cannabis Control Authority",
+  "url": "https://cca.virginia.gov"
+ },
+ "history": [
+  {
+   "date": "2020-07-01",
+   "title": "Decriminalization",
+   "text": "Possession of 1 oz or less became a $25 civil fine."
+  },
+  {
+   "date": "2020-10",
+   "title": "First medical dispensaries open"
+  },
+  {
+   "date": "2021-07-01",
+   "title": "Possession and home grow become legal",
+   "text": "First Southern state to legalize."
+  },
+  {
+   "date": "2024 & 2025",
+   "title": "Retail bills vetoed",
+   "text": "Gov. Glenn Youngkin vetoed retail market bills.",
+   "type": "setback"
+  },
+  {
+   "date": "2026-06-29",
+   "title": "Retail market enacted",
+   "text": "Retail provisions were folded into the state budget and became law with Gov. Spanberger's amendments."
+  },
+  {
+   "date": "2027-07-01",
+   "title": "Retail sales scheduled to begin",
+   "type": "pending"
+  }
+ ],
+ "outlook": "Watch for Cannabis Control Authority rules and the start of license applications in February 2027."
+}

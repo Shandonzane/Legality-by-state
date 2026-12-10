@@ -1,0 +1,89 @@
+{
+ "code": "NE",
+ "name": "Nebraska",
+ "status": "medical",
+ "decriminalized": true,
+ "headline": "Medical approved by voters in 2024; not yet operational",
+ "lastVerified": "2026-12-10",
+ "summary": "Nebraska voters legalized medical cannabis in 2024, but the program is still being set up and no dispensaries are open yet. Permanent rules were approved in July 2026 and are being amended. Recreational use is illegal, but a first offense for 1 ounce or less is only a fine.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Legal, but no dispensaries open yet",
+  "possession": "Patients: up to 5 oz. Non-patients: first offense ≤1 oz is a $300 fine",
+  "homeGrow": "No",
+  "purchase": "None yet",
+  "decriminalized": "Yes – first offense, 1 oz or less"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients with a written recommendation from a health care practitioner can legally possess up to 5 ounces.",
+    "The Nebraska Medical Cannabis Commission's rules cap the state at 12 dispensaries, allocated by judicial district.",
+    "As of late 2026, no dispensaries were operating, and lawsuits and rule changes continue to affect timing."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "First offense, 1 ounce or less: infraction with a $300 fine (no jail).",
+    "Second offense: misdemeanor with a fine up to $500; third offense: up to 7 days in jail.",
+    "More than 1 ounce is a misdemeanor; more than 1 pound is a felony."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Cannabis Patient Protection Act (Initiative 437)",
+   "citation": "Neb. Rev. Stat. § 71-24,101 et seq.",
+   "url": "https://nebraskalegislature.gov/laws/browse-statutes.php"
+  },
+  {
+   "name": "Medical Cannabis Regulation Act (Initiative 438)",
+   "citation": "Neb. Rev. Stat. § 71-24,108 et seq.",
+   "url": "https://nebraskalegislature.gov/laws/browse-statutes.php"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "Neb. Rev. Stat. § 28-416",
+   "url": "https://nebraskalegislature.gov/laws/statutes.php?statute=28-416"
+  }
+ ],
+ "agency": {
+  "name": "Nebraska Medical Cannabis Commission",
+  "url": "https://mcc.nebraska.gov"
+ },
+ "history": [
+  {
+   "date": "1978",
+   "title": "Decriminalization of small amounts"
+  },
+  {
+   "date": "2020-09",
+   "title": "Medical initiative removed from ballot",
+   "text": "The Nebraska Supreme Court ruled the measure violated the single-subject rule.",
+   "type": "setback"
+  },
+  {
+   "date": "2024-11-05",
+   "title": "Medical initiatives pass",
+   "text": "About 71% and 67% approved the two medical cannabis initiatives."
+  },
+  {
+   "date": "2025",
+   "title": "Legal challenges and emergency rules",
+   "text": "Opponents sued; the commission adopted emergency regulations."
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Permanent regulations approved",
+   "text": "Gov. Jim Pillen signed off on the commission's rules after the attorney general's review."
+  },
+  {
+   "date": "2026-11",
+   "title": "Rule amendments forwarded for approval",
+   "type": "pending"
+  }
+ ],
+ "outlook": "Licensing and the first harvests are expected before patients can buy products. Timing remains uncertain."
+}

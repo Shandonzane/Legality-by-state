@@ -1,0 +1,83 @@
+{
+ "code": "NM",
+ "name": "New Mexico",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2021",
+ "lastVerified": "2026-12-10",
+ "summary": "New Mexico legalized cannabis through its Legislature in 2021. Adults 21+ can have 2 ounces and grow up to 6 mature plants. Many past convictions were automatically expunged.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "2 oz, 16 g extract, 800 mg edibles",
+  "homeGrow": "6 mature plants per adult; 12 per home",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "2 ounces of flower, 16 grams of extract and 800 mg of edibles. More can be kept at home out of view."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 6 mature plants per adult, max 12 per household."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property and licensed consumption areas. Not in public."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "The Expungement Act provided automatic expungement of many past marijuana offenses."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis Regulation Act",
+   "citation": "NMSA 1978, § 26-2C-1 et seq.",
+   "url": "https://nmonesource.com/nmos/nmsa/en/nav.do"
+  },
+  {
+   "name": "Lynn and Erin Compassionate Use Act",
+   "citation": "NMSA 1978, § 26-2B-1 et seq.",
+   "url": "https://nmonesource.com/nmos/nmsa/en/nav.do"
+  }
+ ],
+ "agency": {
+  "name": "NM Regulation & Licensing Dept. – Cannabis Control Division",
+  "url": "https://www.rld.nm.gov/cannabis/"
+ },
+ "history": [
+  {
+   "date": "2007",
+   "title": "Medical cannabis law signed"
+  },
+  {
+   "date": "2019",
+   "title": "Decriminalization of up to 1/2 oz"
+  },
+  {
+   "date": "2021-04-12",
+   "title": "Legalization signed",
+   "text": "Gov. Michelle Lujan Grisham signed the Cannabis Regulation Act after a special session."
+  },
+  {
+   "date": "2021-06-29",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2022-04-01",
+   "title": "Retail sales begin"
+  }
+ ],
+ "outlook": "Regulators are focused on market oversight and enforcement against unlicensed growers."
+}

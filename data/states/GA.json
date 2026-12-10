@@ -1,0 +1,84 @@
+{
+ "code": "GA",
+ "name": "Georgia",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program expanded in 2026 (no THC cap, vaping allowed, no smoking)",
+ "lastVerified": "2026-12-10",
+ "summary": "Georgia's medical program used to allow only low-THC oil. A 2026 law (SB 220) removed the 5% THC cap, added more conditions, and allows vaping for registered patients. Smoking is still banned, and recreational use remains illegal.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes – registered patients; no smoking",
+  "possession": "Patients: up to 12,000 mg THC. Non-patients: 1 oz or less is a misdemeanor",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries and approved pharmacies",
+  "decriminalized": "No (some cities have local fines)"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients must be certified by a doctor and register with the Georgia Department of Public Health.",
+    "SB 220 (effective July 1, 2026) replaced the 5% THC limit with a 12,000-milligram possession limit and allowed vaporized products; regulators are writing rules for new product types.",
+    "Conditions include cancer, seizure disorders, ALS, MS, Parkinson's, sickle cell disease, Crohn's, PTSD, intractable pain, autism, lupus, and others. The law removed old 'end-stage' requirements for several conditions.",
+    "Smoking or burning cannabis is still not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "1 ounce or less: misdemeanor (up to 12 months in jail and a $1,000 fine).",
+    "More than 1 ounce: felony (1–10 years).",
+    "Atlanta, Savannah and some other cities have reduced local penalties for small amounts."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Putting Georgia's Patients First Act (SB 220, 2026)",
+   "citation": "SB 220, amending O.C.G.A. Title 16, Ch. 12 and Title 31",
+   "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247231"
+  },
+  {
+   "name": "Georgia's Hope Act (HB 324, 2019)",
+   "citation": "O.C.G.A. § 16-12-200 et seq.",
+   "url": "https://www.legis.ga.gov/"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "O.C.G.A. §§ 16-13-2, 16-13-30",
+   "url": "https://www.legis.ga.gov/"
+  }
+ ],
+ "agency": {
+  "name": "Georgia Access to Medical Cannabis Commission",
+  "url": "https://www.gmcc.ga.gov"
+ },
+ "history": [
+  {
+   "date": "2015-04",
+   "title": "Haleigh's Hope Act",
+   "text": "Allowed registered patients to possess low-THC oil (5% THC max) but gave no legal way to buy it."
+  },
+  {
+   "date": "2019-04-17",
+   "title": "Georgia's Hope Act",
+   "text": "Allowed in-state production and sale of low-THC oil."
+  },
+  {
+   "date": "2023-04",
+   "title": "First legal sales of low-THC oil"
+  },
+  {
+   "date": "2026-05-12",
+   "title": "SB 220 signed",
+   "text": "Gov. Brian Kemp signed the Putting Georgia's Patients First Act."
+  },
+  {
+   "date": "2026-07-01",
+   "title": "Expanded program takes effect",
+   "text": "Georgia joined the states with a comprehensive medical cannabis program."
+  }
+ ],
+ "outlook": "Regulators are finishing rules for vaporized products. The governor has said he does not support recreational legalization."
+}

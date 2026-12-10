@@ -1,0 +1,99 @@
+{
+ "code": "CO",
+ "name": "Colorado",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2012 (Amendment 64)",
+ "lastVerified": "2026-12-10",
+ "summary": "Colorado was one of the first two states to legalize cannabis for adults. People 21 and older can have up to 2 ounces and grow up to 6 plants. Using it in public is still illegal, but licensed hospitality spaces can allow consumption.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "2 oz",
+  "homeGrow": "6 per adult (3 flowering); 12 max per home",
+  "purchase": "Licensed retail stores",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 2 ounces of marijuana (raised from 1 oz in 2021).",
+    "Retail purchases are limited per transaction, especially for concentrates."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 6 plants per adult, with no more than 3 flowering. Most homes are capped at 12 plants total.",
+    "Plants must be in an enclosed, locked space."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only, unless a licensed hospitality business allows it.",
+    "Public use is a petty offense with a fine."
+   ]
+  },
+  {
+   "title": "Driving",
+   "items": [
+    "Colorado law lets juries infer impairment if a driver's blood has 5 ng/mL or more of active THC."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Amendment 64",
+   "citation": "Colo. Const. art. XVIII, § 16",
+   "url": "https://leg.colorado.gov/"
+  },
+  {
+   "name": "Colorado Marijuana Code",
+   "citation": "C.R.S. Title 44, Article 10",
+   "url": "https://leg.colorado.gov/agencies/office-legislative-legal-services/colorado-revised-statutes"
+  },
+  {
+   "name": "Medical use of marijuana (Amendment 20)",
+   "citation": "Colo. Const. art. XVIII, § 14",
+   "url": "https://leg.colorado.gov/"
+  }
+ ],
+ "agency": {
+  "name": "Colorado Marijuana Enforcement Division",
+  "url": "https://med.colorado.gov"
+ },
+ "history": [
+  {
+   "date": "2000-11-07",
+   "title": "Amendment 20 – medical marijuana",
+   "text": "About 54% of voters approved medical use."
+  },
+  {
+   "date": "2006",
+   "title": "Amendment 44 fails",
+   "text": "An early possession legalization measure lost.",
+   "type": "setback"
+  },
+  {
+   "date": "2012-11-06",
+   "title": "Amendment 64 passes",
+   "text": "About 55% approved adult-use legalization, the same night as Washington state."
+  },
+  {
+   "date": "2012-12-10",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2014-01-01",
+   "title": "First legal recreational sales in the world"
+  },
+  {
+   "date": "2021",
+   "title": "Possession limit raised to 2 oz",
+   "text": "HB 21-1090 also made it easier to seal old records."
+  }
+ ],
+ "outlook": "Debate centers on high-potency products, taxes and social consumption rules."
+}

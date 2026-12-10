@@ -1,0 +1,79 @@
+{
+ "code": "KY",
+ "name": "Kentucky",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program launched in 2025 (no smoking)",
+ "lastVerified": "2026-12-10",
+ "summary": "Kentucky's medical cannabis program took effect January 1, 2025, and dispensaries have been opening since. Patients can vaporize flower or use other products, but smoking is not allowed. Recreational use is illegal and Kentucky has no decriminalization law.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes – no smoking",
+  "possession": "Non-patients: up to 8 oz is a misdemeanor",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Qualifying conditions: cancer, chronic or severe pain, epilepsy or seizure disorders, MS or muscle spasms, chronic nausea or cyclical vomiting, PTSD, plus conditions added later by the state.",
+    "Patients need a written certification from a registered provider and a state card.",
+    "Patients can have up to a 30-day supply, and keep up to a 70-day supply at home.",
+    "Raw flower can be vaporized but not smoked. Home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "Possessing less than 8 ounces is a Class B misdemeanor (up to 45 days in jail, $250 fine).",
+    "Growing 5 or more plants or selling is a felony."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medicinal Cannabis Program (SB 47, 2023)",
+   "citation": "KRS Chapter 218B",
+   "url": "https://apps.legislature.ky.gov/law/statutes/",
+   "note": "Browse to Chapter 218B."
+  },
+  {
+   "name": "Possession of marijuana",
+   "citation": "KRS 218A.1422",
+   "url": "https://apps.legislature.ky.gov/law/statutes/"
+  }
+ ],
+ "agency": {
+  "name": "Kentucky Medical Cannabis Program",
+  "url": "https://kymedcan.ky.gov"
+ },
+ "history": [
+  {
+   "date": "2014",
+   "title": "CBD for seizures",
+   "text": "Allowed CBD oil in clinical trials or with a doctor's recommendation."
+  },
+  {
+   "date": "2022-11",
+   "title": "Executive order",
+   "text": "Gov. Andy Beshear allowed residents with qualifying conditions to possess up to 8 oz bought legally in another state."
+  },
+  {
+   "date": "2023-03-31",
+   "title": "Medical cannabis signed",
+   "text": "Gov. Beshear signed SB 47."
+  },
+  {
+   "date": "2025-01-01",
+   "title": "Program takes effect"
+  },
+  {
+   "date": "2026-05",
+   "title": "Dispensaries expand",
+   "text": "About a dozen dispensaries were open by spring 2026, with more licensed."
+  }
+ ],
+ "outlook": "Dispensaries will keep opening. Recreational and decriminalization bills have not advanced."
+}

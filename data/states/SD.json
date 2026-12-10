@@ -1,0 +1,78 @@
+{
+ "code": "SD",
+ "name": "South Dakota",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program; recreational rejected or overturned three times",
+ "lastVerified": "2026-12-10",
+ "summary": "South Dakota voters approved medical cannabis in 2020, and patients can buy from dispensaries or grow a few plants. Voters also passed recreational legalization in 2020, but the state Supreme Court struck it down, and later attempts failed in 2022 and 2024.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Patients: 3 oz. Non-patients: ≤2 oz is a misdemeanor",
+  "homeGrow": "Patients: at least 2 flowering plants (more with doctor's OK)",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Conditions include cancer, chronic pain, PTSD, epilepsy, MS, Crohn's, ALS, HIV/AIDS and others.",
+    "Patients can have 3 ounces and grow plants at home if their card allows it.",
+    "South Dakota recognizes medical cards from other states."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "2 ounces or less: Class 1 misdemeanor (up to 1 year in jail, $2,000 fine).",
+    "Having cannabis in your system can itself be a misdemeanor ('ingestion' law)."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Cannabis (IM 26)",
+   "citation": "SDCL ch. 34-20G",
+   "url": "https://sdlegislature.gov/Statutes/34-20G"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "SDCL § 22-42-6",
+   "url": "https://sdlegislature.gov/Statutes/22-42-6"
+  }
+ ],
+ "agency": {
+  "name": "South Dakota Medical Cannabis Program",
+  "url": "https://medcannabis.sd.gov"
+ },
+ "history": [
+  {
+   "date": "2020-11-03",
+   "title": "Medical and recreational both pass",
+   "text": "IM 26 (medical) got about 70%; Amendment A (recreational) got about 54%."
+  },
+  {
+   "date": "2021-11-24",
+   "title": "Amendment A struck down",
+   "text": "The state Supreme Court ruled it violated the single-subject rule.",
+   "type": "setback"
+  },
+  {
+   "date": "2022-07",
+   "title": "First medical dispensaries open"
+  },
+  {
+   "date": "2022-11-08",
+   "title": "IM 27 fails",
+   "type": "setback"
+  },
+  {
+   "date": "2024-11-05",
+   "title": "IM 29 fails",
+   "type": "setback"
+  }
+ ],
+ "outlook": "Supporters may return to the ballot, but voter support has dropped since 2020."
+}

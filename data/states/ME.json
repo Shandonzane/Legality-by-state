@@ -1,0 +1,85 @@
+{
+ "code": "ME",
+ "name": "Maine",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2016",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older can have up to 2.5 ounces and grow up to 3 flowering plants. Maine also has one of the most accessible medical programs in the country. A 2026 effort to repeal legalization did not qualify for the ballot.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes (any condition a provider approves)",
+  "possession": "2.5 oz (up to 5 g concentrate)",
+  "homeGrow": "3 mature, 12 immature, unlimited seedlings",
+  "purchase": "Licensed adult-use and medical stores",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 2.5 ounces, of which no more than 5 grams can be concentrate."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 3 mature plants, 12 immature plants and unlimited seedlings per adult."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Public use brings a civil fine."
+   ]
+  },
+  {
+   "title": "Medical program",
+   "items": [
+    "Providers can certify patients for any condition. Caregivers and medical dispensaries serve patients."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Marijuana Legalization Act (adult use)",
+   "citation": "28-B M.R.S.",
+   "url": "https://legislature.maine.gov/statutes/28-B/title28-Bch0sec0.html"
+  },
+  {
+   "name": "Maine Medical Use of Cannabis Act",
+   "citation": "22 M.R.S. ch. 558-C",
+   "url": "https://legislature.maine.gov/statutes/22/title22ch558-Csec0.html"
+  }
+ ],
+ "agency": {
+  "name": "Maine Office of Cannabis Policy",
+  "url": "https://www.maine.gov/dafs/ocp/"
+ },
+ "history": [
+  {
+   "date": "1999",
+   "title": "Medical marijuana approved by voters"
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Question 1 passes",
+   "text": "Adult-use legalization won by about 4,000 votes after a recount."
+  },
+  {
+   "date": "2017-01-30",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2020-10-09",
+   "title": "Retail sales begin",
+   "text": "Delayed for years by vetoes and rulemaking."
+  },
+  {
+   "date": "2026",
+   "title": "Repeal effort fails to qualify",
+   "text": "A petition to repeal legalization did not make the 2026 ballot."
+  }
+ ],
+ "outlook": "Lawmakers continue to adjust testing and tracking rules for the medical program."
+}

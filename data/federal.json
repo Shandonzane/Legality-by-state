@@ -1,0 +1,41 @@
+{
+ "lastVerified": "2026-12-10",
+ "summary": "Marijuana is still illegal under federal law for recreational use, even in states that have legalized it. In April 2026 the federal government moved FDA-approved cannabis drugs and marijuana sold under a state medical license to Schedule III, a less strict category. A separate DEA proceeding on moving all marijuana to Schedule III has not been decided.",
+ "sections": [
+  {"title": "What federal law says right now", "items": [
+   "Adult-use (recreational) marijuana remains a Schedule I controlled substance under the Controlled Substances Act.",
+   "Since April 28, 2026, marijuana in FDA-approved drugs and marijuana handled under a qualifying state medical cannabis license are in Schedule III.",
+   "Schedule III is not legalization. Marijuana is still federally controlled, and it is still illegal to carry it across state lines, even between two legal states."
+  ]},
+  {"title": "What this means for you", "items": [
+   "Federal land (national parks, military bases, federal buildings, many tribal and border areas) follows federal law.",
+   "Federal employees, many federal contractors, commercial drivers and pilots can still be fired or disqualified for cannabis use.",
+   "Federal firearm forms ask about marijuana use; being an 'unlawful user' can still bar gun purchases. Courts are divided on this rule.",
+   "Crossing an international border with cannabis is a federal crime."
+  ]},
+  {"title": "Hemp and delta-8", "items": [
+   "The 2018 Farm Bill made hemp (cannabis with 0.3% or less delta-9 THC) legal, which opened the door to hemp-derived THC products.",
+   "A November 2025 federal law rewrote the definition of hemp. Synthetic cannabinoids were excluded starting November 12, 2026.",
+   "Starting December 11, 2026, hemp is measured by total THC and finished products are capped at 0.4 mg of total THC per container, which removes most intoxicating hemp products from federal protection unless Congress acts."
+  ]}
+ ],
+ "laws": [
+  {"name": "Controlled Substances Act", "citation": "21 U.S.C. § 801 et seq.; § 812 (schedules)", "url": "https://www.law.cornell.edu/uscode/text/21/812"},
+  {"name": "Schedule III placement of medical and FDA-approved marijuana", "citation": "91 Fed. Reg. 22714 (Apr. 28, 2026)", "url": "https://www.federalregister.gov/"},
+  {"name": "Hemp definition change", "citation": "Pub. L. 119-37, Div. B, § 781 (Nov. 12, 2025); delayed in part by Pub. L. 119-103", "url": "https://www.congress.gov/crs-product/IF13136"}
+ ],
+ "history": [
+  {"date": "1937", "title": "Marihuana Tax Act", "text": "Effectively banned cannabis nationwide through a prohibitive tax."},
+  {"date": "1970", "title": "Controlled Substances Act", "text": "Placed marijuana in Schedule I."},
+  {"date": "2013-08", "title": "Cole Memo", "text": "The Justice Department said it would generally not interfere with state-legal markets (rescinded in 2018)."},
+  {"date": "2014-12", "title": "Medical marijuana budget protection", "text": "Congress barred the Justice Department from spending money to interfere with state medical programs; renewed every year since."},
+  {"date": "2018-12-20", "title": "2018 Farm Bill legalizes hemp"},
+  {"date": "2022-10-06", "title": "Federal pardons", "text": "President Biden pardoned federal simple-possession convictions and asked for a scheduling review."},
+  {"date": "2023-08", "title": "HHS recommends Schedule III"},
+  {"date": "2025-11-12", "title": "Congress redefines hemp", "text": "Set a one-year transition before most intoxicating hemp products lose federal protection."},
+  {"date": "2025-12", "title": "Executive order on rescheduling", "text": "President Trump signed an order directing the Attorney General to speed up rescheduling."},
+  {"date": "2026-04-28", "title": "Medical marijuana moved to Schedule III", "text": "Applies to FDA-approved products and marijuana under qualifying state medical licenses."},
+  {"date": "2026-07", "title": "DEA hearing on all marijuana", "text": "Hearings were held on moving all marijuana to Schedule III; no decision yet."},
+  {"date": "2026-12-11", "title": "Hemp THC limits take effect", "text": "Unless Congress changes the law first.", "type": "pending"}
+ ]
+}

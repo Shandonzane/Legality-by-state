@@ -1,0 +1,63 @@
+{
+ "code": "SC",
+ "name": "South Carolina",
+ "status": "limited",
+ "decriminalized": false,
+ "headline": "CBD for seizures only; medical bills keep stalling",
+ "lastVerified": "2026-12-10",
+ "summary": "South Carolina only allows low-THC CBD oil for certain seizure disorders. Recreational and broader medical use are illegal. A first offense for 1 ounce or less can still bring up to 30 days in jail.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Limited – CBD oil for seizure disorders",
+  "possession": "First offense ≤1 oz: up to 30 days in jail",
+  "homeGrow": "No",
+  "purchase": "None legal (hemp CBD only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical (limited)",
+   "items": [
+    "Julian's Law allows CBD oil with no more than 0.9% THC for severe epilepsy and similar conditions with a doctor's written certification."
+   ]
+  },
+  {
+   "title": "Penalties",
+   "items": [
+    "First offense, 1 ounce or less: misdemeanor (up to 30 days in jail or a $100–$200 fine). Conditional discharge may be available.",
+    "Second offense: up to 1 year. Larger amounts can be felonies."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Possession penalties",
+   "citation": "S.C. Code § 44-53-370",
+   "url": "https://www.scstatehouse.gov/code/t44c053.php"
+  },
+  {
+   "name": "Julian's Law (CBD oil)",
+   "citation": "S.C. Code § 44-53-1810 et seq.",
+   "url": "https://www.scstatehouse.gov/code/t44c053.php"
+  }
+ ],
+ "history": [
+  {
+   "date": "2014",
+   "title": "Julian's Law",
+   "text": "Allowed CBD oil for severe seizure disorders."
+  },
+  {
+   "date": "2022 & 2024",
+   "title": "Medical bill passes Senate",
+   "text": "The Compassionate Care Act cleared the Senate but did not get a House vote.",
+   "type": "setback"
+  },
+  {
+   "date": "2026",
+   "title": "Medical bill stalls again",
+   "type": "setback"
+  }
+ ],
+ "outlook": "A comprehensive medical bill remains possible; the House has been the obstacle."
+}

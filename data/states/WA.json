@@ -1,0 +1,83 @@
+{
+ "code": "WA",
+ "name": "Washington",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2012 (I-502)",
+ "lastVerified": "2026-12-10",
+ "summary": "Washington and Colorado were the first states to legalize cannabis for adults, in 2012. Adults 21+ can have 1 ounce of flower plus set amounts of edibles and concentrates. Home growing is only allowed for registered medical patients.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz flower, 7 g concentrate, 16 oz edibles, 72 oz liquids",
+  "homeGrow": "Medical patients only",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1 ounce of flower, 7 grams of concentrate, 16 ounces of solid edibles and 72 ounces of infused liquid."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Not allowed for recreational users. Registered medical patients can grow 6 plants (up to 15 with authorization)."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property only. Public use is a civil infraction."
+   ]
+  },
+  {
+   "title": "Driving",
+   "items": [
+    "Driving with 5 ng/mL or more of THC in the blood is a DUI under state law."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Uniform Controlled Substances Act – cannabis",
+   "citation": "RCW 69.50.360 et seq.",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=69.50.360"
+  },
+  {
+   "name": "Medical cannabis",
+   "citation": "RCW 69.51A",
+   "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=69.51A"
+  }
+ ],
+ "agency": {
+  "name": "Washington State Liquor and Cannabis Board",
+  "url": "https://lcb.wa.gov"
+ },
+ "history": [
+  {
+   "date": "1998-11",
+   "title": "Medical marijuana approved (I-692)"
+  },
+  {
+   "date": "2012-11-06",
+   "title": "I-502 passes",
+   "text": "About 56% approved legalization."
+  },
+  {
+   "date": "2012-12-06",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2014-07-08",
+   "title": "Retail sales begin"
+  },
+  {
+   "date": "2015",
+   "title": "Medical market merged into recreational"
+  }
+ ],
+ "outlook": "Home grow bills have been introduced repeatedly without passing."
+}

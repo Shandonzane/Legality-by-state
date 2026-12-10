@@ -1,0 +1,84 @@
+{
+ "code": "MI",
+ "name": "Michigan",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2018",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21+ can carry 2.5 ounces, keep up to 10 ounces at home, and grow up to 12 plants per household. Michigan has one of the largest legal markets in the country. Cities can choose to ban stores.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "2.5 oz (15 g concentrate) in public; 10 oz at home",
+  "homeGrow": "12 plants per household",
+  "purchase": "Licensed provisioning centers and retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "2.5 ounces in public (no more than 15 grams concentrate); 10 ounces at home, locked if over 2.5 oz."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 12 plants per residence, out of public view."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property and licensed consumption establishments. Not in public or vehicles."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "A 2023 'Clean Slate' law automatically set aside many old marijuana misdemeanors."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Michigan Regulation and Taxation of Marihuana Act",
+   "citation": "MCL 333.27951 et seq. (Initiated Law 1 of 2018)",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Initiated-Law-1-of-2018"
+  },
+  {
+   "name": "Michigan Medical Marihuana Act",
+   "citation": "MCL 333.26421 et seq.",
+   "url": "https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-Initiated-Law-1-of-2008"
+  }
+ ],
+ "agency": {
+  "name": "Cannabis Regulatory Agency",
+  "url": "https://www.michigan.gov/cra"
+ },
+ "history": [
+  {
+   "date": "2008-11-04",
+   "title": "Medical marijuana approved",
+   "text": "63% of voters approved the Medical Marihuana Act."
+  },
+  {
+   "date": "2018-11-06",
+   "title": "Proposal 1 passes",
+   "text": "About 56% approved adult-use legalization."
+  },
+  {
+   "date": "2018-12-06",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2019-12-01",
+   "title": "Retail sales begin"
+  },
+  {
+   "date": "2023-04",
+   "title": "Clean Slate automatic expungements begin"
+  }
+ ],
+ "outlook": "Debate focuses on a new wholesale tax, licensing caps and the hemp market."
+}

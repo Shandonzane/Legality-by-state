@@ -1,0 +1,79 @@
+{
+ "code": "PA",
+ "name": "Pennsylvania",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical only; legalization stalled again in 2026",
+ "lastVerified": "2026-12-10",
+ "summary": "Pennsylvania has a large medical marijuana program but recreational use is illegal, even though nearly every neighboring state has legalized. Smokable flower can be bought by patients but must be vaporized, not smoked. Philadelphia and Pittsburgh have reduced local penalties.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Non-patients: ≤30 g is a misdemeanor",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "No (local fines in some cities)"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Qualifying conditions include anxiety disorders, cancer, chronic pain, PTSD, epilepsy, MS, Crohn's, autism, Tourette's, opioid use disorder, and more.",
+    "Patients can buy up to a 90-day supply. Flower is sold for vaporizing; smoking it is not allowed.",
+    "Home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "30 grams or less: misdemeanor (up to 30 days in jail and $500 fine).",
+    "Philadelphia, Pittsburgh and some other cities treat small amounts as a civil fine."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Marijuana Act (Act 16 of 2016)",
+   "citation": "35 P.S. § 10231.101 et seq.",
+   "url": "https://www.legis.state.pa.us/cfdocs/legis/LI/uconsCheck.cfm?txtType=HTM&yr=2016&sessInd=0&smthLwInd=0&act=16"
+  },
+  {
+   "name": "Controlled Substance, Drug, Device and Cosmetic Act",
+   "citation": "35 P.S. § 780-113(a)(31)",
+   "url": "https://www.legis.state.pa.us/"
+  }
+ ],
+ "agency": {
+  "name": "PA Department of Health – Medical Marijuana Program",
+  "url": "https://www.pa.gov/agencies/health/programs/medical-marijuana"
+ },
+ "history": [
+  {
+   "date": "2016-04-17",
+   "title": "Medical Marijuana Act signed",
+   "text": "Gov. Tom Wolf signed SB 3."
+  },
+  {
+   "date": "2018-02",
+   "title": "First dispensaries open"
+  },
+  {
+   "date": "2023–2026",
+   "title": "Governor proposes legalization",
+   "text": "Gov. Josh Shapiro included adult-use legalization in four budget proposals; each time it was left out.",
+   "type": "setback"
+  },
+  {
+   "date": "2026-07-12",
+   "title": "Budget signed without legalization",
+   "type": "setback"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Democrats win Senate majority",
+   "text": "Election results improved legalization's chances for the 2027 session.",
+   "type": "pending"
+  }
+ ],
+ "outlook": "With both chambers and the governor now aligned, many observers see 2027 as Pennsylvania's best chance yet."
+}

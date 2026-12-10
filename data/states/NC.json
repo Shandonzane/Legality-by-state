@@ -1,0 +1,79 @@
+{
+ "code": "NC",
+ "name": "North Carolina",
+ "status": "limited",
+ "decriminalized": true,
+ "headline": "CBD for epilepsy only; small amounts are a fine; tribal land is different",
+ "lastVerified": "2026-12-10",
+ "summary": "North Carolina has no medical marijuana program beyond low-THC CBD for epilepsy, and recreational use is illegal. Possessing half an ounce or less is a misdemeanor with no jail time. On the Eastern Band of Cherokee Indians' land, tribal law allows cannabis sales.",
+ "glance": {
+  "recreational": "No (except on Eastern Band of Cherokee land)",
+  "medical": "Limited – CBD oil for intractable epilepsy",
+  "possession": "≤1/2 oz: misdemeanor, max $200 fine, no jail",
+  "homeGrow": "No",
+  "purchase": "None legal under state law",
+  "decriminalized": "Yes – 1/2 oz or less (no jail)"
+ },
+ "sections": [
+  {
+   "title": "Medical (limited)",
+   "items": [
+    "People with intractable epilepsy can use hemp extract with less than 0.9% THC and at least 5% CBD, with a neurologist's recommendation."
+   ]
+  },
+  {
+   "title": "Penalties",
+   "items": [
+    "1/2 ounce or less: Class 3 misdemeanor, fine up to $200, no jail (it still creates a criminal record).",
+    "1/2 ounce to 1.5 ounces: Class 1 misdemeanor. Over 1.5 ounces: felony."
+   ]
+  },
+  {
+   "title": "Eastern Band of Cherokee Indians",
+   "items": [
+    "The tribe legalized medical cannabis in 2021 and adult use by tribal vote in 2023, with sales at its tribal dispensary.",
+    "State and federal law still apply off tribal land, so carrying it elsewhere in North Carolina is illegal."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Possession penalties",
+   "citation": "N.C. Gen. Stat. § 90-95",
+   "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-95.html"
+  },
+  {
+   "name": "Hemp extract for intractable epilepsy",
+   "citation": "N.C. Gen. Stat. § 90-94.1",
+   "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_90/GS_90-94.1.html"
+  }
+ ],
+ "history": [
+  {
+   "date": "1977",
+   "title": "Small possession decriminalized (no jail)"
+  },
+  {
+   "date": "2014",
+   "title": "Hope 4 Haley and Friends Act",
+   "text": "Allowed CBD oil for intractable epilepsy."
+  },
+  {
+   "date": "2022 & 2023",
+   "title": "Medical bill passes Senate",
+   "text": "The House did not vote on it.",
+   "type": "setback"
+  },
+  {
+   "date": "2023-09",
+   "title": "Cherokee voters approve adult use on tribal land"
+  },
+  {
+   "date": "2026",
+   "title": "Medical bill carries over",
+   "text": "A comprehensive medical bill remained pending in the 2026 session.",
+   "type": "pending"
+  }
+ ],
+ "outlook": "Medical cannabis is the most likely next step; it has passed the Senate before but stalled in the House."
+}

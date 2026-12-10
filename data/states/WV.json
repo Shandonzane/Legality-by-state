@@ -1,0 +1,65 @@
+{
+ "code": "WV",
+ "name": "West Virginia",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program since 2017 (no smoking)",
+ "lastVerified": "2026-12-10",
+ "summary": "West Virginia has a medical cannabis program for patients with qualifying conditions. Patients can buy flower to vaporize, but smoking is not allowed. Recreational use is illegal.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes – no smoking",
+  "possession": "Non-patients: misdemeanor, up to 6 months",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Conditions include cancer, chronic pain, PTSD, epilepsy, MS, Crohn's, sickle cell anemia, terminal illness and more.",
+    "Patients can buy up to a 30-day supply. Dry leaf/flower may be vaporized but not smoked.",
+    "Home growing is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "Possession is a misdemeanor (up to 6 months in jail). First offenders may get conditional discharge."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Medical Cannabis Act",
+   "citation": "W. Va. Code ch. 16A",
+   "url": "https://code.wvlegislature.gov/16A/"
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "W. Va. Code § 60A-4-401",
+   "url": "https://code.wvlegislature.gov/60A-4-401/"
+  }
+ ],
+ "agency": {
+  "name": "West Virginia Office of Medical Cannabis",
+  "url": "https://omc.wv.gov"
+ },
+ "history": [
+  {
+   "date": "2017-04-19",
+   "title": "Medical Cannabis Act signed",
+   "text": "Gov. Jim Justice signed SB 386."
+  },
+  {
+   "date": "2019",
+   "title": "Program changes allow dry leaf"
+  },
+  {
+   "date": "2021-11",
+   "title": "First dispensary sales"
+  }
+ ],
+ "outlook": "Recreational bills have been filed but have not advanced."
+}

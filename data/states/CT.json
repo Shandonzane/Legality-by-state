@@ -1,0 +1,90 @@
+{
+ "code": "CT",
+ "name": "Connecticut",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2021",
+ "lastVerified": "2026-12-10",
+ "summary": "Adults 21 and older can carry up to 1.5 ounces and keep up to 5 ounces at home or locked in a car. Home growing is allowed. Many old low-level marijuana convictions were erased automatically.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1.5 oz on you; 5 oz locked at home or in car trunk/glovebox",
+  "homeGrow": "3 mature + 3 immature per adult; 12 per home",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1.5 ounces on your person.",
+    "Up to 5 ounces in a locked container at home or in your car's trunk or glovebox."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 3 mature and 3 immature plants per adult, with a 12-plant cap per household, grown indoors and out of view."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Not in public places where tobacco is banned, or in state parks, beaches and vehicles.",
+    "Towns can ban use on public property."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Convictions for possessing under 4 ounces from 2000 through September 2015 were automatically erased starting in 2023. Others can petition."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Responsible and Equitable Regulation of Adult-Use Cannabis Act (SB 1201)",
+   "citation": "Conn. Gen. Stat. ch. 420h; Public Act 21-1 (June Special Session)",
+   "url": "https://www.cga.ct.gov/current/pub/chap_420h.htm"
+  },
+  {
+   "name": "Palliative Use of Marijuana",
+   "citation": "Conn. Gen. Stat. ch. 420f",
+   "url": "https://www.cga.ct.gov/current/pub/chap_420f.htm"
+  }
+ ],
+ "agency": {
+  "name": "Connecticut Department of Consumer Protection – Cannabis",
+  "url": "https://portal.ct.gov/cannabis"
+ },
+ "history": [
+  {
+   "date": "2011",
+   "title": "Decriminalization",
+   "text": "Possession of under 1/2 oz became a civil fine."
+  },
+  {
+   "date": "2012",
+   "title": "Medical marijuana law signed"
+  },
+  {
+   "date": "2021-06-22",
+   "title": "Adult-use law signed",
+   "text": "Gov. Ned Lamont signed SB 1201, passed by the Legislature."
+  },
+  {
+   "date": "2021-07-01",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2023-01-10",
+   "title": "Retail sales begin"
+  },
+  {
+   "date": "2023-07-01",
+   "title": "Home growing allowed for all adults"
+  }
+ ],
+ "outlook": "The market is established; lawmakers continue adjusting potency rules and hemp regulation."
+}

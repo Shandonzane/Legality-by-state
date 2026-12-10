@@ -1,0 +1,413 @@
+{
+ "updated": "2026-12-10",
+ "states": [
+  {
+   "code": "AL",
+   "name": "Alabama",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program (no smokable flower); first dispensaries opened 2026",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "AK",
+   "name": "Alaska",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2015",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "AZ",
+   "name": "Arizona",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2020 (Prop 207)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "AR",
+   "name": "Arkansas",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program in the state constitution; recreational rejected in 2022",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "CA",
+   "name": "California",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2016 (Prop 64)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "CO",
+   "name": "Colorado",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2012 (Amendment 64)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "CT",
+   "name": "Connecticut",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2021",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "DE",
+   "name": "Delaware",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2023; sales began August 2025",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "FL",
+   "name": "Florida",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Large medical program; recreational failed at the 2024 ballot",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "GA",
+   "name": "Georgia",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program expanded in 2026 (no THC cap, vaping allowed, no smoking)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "HI",
+   "name": "Hawaii",
+   "status": "medical",
+   "decriminalized": true,
+   "headline": "Medical since 2000; up to 3 grams decriminalized",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "ID",
+   "name": "Idaho",
+   "status": "illegal",
+   "decriminalized": false,
+   "headline": "No medical program; among the strictest states",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "IL",
+   "name": "Illinois",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2020",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "IN",
+   "name": "Indiana",
+   "status": "illegal",
+   "decriminalized": false,
+   "headline": "No medical program; only low-THC hemp CBD is legal",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "IA",
+   "name": "Iowa",
+   "status": "limited",
+   "decriminalized": false,
+   "headline": "Limited medical cannabidiol program (THC capped)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "KS",
+   "name": "Kansas",
+   "status": "illegal",
+   "decriminalized": false,
+   "headline": "No medical program; limited legal defense for CBD oil",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "KY",
+   "name": "Kentucky",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program launched in 2025 (no smoking)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "LA",
+   "name": "Louisiana",
+   "status": "medical",
+   "decriminalized": true,
+   "headline": "Medical program (flower allowed); 14 g or less decriminalized",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "ME",
+   "name": "Maine",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2016",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MD",
+   "name": "Maryland",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since July 2023",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MA",
+   "name": "Massachusetts",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2016; voters rejected repeal in 2026",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MI",
+   "name": "Michigan",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2018",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MN",
+   "name": "Minnesota",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since August 2023",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MS",
+   "name": "Mississippi",
+   "status": "medical",
+   "decriminalized": true,
+   "headline": "Medical program since 2022; first-offense small possession is a fine",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MO",
+   "name": "Missouri",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since December 2022",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "MT",
+   "name": "Montana",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2021",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NE",
+   "name": "Nebraska",
+   "status": "medical",
+   "decriminalized": true,
+   "headline": "Medical approved by voters in 2024; not yet operational",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NV",
+   "name": "Nevada",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2017",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NH",
+   "name": "New Hampshire",
+   "status": "medical",
+   "decriminalized": true,
+   "headline": "Medical only; small amounts decriminalized; legalization keeps stalling",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NJ",
+   "name": "New Jersey",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2021; up to 6 oz",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NM",
+   "name": "New Mexico",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2021",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NY",
+   "name": "New York",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2021",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "NC",
+   "name": "North Carolina",
+   "status": "limited",
+   "decriminalized": true,
+   "headline": "CBD for epilepsy only; small amounts are a fine; tribal land is different",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "ND",
+   "name": "North Dakota",
+   "status": "medical",
+   "decriminalized": true,
+   "headline": "Medical program; voters rejected recreational three times",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "OH",
+   "name": "Ohio",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2023; Legislature revised the law in 2026",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "OK",
+   "name": "Oklahoma",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "One of the most open medical programs; recreational rejected in 2023",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "OR",
+   "name": "Oregon",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2015",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "PA",
+   "name": "Pennsylvania",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical only; legalization stalled again in 2026",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "RI",
+   "name": "Rhode Island",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2022",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "SC",
+   "name": "South Carolina",
+   "status": "limited",
+   "decriminalized": false,
+   "headline": "CBD for seizures only; medical bills keep stalling",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "SD",
+   "name": "South Dakota",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program; recreational rejected or overturned three times",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "TN",
+   "name": "Tennessee",
+   "status": "limited",
+   "decriminalized": false,
+   "headline": "Very limited CBD law; possession can bring jail",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "TX",
+   "name": "Texas",
+   "status": "limited",
+   "decriminalized": false,
+   "headline": "Low-THC medical program expanded in 2025; hemp THC widely sold",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "UT",
+   "name": "Utah",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program run through cannabis pharmacies",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "VT",
+   "name": "Vermont",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2018",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "VA",
+   "name": "Virginia",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Possession legal since 2021; retail sales start July 1, 2027",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "WA",
+   "name": "Washington",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Legal for adults 21+ since 2012 (I-502)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "DC",
+   "name": "Washington, DC",
+   "status": "recreational",
+   "decriminalized": false,
+   "headline": "Possession and home growing legal; Congress blocks recreational sales",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "WV",
+   "name": "West Virginia",
+   "status": "medical",
+   "decriminalized": false,
+   "headline": "Medical program since 2017 (no smoking)",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "WI",
+   "name": "Wisconsin",
+   "status": "limited",
+   "decriminalized": false,
+   "headline": "CBD only; a few cities have local fines",
+   "lastVerified": "2026-12-10"
+  },
+  {
+   "code": "WY",
+   "name": "Wyoming",
+   "status": "limited",
+   "decriminalized": false,
+   "headline": "Hemp extract for epilepsy only",
+   "lastVerified": "2026-12-10"
+  }
+ ]
+}

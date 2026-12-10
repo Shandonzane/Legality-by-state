@@ -1,0 +1,91 @@
+{
+ "code": "TX",
+ "name": "Texas",
+ "status": "limited",
+ "decriminalized": false,
+ "headline": "Low-THC medical program expanded in 2025; hemp THC widely sold",
+ "lastVerified": "2026-12-10",
+ "summary": "Texas has a limited medical program (the Compassionate Use Program) that allows low-THC cannabis for a list of conditions. A 2025 law added chronic pain and other conditions and more dispensing businesses. Recreational marijuana is illegal, though hemp-derived THC products have been widely sold.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Limited – low-THC (Compassionate Use Program)",
+  "possession": "≤2 oz: misdemeanor, up to 180 days",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensing organizations (patients only)",
+  "decriminalized": "No (some cities don't arrest)"
+ },
+ "sections": [
+  {
+   "title": "Medical (Compassionate Use Program)",
+   "items": [
+    "Doctors registered with the state can prescribe low-THC cannabis for epilepsy, seizure disorders, MS, spasticity, ALS, autism, terminal cancer and other cancers, PTSD, incurable neurodegenerative diseases, and — under HB 46 (2025) — chronic pain, traumatic brain injury, Crohn's and other inflammatory bowel disease, and terminal illness or hospice care.",
+    "Products are limited in THC. HB 46 also allowed inhaled (vaporized) products and many more dispensing locations.",
+    "Smoking flower is not allowed."
+   ]
+  },
+  {
+   "title": "Penalties",
+   "items": [
+    "Up to 2 ounces: Class B misdemeanor (up to 180 days in jail, $2,000 fine).",
+    "Several cities, including Austin, Dallas and Houston, have policies limiting arrests for small amounts, though state officials have challenged some."
+   ]
+  },
+  {
+   "title": "Hemp-derived THC",
+   "items": [
+    "A 2025 ban passed by the Legislature was vetoed by Gov. Greg Abbott, who then ordered a 21+ age limit for hemp THC products.",
+    "Federal changes effective December 11, 2026 remove most intoxicating hemp THC products from federal protection."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Texas Compassionate Use Act",
+   "citation": "Tex. Occ. Code ch. 169; Tex. Health & Safety Code ch. 487",
+   "url": "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.169.htm"
+  },
+  {
+   "name": "HB 46 (2025) – program expansion",
+   "citation": "89th Legislature, Regular Session",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/pdf/HB00046F.pdf"
+  },
+  {
+   "name": "Possession of marijuana",
+   "citation": "Tex. Health & Safety Code § 481.121",
+   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.481.htm#481.121"
+  }
+ ],
+ "agency": {
+  "name": "Texas DPS – Compassionate Use Program",
+  "url": "https://www.dps.texas.gov/section/compassionate-use-program"
+ },
+ "history": [
+  {
+   "date": "2015-06",
+   "title": "Compassionate Use Act",
+   "text": "Allowed low-THC cannabis for intractable epilepsy."
+  },
+  {
+   "date": "2019 & 2021",
+   "title": "Conditions expanded",
+   "text": "Added cancer, PTSD, autism, MS and others."
+  },
+  {
+   "date": "2025-06-21",
+   "title": "HB 46 signed",
+   "text": "Expanded conditions and licensed up to 12 more dispensing organizations."
+  },
+  {
+   "date": "2025-06",
+   "title": "Hemp THC ban vetoed",
+   "text": "Gov. Abbott vetoed SB 3 and later required 21+ sales by executive order."
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Hemp-ban champion loses",
+   "text": "Lt. Gov. Dan Patrick, who led the push to ban hemp THC, lost his reelection bid.",
+   "type": "pending"
+  }
+ ],
+ "outlook": "The 2027 legislative session will likely revisit hemp rules and further medical expansion."
+}

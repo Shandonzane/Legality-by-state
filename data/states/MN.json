@@ -1,0 +1,85 @@
+{
+ "code": "MN",
+ "name": "Minnesota",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since August 2023",
+ "lastVerified": "2026-12-10",
+ "summary": "Minnesota legalized cannabis through its Legislature in 2023. Adults 21+ can carry up to 2 ounces and keep up to 2 pounds at home. State-licensed stores began opening in 2025.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "2 oz in public; 2 lbs at home",
+  "homeGrow": "8 plants per home (4 flowering)",
+  "purchase": "Licensed retailers, tribal stores and some city-run stores",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "2 ounces of flower, 8 grams of concentrate and 800 mg of THC in edibles in public.",
+    "Up to 2 pounds of flower at home."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 8 plants per residence, with no more than 4 flowering, in a locked area."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property. Not in public, in vehicles, or where smoking is banned. Cities can license consumption events."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Low-level convictions are being automatically expunged; a review board considers felony cases."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis Legalization (HF 100)",
+   "citation": "Minn. Stat. ch. 342",
+   "url": "https://www.revisor.mn.gov/statutes/cite/342"
+  }
+ ],
+ "agency": {
+  "name": "Office of Cannabis Management",
+  "url": "https://mn.gov/ocm/"
+ },
+ "history": [
+  {
+   "date": "1976",
+   "title": "Decriminalization of small amounts"
+  },
+  {
+   "date": "2014-05",
+   "title": "Medical cannabis law signed"
+  },
+  {
+   "date": "2022-07-01",
+   "title": "Hemp-derived THC edibles legalized"
+  },
+  {
+   "date": "2023-05-30",
+   "title": "Legalization signed",
+   "text": "Gov. Tim Walz signed HF 100."
+  },
+  {
+   "date": "2023-08-01",
+   "title": "Possession becomes legal",
+   "text": "Tribal nations opened the first stores soon after."
+  },
+  {
+   "date": "2025",
+   "title": "State-licensed retail sales begin",
+   "text": "The cannabis tax was raised from 10% to 15% the same year."
+  }
+ ],
+ "outlook": "The Office of Cannabis Management continues licensing; Minnesota regulates hemp THC products under its own state framework."
+}

@@ -1,0 +1,79 @@
+{
+ "code": "RI",
+ "name": "Rhode Island",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2022",
+ "lastVerified": "2026-12-10",
+ "summary": "Rhode Island legalized cannabis through its Legislature in 2022. Adults 21+ can carry 1 ounce, keep up to 10 ounces at home, and grow a few plants. Past possession convictions were automatically expunged.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz in public; 10 oz at home",
+  "homeGrow": "3 mature + 3 immature per household",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1 ounce in public and up to 10 ounces at home."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Up to 3 mature and 3 immature plants per household."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property. Public use is a civil fine."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Prior possession convictions were automatically expunged by July 2024."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Rhode Island Cannabis Act",
+   "citation": "R.I. Gen. Laws ch. 21-28.11",
+   "url": "http://webserver.rilegislature.gov/Statutes/TITLE21/21-28.11/INDEX.htm"
+  },
+  {
+   "name": "Edward O. Hawkins and Thomas C. Slater Medical Marijuana Act",
+   "citation": "R.I. Gen. Laws ch. 21-28.6",
+   "url": "http://webserver.rilegislature.gov/Statutes/TITLE21/21-28.6/INDEX.htm"
+  }
+ ],
+ "agency": {
+  "name": "Rhode Island Cannabis Control Commission",
+  "url": "https://ccc.ri.gov"
+ },
+ "history": [
+  {
+   "date": "2006",
+   "title": "Medical marijuana law"
+  },
+  {
+   "date": "2013",
+   "title": "Decriminalization of 1 oz or less"
+  },
+  {
+   "date": "2022-05-25",
+   "title": "Cannabis Act signed",
+   "text": "Gov. Dan McKee signed the law; possession became legal immediately."
+  },
+  {
+   "date": "2022-12-01",
+   "title": "Retail sales begin"
+  }
+ ],
+ "outlook": "The new Cannabis Control Commission is issuing additional retail licenses."
+}

@@ -1,0 +1,82 @@
+{
+ "code": "AR",
+ "name": "Arkansas",
+ "status": "medical",
+ "decriminalized": false,
+ "headline": "Medical program in the state constitution; recreational rejected in 2022",
+ "lastVerified": "2026-12-10",
+ "summary": "Arkansas has a medical cannabis program written into its state constitution. Patients with qualifying conditions can buy cannabis from licensed dispensaries. Recreational use is illegal, and voters turned down legalization in 2022.",
+ "glance": {
+  "recreational": "No",
+  "medical": "Yes",
+  "possession": "Patients: 2.5 oz per 14 days",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries (patients only)",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Medical program",
+   "items": [
+    "Patients need a written certification from a doctor and a state registry card.",
+    "Qualifying conditions include cancer, glaucoma, HIV/AIDS, hepatitis C, ALS, Tourette's, Crohn's, ulcerative colitis, PTSD, severe arthritis, fibromyalgia, Alzheimer's, and conditions causing severe pain, nausea, seizures or wasting.",
+    "Patients may buy up to 2.5 ounces every 14 days. Home growing is not allowed.",
+    "Arkansas accepts medical cards from other states for visiting patients (with a temporary registration)."
+   ]
+  },
+  {
+   "title": "Penalties for non-patients",
+   "items": [
+    "Possessing less than 4 ounces is a Class A misdemeanor (up to 1 year in jail, up to $2,500 fine).",
+    "Larger amounts or repeat offenses can be felonies."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Arkansas Medical Marijuana Amendment",
+   "citation": "Ark. Const. amend. 98 (Issue 6, 2016)",
+   "url": "https://www.arkleg.state.ar.us/",
+   "note": "Find the Arkansas Constitution under 'Arkansas Code & Constitution'."
+  },
+  {
+   "name": "Possession penalties",
+   "citation": "Ark. Code Ann. § 5-64-419",
+   "url": "https://www.arkleg.state.ar.us/"
+  }
+ ],
+ "agency": {
+  "name": "Arkansas Department of Health – Medical Marijuana",
+  "url": "https://healthy.arkansas.gov/programs-services/topics/medical-marijuana"
+ },
+ "history": [
+  {
+   "date": "2012-11-06",
+   "title": "Medical measure narrowly fails",
+   "text": "Issue 5 lost with about 49% of the vote.",
+   "type": "setback"
+  },
+  {
+   "date": "2016-11-08",
+   "title": "Issue 6 passes",
+   "text": "About 53% approved Amendment 98, creating the medical program."
+  },
+  {
+   "date": "2019-05",
+   "title": "First dispensary opens"
+  },
+  {
+   "date": "2022-11-08",
+   "title": "Recreational Issue 4 fails",
+   "text": "About 56% voted no on adult-use legalization.",
+   "type": "setback"
+  },
+  {
+   "date": "2024-08",
+   "title": "Medical expansion pulled from ballot",
+   "text": "The Arkansas Supreme Court disqualified Issue 3, which would have expanded the program and allowed home growing.",
+   "type": "setback"
+  }
+ ],
+ "outlook": "Advocates may try again for medical expansion or adult use through future ballot initiatives."
+}

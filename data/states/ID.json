@@ -1,0 +1,69 @@
+{
+ "code": "ID",
+ "name": "Idaho",
+ "status": "illegal",
+ "decriminalized": false,
+ "headline": "No medical program; among the strictest states",
+ "lastVerified": "2026-12-10",
+ "summary": "Idaho has no medical marijuana program and does not allow recreational use. Even CBD products are only legal if they contain zero THC. In November 2026, voters rejected an amendment that would have blocked citizen initiatives on marijuana.",
+ "glance": {
+  "recreational": "No",
+  "medical": "No",
+  "possession": "Any amount is a crime",
+  "homeGrow": "No",
+  "purchase": "None legal",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Penalties",
+   "items": [
+    "3 ounces or less: misdemeanor (up to 1 year in jail and a $1,000 fine).",
+    "More than 3 ounces: felony (up to 5 years). Larger amounts are trafficking with mandatory minimums.",
+    "Possession of a medical marijuana card from another state is not a defense."
+   ]
+  },
+  {
+   "title": "CBD and hemp",
+   "items": [
+    "Idaho only allows hemp products with 0% THC. Many full-spectrum CBD products sold legally elsewhere are illegal in Idaho."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Prohibited acts – possession",
+   "citation": "Idaho Code § 37-2732",
+   "url": "https://legislature.idaho.gov/statutesrules/idstat/title37/t37ch27/sect37-2732/"
+  },
+  {
+   "name": "Marijuana trafficking",
+   "citation": "Idaho Code § 37-2732B",
+   "url": "https://legislature.idaho.gov/statutesrules/idstat/title37/t37ch27/sect37-2732b/"
+  }
+ ],
+ "history": [
+  {
+   "date": "2015",
+   "title": "CBD bill vetoed",
+   "text": "Gov. Butch Otter vetoed a bill allowing CBD oil for children with epilepsy.",
+   "type": "setback"
+  },
+  {
+   "date": "2021",
+   "title": "Anti-legalization amendment fails in House",
+   "text": "SJR 101, which would have banned legalization of most drugs, passed the Senate but not the House."
+  },
+  {
+   "date": "2022",
+   "title": "Medical initiative fails to qualify",
+   "type": "setback"
+  },
+  {
+   "date": "2026-11-03",
+   "title": "Voters reject HJR 4",
+   "text": "About 66% voted against giving the Legislature sole authority over marijuana laws, keeping the citizen initiative path open."
+  }
+ ],
+ "outlook": "With the initiative route still open, advocates may try to put medical cannabis on a future ballot."
+}

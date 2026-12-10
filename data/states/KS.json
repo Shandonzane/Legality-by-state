@@ -1,0 +1,70 @@
+{
+ "code": "KS",
+ "name": "Kansas",
+ "status": "illegal",
+ "decriminalized": false,
+ "headline": "No medical program; limited legal defense for CBD oil",
+ "lastVerified": "2026-12-10",
+ "summary": "Kansas has no medical marijuana program and recreational use is illegal. Possession of any amount is a crime. CBD with no THC is legal, and people with certain conditions have a limited legal defense for low-THC oil.",
+ "glance": {
+  "recreational": "No",
+  "medical": "No program",
+  "possession": "First offense: misdemeanor, up to 6 months",
+  "homeGrow": "No",
+  "purchase": "None legal",
+  "decriminalized": "No"
+ },
+ "sections": [
+  {
+   "title": "Penalties",
+   "items": [
+    "First possession offense: Class B misdemeanor (up to 6 months in jail, $1,000 fine).",
+    "Second offense: Class A misdemeanor (up to 1 year). Third or later: felony.",
+    "Lawrence and Wichita have reduced local penalties."
+   ]
+  },
+  {
+   "title": "CBD and low-THC oil",
+   "items": [
+    "CBD products with 0% THC are legal.",
+    "'Claire and Lola's Law' gives people with certain debilitating conditions a legal defense for possessing CBD oil with up to 5% THC, but there is no legal way to buy it in Kansas."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Unlawful possession of controlled substances",
+   "citation": "K.S.A. 21-5706",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch21/021_057_0006.html"
+  },
+  {
+   "name": "Claire and Lola's Law (THC oil defense)",
+   "citation": "K.S.A. 65-6235",
+   "url": "https://www.ksrevisor.gov/statutes/chapters/ch65/065_062_0035.html"
+  }
+ ],
+ "history": [
+  {
+   "date": "2018",
+   "title": "CBD legalized",
+   "text": "SB 282 allowed CBD products with no THC."
+  },
+  {
+   "date": "2019",
+   "title": "Claire and Lola's Law",
+   "text": "Created a legal defense for low-THC oil for certain patients."
+  },
+  {
+   "date": "2022",
+   "title": "Medical bill passes House",
+   "text": "The Senate did not take it up.",
+   "type": "setback"
+  },
+  {
+   "date": "2026-11",
+   "title": "Medical cannabis a campaign issue",
+   "text": "Legalization was debated in the 2026 governor's race."
+  }
+ ],
+ "outlook": "Medical cannabis bills continue to be introduced; Senate leadership has been the main obstacle."
+}

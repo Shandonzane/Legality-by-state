@@ -1,0 +1,92 @@
+{
+ "code": "NJ",
+ "name": "New Jersey",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2021; up to 6 oz",
+ "lastVerified": "2026-12-10",
+ "summary": "New Jersey voters legalized cannabis in 2020, and sales started in April 2022. Adults 21+ can have up to 6 ounces, the highest limit in the country. Home growing is still not allowed.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "6 oz",
+  "homeGrow": "No",
+  "purchase": "Licensed dispensaries",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "Up to 6 ounces. Stores limit how much you can buy at once."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "Not allowed, even for medical patients. Bills to allow it have not passed."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property and licensed consumption areas where towns allow them. Not in public."
+   ]
+  },
+  {
+   "title": "Underage and employment rules",
+   "items": [
+    "People under 21 caught with cannabis get written warnings, not charges.",
+    "Employers can't fire someone just for off-duty use."
+   ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "Hundreds of thousands of past cases were automatically expunged."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Cannabis Regulatory, Enforcement Assistance, and Marketplace Modernization Act (CREAMMA)",
+   "citation": "P.L. 2021, c. 16; N.J.S.A. 24:6I-31 et seq.",
+   "url": "https://pub.njleg.state.nj.us/Bills/2020/PL21/16_.HTM"
+  },
+  {
+   "name": "Jake Honig Compassionate Use Medical Cannabis Act",
+   "citation": "N.J.S.A. 24:6I-1 et seq.",
+   "url": "https://www.njleg.state.nj.us/"
+  }
+ ],
+ "agency": {
+  "name": "New Jersey Cannabis Regulatory Commission",
+  "url": "https://www.nj.gov/cannabis/"
+ },
+ "history": [
+  {
+   "date": "2010-01",
+   "title": "Medical marijuana law signed"
+  },
+  {
+   "date": "2020-11-03",
+   "title": "Question 1 passes",
+   "text": "About 67% approved a constitutional amendment for legalization."
+  },
+  {
+   "date": "2021-02-22",
+   "title": "Legalization laws signed",
+   "text": "Gov. Phil Murphy signed CREAMMA and decriminalization bills."
+  },
+  {
+   "date": "2022-04-21",
+   "title": "Retail sales begin"
+  },
+  {
+   "date": "2026-01",
+   "title": "New hemp rules",
+   "text": "A new law created a regulatory scheme for hemp-derived cannabinoid products."
+  }
+ ],
+ "outlook": "Home growing bills remain the biggest open question."
+}

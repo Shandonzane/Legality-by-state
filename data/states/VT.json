@@ -1,0 +1,86 @@
+{
+ "code": "VT",
+ "name": "Vermont",
+ "status": "recreational",
+ "decriminalized": false,
+ "headline": "Legal for adults 21+ since 2018",
+ "lastVerified": "2026-12-10",
+ "summary": "Vermont was the first state to legalize possession through its legislature, in 2018. Adults 21+ can carry 1 ounce and grow a few plants. Retail stores opened in 2022.",
+ "glance": {
+  "recreational": "Yes – age 21+",
+  "medical": "Yes",
+  "possession": "1 oz (5 g hash)",
+  "homeGrow": "2 mature + 4 immature per household",
+  "purchase": "Licensed retailers",
+  "decriminalized": "N/A – legal"
+ },
+ "sections": [
+  {
+   "title": "How much you can have",
+   "items": [
+    "1 ounce of cannabis or 5 grams of hash."
+   ]
+  },
+  {
+   "title": "Growing at home",
+   "items": [
+    "2 mature and 4 immature plants per household, in a secure area."
+   ]
+  },
+  {
+   "title": "Where you can use it",
+   "items": [
+    "Private property. Public use brings a civil penalty."
+   ]
+  }
+ ],
+ "laws": [
+  {
+   "name": "Personal possession and cultivation",
+   "citation": "18 V.S.A. § 4230a",
+   "url": "https://legislature.vermont.gov/statutes/section/18/084/04230a"
+  },
+  {
+   "name": "Cannabis Establishments",
+   "citation": "7 V.S.A. ch. 33",
+   "url": "https://legislature.vermont.gov/statutes/chapter/07/033"
+  },
+  {
+   "name": "Therapeutic use of cannabis",
+   "citation": "7 V.S.A. ch. 37",
+   "url": "https://legislature.vermont.gov/statutes/chapter/07/037"
+  }
+ ],
+ "agency": {
+  "name": "Vermont Cannabis Control Board",
+  "url": "https://ccb.vermont.gov"
+ },
+ "history": [
+  {
+   "date": "2004",
+   "title": "Medical marijuana law"
+  },
+  {
+   "date": "2013",
+   "title": "Decriminalization of 1 oz or less"
+  },
+  {
+   "date": "2018-01-22",
+   "title": "H.511 signed",
+   "text": "Vermont became the first state to legalize possession through its legislature."
+  },
+  {
+   "date": "2018-07-01",
+   "title": "Possession becomes legal"
+  },
+  {
+   "date": "2020-10",
+   "title": "Retail market approved (S.54)"
+  },
+  {
+   "date": "2022-10-01",
+   "title": "Retail sales begin"
+  }
+ ],
+ "outlook": "The Cannabis Control Board continues to refine licensing."
+}
