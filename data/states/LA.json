@@ -29,6 +29,13 @@
     "14 grams or less: fine of up to $100, no jail.",
     "More than 14 grams, or repeat offenses: misdemeanor with possible jail time."
    ]
+  },
+  {
+   "title": "Near schools and colleges (2026 law)",
+   "items": [
+    "Since August 1, 2026 (Act 305 / HB 568), smoking or vaping marijuana on or within 2,000 feet of any school property, including college campuses, can bring up to a year in jail and a $1,000 fine.",
+    "This applies to medical marijuana patients as well."
+   ]
   }
  ],
  "laws": [
@@ -46,7 +53,7 @@
  ],
  "agency": {
   "name": "Louisiana Department of Health – Medical Marijuana",
-  "url": "https://ldh.la.gov"
+  "url": "https://ldh.la.gov/page/medical-marijuana"
  },
  "history": [
   {
@@ -74,7 +81,13 @@
   {
    "date": "2024",
    "title": "Oversight moves to Department of Health"
+  },
+  {
+   "date": "2026-05-22",
+   "title": "Penalties increased near schools",
+   "text": "HB 568 added jail time for using marijuana within 2,000 feet of schools and college campuses.",
+   "type": "setback"
   }
  ],
- "outlook": "Recreational bills have been introduced but have not passed."
+ "outlook": "A 2026 proposal to study recreational legalization died in committee, and lawmakers moved toward tougher penalties instead."
 }

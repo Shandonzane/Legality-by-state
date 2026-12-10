@@ -31,13 +31,14 @@
   {
    "title": "Where you can use it",
    "items": [
-    "Private property only. Using in public is a civil violation with a fine."
+    "Private property only. Using cannabis in public or in a moving vehicle is still a criminal offense (misdemeanor)."
    ]
   },
   {
    "title": "Medical program",
    "items": [
-    "Patients 65+ can self-certify, and since 2023 doctors can recommend cannabis for any condition they think it may help."
+    "Since 2024, patients 65+ can self-certify, and doctors can recommend cannabis for any condition they think it may help.",
+    "A 2026 law ('Ryan's Law') will let terminally ill patients use medical cannabis in health care facilities starting May 2027."
    ]
   }
  ],
@@ -45,7 +46,7 @@
   {
    "name": "Delaware Marijuana Control Act",
    "citation": "4 Del. C. ch. 13 (HB 2, 2023)",
-   "url": "https://delcode.delaware.gov/title4/c013/index.html"
+   "url": "https://delcode.delaware.gov/title4/c013/sc01/index.shtml"
   },
   {
    "name": "Personal use and possession (HB 1, 2023)",
@@ -81,11 +82,16 @@
   {
    "date": "2023-04-23",
    "title": "Legalization becomes law",
-   "text": "HB 1 and HB 2 became law without the governor's signature after lawmakers passed them with large margins."
+   "text": "HB 1 (possession) and HB 2 (regulated sales) became law without the governor's signature after lawmakers passed them with large margins. The sales framework took effect August 1, 2023."
   },
   {
    "date": "2025-08-01",
    "title": "Retail sales begin"
+  },
+  {
+   "date": "2026-05-21",
+   "title": "Ryan's Law signed",
+   "text": "Allows terminally ill patients to use medical cannabis in health care facilities (effective 2027)."
   }
  ],
  "outlook": "New retail licenses continue to open; home growing remains a top advocate request."

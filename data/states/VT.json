@@ -3,13 +3,13 @@
  "name": "Vermont",
  "status": "recreational",
  "decriminalized": false,
- "headline": "Legal for adults 21+ since 2018",
+ "headline": "Legal for adults 21+ since 2018; limit raised to 2 oz in 2026",
  "lastVerified": "2026-12-10",
- "summary": "Vermont was the first state to legalize possession through its legislature, in 2018. Adults 21+ can carry 1 ounce and grow a few plants. Retail stores opened in 2022.",
+ "summary": "Vermont was the first state to legalize possession through its legislature, in 2018. Since July 2026, adults 21+ can carry 2 ounces and 10 grams of hash, and can grow a few plants. Retail stores opened in 2022.",
  "glance": {
   "recreational": "Yes – age 21+",
   "medical": "Yes",
-  "possession": "1 oz (5 g hash)",
+  "possession": "2 oz (10 g hash)",
   "homeGrow": "2 mature + 4 immature per household",
   "purchase": "Licensed retailers",
   "decriminalized": "N/A – legal"
@@ -18,7 +18,7 @@
   {
    "title": "How much you can have",
    "items": [
-    "1 ounce of cannabis or 5 grams of hash."
+    "2 ounces of cannabis or 10 grams of hash (doubled by S.278 in 2026). Stores can sell up to 2 ounces per transaction."
    ]
   },
   {
@@ -49,6 +49,11 @@
    "name": "Therapeutic use of cannabis",
    "citation": "7 V.S.A. ch. 37",
    "url": "https://legislature.vermont.gov/statutes/chapter/07/037"
+  },
+  {
+   "name": "Act 176 of 2026 (S.278)",
+   "citation": "Amends 18 V.S.A. § 4230a and 7 V.S.A. § 907",
+   "url": "https://legislature.vermont.gov/Documents/2026/Docs/ACTS/ACT176/ACT176%20As%20Enacted.pdf"
   }
  ],
  "agency": {
@@ -80,6 +85,11 @@
   {
    "date": "2022-10-01",
    "title": "Retail sales begin"
+  },
+  {
+   "date": "2026-06-18",
+   "title": "Possession limit doubled",
+   "text": "Gov. Phil Scott signed S.278, raising the limit to 2 ounces and allowing cannabis events."
   }
  ],
  "outlook": "The Cannabis Control Board continues to refine licensing."

@@ -19,7 +19,7 @@
    "title": "How much you can have",
    "items": [
     "Up to 1 ounce, of which no more than 5 grams can be concentrate.",
-    "Having more than 1 ounce but less than 2.5 ounces is a petty offense (fine only) for a first offense."
+    "Having more than 1 ounce but no more than 2.5 ounces is a petty offense (fine only, up to $300). More than 2.5 ounces is a felony."
    ]
   },
   {
@@ -38,7 +38,7 @@
   {
    "title": "Clearing old records",
    "items": [
-    "Since July 2021, people can petition to expunge past arrests or convictions for possessing up to 2.5 oz or growing up to 6 plants."
+    "Since July 12, 2021, people can petition to expunge past arrests or convictions for possessing up to 2.5 oz or growing up to 6 plants."
    ]
   },
   {
@@ -58,6 +58,11 @@
    "name": "Arizona Medical Marijuana Act (Prop 203)",
    "citation": "A.R.S. § 36-2801 et seq.",
    "url": "https://www.azleg.gov/arsDetail/?title=36"
+  },
+  {
+   "name": "Arizona courts: Prop 207 overview",
+   "citation": "A.R.S. § 36-2852, § 36-2862 (expungement)",
+   "url": "https://www.azcourts.gov/prop207"
   }
  ],
  "agency": {

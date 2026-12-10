@@ -5,11 +5,11 @@
  "decriminalized": false,
  "headline": "No medical program; only low-THC hemp CBD is legal",
  "lastVerified": "2026-12-10",
- "summary": "Indiana has no medical marijuana program and recreational use is illegal. CBD made from hemp with no more than 0.3% THC can be sold. Possession of even small amounts is a criminal misdemeanor.",
+ "summary": "Indiana has no medical marijuana program and recreational use is illegal. CBD made from hemp with no more than 0.3% THC can be sold. Possessing any amount of marijuana is a criminal misdemeanor.",
  "glance": {
   "recreational": "No",
   "medical": "No",
-  "possession": "Under 30 g is a misdemeanor",
+  "possession": "Any amount is a misdemeanor (felony with prior conviction + 30 g or more)",
   "homeGrow": "No",
   "purchase": "None legal (hemp CBD only)",
   "decriminalized": "No"
@@ -18,9 +18,9 @@
   {
    "title": "Penalties",
    "items": [
-    "Less than 30 grams: Class B misdemeanor (up to 180 days in jail, $1,000 fine).",
-    "With a prior drug conviction it becomes a Class A misdemeanor; 30 grams or more with a prior conviction can be a felony.",
-    "Some county prosecutors (such as in Indianapolis) have chosen not to charge small possession cases."
+    "Possession by someone with no prior drug conviction: Class B misdemeanor (up to 180 days in jail, $1,000 fine).",
+    "With a prior drug conviction it becomes a Class A misdemeanor (up to 1 year); 30 grams or more with a prior conviction is a Level 6 felony.",
+    "A 2026 bill to decriminalize up to 2 ounces did not get a vote."
    ]
   },
   {

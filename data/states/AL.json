@@ -20,8 +20,8 @@
    "items": [
     "Patients need a certification from a registered Alabama doctor and a state medical cannabis card.",
     "Qualifying conditions include cancer-related pain or nausea, chronic pain that doesn't respond to other treatment, Crohn's disease, epilepsy or seizure conditions, HIV/AIDS-related nausea, MS, PTSD, Parkinson's, sickle cell anemia, Tourette's, autism, depression and terminal illness.",
-    "Allowed forms: tablets, capsules, tinctures, gummies/cubes, oils, creams, patches, suppositories and nebulizer/inhaler products. Smoking, vaping, raw flower and baked goods are not allowed.",
-    "Patients can buy up to a 70-day supply at a time (limited by daily THC dose the doctor sets)."
+    "Allowed forms: tablets, capsules, tinctures, gummies/cubes, oils, creams, patches, suppositories and nebulizer products. Smoking, vaping, raw flower and baked goods are not allowed.",
+    "Patients can hold up to 70 daily doses at a time (the doctor sets the daily dose)."
    ]
   },
   {
@@ -35,7 +35,8 @@
   {
    "title": "Hemp products",
    "items": [
-    "Hemp-derived CBD is legal. Alabama tightened rules on intoxicating hemp products (like delta-8 and THC drinks) starting January 1, 2026, including a 21+ age limit.",
+    "Since July 1, 2025, smokable hemp products (including hemp flower, pre-rolls and THC vapes) are banned in Alabama; possessing them can be charged as a felony.",
+    "Other hemp THC products are limited to 10 mg THC per serving and 40 mg per package, and since January 1, 2026 can only be sold by licensed retailers to adults 21+.",
     "A federal change to the definition of hemp takes effect December 11, 2026, which removes most intoxicating hemp THC products from federal protection."
    ]
   }
@@ -78,6 +79,11 @@
    "title": "Licensing delays and lawsuits",
    "text": "License awards were voided and re-done several times after legal challenges from applicants, delaying the program for years.",
    "type": "setback"
+  },
+  {
+   "date": "2025-07-01",
+   "title": "Smokable hemp banned",
+   "text": "HB 445 banned smokable hemp products and set up licensing and a 21+ age limit for other hemp THC products."
   },
   {
    "date": "2026-04",

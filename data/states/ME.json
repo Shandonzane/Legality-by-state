@@ -5,12 +5,12 @@
  "decriminalized": false,
  "headline": "Legal for adults 21+ since 2016",
  "lastVerified": "2026-12-10",
- "summary": "Adults 21 and older can have up to 2.5 ounces and grow up to 3 flowering plants. Maine also has one of the most accessible medical programs in the country. A 2026 effort to repeal legalization did not qualify for the ballot.",
+ "summary": "Adults 21 and older can have up to 2.5 ounces and grow up to 6 mature plants. Maine also has one of the most accessible medical programs in the country. A 2026 effort to repeal legalization did not qualify for the ballot.",
  "glance": {
   "recreational": "Yes – age 21+",
   "medical": "Yes (any condition a provider approves)",
   "possession": "2.5 oz (up to 5 g concentrate)",
-  "homeGrow": "3 mature, 12 immature, unlimited seedlings",
+  "homeGrow": "6 mature, 12 immature, unlimited seedlings per adult",
   "purchase": "Licensed adult-use and medical stores",
   "decriminalized": "N/A – legal"
  },
@@ -24,7 +24,7 @@
   {
    "title": "Growing at home",
    "items": [
-    "Up to 3 mature plants, 12 immature plants and unlimited seedlings per adult."
+    "Up to 6 mature plants, 12 immature plants and unlimited seedlings per adult (raised from 3 mature plants in 2023)."
    ]
   },
   {
@@ -43,8 +43,8 @@
  "laws": [
   {
    "name": "Marijuana Legalization Act (adult use)",
-   "citation": "28-B M.R.S.",
-   "url": "https://legislature.maine.gov/statutes/28-B/title28-Bch0sec0.html"
+   "citation": "28-B M.R.S. §§ 1501–1502",
+   "url": "https://legislature.maine.gov/statutes/28-B/title28-Bsec1501.html"
   },
   {
    "name": "Maine Medical Use of Cannabis Act",

@@ -102,7 +102,7 @@
    "name": "Illinois",
    "status": "recreational",
    "decriminalized": false,
-   "headline": "Legal for adults 21+ since 2020",
+   "headline": "Legal for adults 21+ since 2020; possession limits doubled in 2026",
    "lastVerified": "2026-12-10"
   },
   {
@@ -166,7 +166,7 @@
    "name": "Massachusetts",
    "status": "recreational",
    "decriminalized": false,
-   "headline": "Legal for adults 21+ since 2016; voters rejected repeal in 2026",
+   "headline": "Legal for adults 21+ since 2016; limit raised to 2 oz in 2026; repeal rejected",
    "lastVerified": "2026-12-10"
   },
   {
@@ -358,7 +358,7 @@
    "name": "Vermont",
    "status": "recreational",
    "decriminalized": false,
-   "headline": "Legal for adults 21+ since 2018",
+   "headline": "Legal for adults 21+ since 2018; limit raised to 2 oz in 2026",
    "lastVerified": "2026-12-10"
   },
   {

@@ -31,7 +31,9 @@
   {
    "title": "Hemp products",
    "items": [
-    "Tennessee regulates hemp-derived cannabinoid products, which must be sold to adults 21+. Federal hemp changes take effect December 11, 2026."
+    "Since January 1, 2026, hemp products are regulated by the Alcoholic Beverage Commission, and online/direct-to-consumer sales are banned.",
+    "Since July 1, 2026, products with 0.3% or more total THC — including THCA flower — can no longer be sold.",
+    "Federal hemp changes take effect December 11, 2026."
    ]
   }
  ],
@@ -64,6 +66,12 @@
   {
    "date": "2023",
    "title": "Hemp-derived THC regulated"
+  },
+  {
+   "date": "2026-07-01",
+   "title": "THCA hemp ban takes effect",
+   "text": "A 2025 law removed THCA flower and similar products from store shelves.",
+   "type": "setback"
   }
  ],
  "outlook": "Medical bills are filed most years but have not advanced."

@@ -18,7 +18,7 @@
   {
    "title": "Penalties",
    "items": [
-    "3 ounces or less: misdemeanor (up to 1 year in jail and a $1,000 fine).",
+    "3 ounces or less: misdemeanor (up to 1 year in jail and a $1,000 fine). Since July 1, 2025, judges must impose at least a $300 fine on adults.",
     "More than 3 ounces: felony (up to 5 years). Larger amounts are trafficking with mandatory minimums.",
     "Possession of a medical marijuana card from another state is not a defense."
    ]
@@ -57,6 +57,12 @@
   {
    "date": "2022",
    "title": "Medical initiative fails to qualify",
+   "type": "setback"
+  },
+  {
+   "date": "2025-07-01",
+   "title": "Mandatory minimum fine",
+   "text": "A new law requires at least a $300 fine for misdemeanor possession by adults.",
    "type": "setback"
   },
   {

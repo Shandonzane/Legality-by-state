@@ -9,7 +9,7 @@
  "glance": {
   "recreational": "No",
   "medical": "Yes",
-  "possession": "Patients: 3 oz per 30 days. Non-patients: ≤1/2 oz is an infraction",
+  "possession": "Patients: buy 2.5 oz per 30 days, possess up to 3 oz. Non-patients: ≤1/2 oz is an infraction",
   "homeGrow": "No",
   "purchase": "Licensed dispensaries (patients only)",
   "decriminalized": "Yes – 1/2 oz or less"
@@ -19,7 +19,7 @@
    "title": "Medical program",
    "items": [
     "Qualifying conditions include cancer, PTSD, epilepsy, chronic pain, MS, Crohn's, glaucoma, fibromyalgia, migraines, anxiety disorder, autism, terminal illness and others.",
-    "Patients can buy up to 3 ounces of flower every 30 days. Home growing is not allowed."
+    "Patients can buy up to 2.5 ounces of flower every 30 days and possess up to 3 ounces. Home growing is not allowed."
    ]
   },
   {
@@ -55,7 +55,8 @@
   {
    "date": "2018-11-06",
    "title": "Recreational Measure 3 fails",
-   "type": "setback"
+   "type": "setback",
+   "text": "About 59% voted no."
   },
   {
    "date": "2019",
@@ -69,7 +70,8 @@
   {
    "date": "2022-11-08",
    "title": "Recreational Measure 2 fails",
-   "type": "setback"
+   "type": "setback",
+   "text": "About 55% voted no."
   },
   {
    "date": "2024-11-05",

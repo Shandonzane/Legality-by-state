@@ -19,7 +19,7 @@
    "title": "Medical program",
    "items": [
     "Patients with a qualifying condition and a provider's certification can register with the Department of Health.",
-    "Patients can buy up to 4 ounces in 15 days and 8 ounces in 30 days, or grow up to 10 plants.",
+    "Patients can buy up to 4 ounces in 15 days and 8 ounces in 30 days, possess up to 4 ounces, or grow up to 10 plants (any stage) at a registered site.",
     "Visitors with a medical card from another state can apply for a Hawaii out-of-state patient card."
    ]
   },
@@ -34,18 +34,18 @@
  "laws": [
   {
    "name": "Medical Use of Cannabis",
-   "citation": "Haw. Rev. Stat. ch. 329, Part IX",
-   "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329/"
+   "citation": "Haw. Rev. Stat. ch. 329, Part IX (§ 329-121 et seq.)",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329/HRS_0329-0121.htm"
   },
   {
    "name": "Medical Cannabis Dispensary System",
-   "citation": "Haw. Rev. Stat. ch. 329D",
-   "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329D/"
+   "citation": "Haw. Rev. Stat. ch. 329D (dispensing limits: § 329D-13)",
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol06_Ch0321-0344/HRS0329D/HRS_0329D-0013.htm"
   },
   {
    "name": "Promoting a detrimental drug (decriminalization)",
    "citation": "Haw. Rev. Stat. § 712-1249",
-   "url": "https://www.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1249.htm"
+   "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0712/HRS_0712-1249.htm"
   }
  ],
  "agency": {

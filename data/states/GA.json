@@ -5,7 +5,7 @@
  "decriminalized": false,
  "headline": "Medical program expanded in 2026 (no THC cap, vaping allowed, no smoking)",
  "lastVerified": "2026-12-10",
- "summary": "Georgia's medical program used to allow only low-THC oil. A 2026 law (SB 220) removed the 5% THC cap, added more conditions, and allows vaping for registered patients. Smoking is still banned, and recreational use remains illegal.",
+ "summary": "Georgia's medical program used to allow only low-THC oil. A 2026 law (SB 220) removed the 5% THC cap, added more conditions, and lets registered patients buy vape products and flower to vaporize. Smoking is still banned, and recreational use remains illegal.",
  "glance": {
   "recreational": "No",
   "medical": "Yes – registered patients; no smoking",
@@ -19,8 +19,8 @@
    "title": "Medical program",
    "items": [
     "Patients must be certified by a doctor and register with the Georgia Department of Public Health.",
-    "SB 220 (effective July 1, 2026) replaced the 5% THC limit with a 12,000-milligram possession limit and allowed vaporized products; regulators are writing rules for new product types.",
-    "Conditions include cancer, seizure disorders, ALS, MS, Parkinson's, sickle cell disease, Crohn's, PTSD, intractable pain, autism, lupus, and others. The law removed old 'end-stage' requirements for several conditions.",
+    "SB 220 (effective July 1, 2026) replaced the 5% THC limit with a 12,000-milligram possession limit. Vape products and whole-plant flower for vaporizing went on sale July 1, 2026; patients must be 21+ to buy vaporizable products.",
+    "Conditions include cancer (no longer only end-stage), seizure disorders, ALS, MS, Parkinson's, sickle cell disease, inflammatory bowel disease, PTSD, intractable pain, autism, lupus, and others.",
     "Smoking or burning cannabis is still not allowed."
    ]
   },
@@ -48,6 +48,11 @@
    "name": "Possession penalties",
    "citation": "O.C.G.A. §§ 16-13-2, 16-13-30",
    "url": "https://www.legis.ga.gov/"
+  },
+  {
+   "name": "DPH Low THC Oil / Medical Cannabis Registry",
+   "citation": "Patient registration",
+   "url": "https://dph.georgia.gov/low-thc-oil-registry"
   }
  ],
  "agency": {
@@ -77,8 +82,8 @@
   {
    "date": "2026-07-01",
    "title": "Expanded program takes effect",
-   "text": "Georgia joined the states with a comprehensive medical cannabis program."
+   "text": "Vape products and flower for vaporizing became available at dispensaries and approved pharmacies the same day."
   }
  ],
- "outlook": "Regulators are finishing rules for vaporized products. The governor has said he does not support recreational legalization."
+ "outlook": "More dispensary licenses open as patient enrollment grows. The governor has said he does not support recreational legalization."
 }

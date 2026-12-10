@@ -10,7 +10,7 @@
   "recreational": "No",
   "medical": "Yes",
   "possession": "Patients: 3 oz. Non-patients: ≤2 oz is a misdemeanor",
-  "homeGrow": "Patients: at least 2 flowering plants (more with doctor's OK)",
+  "homeGrow": "Patients: 2 flowering + 2 non-flowering plants (more if a practitioner approves)",
   "purchase": "Licensed dispensaries (patients only)",
   "decriminalized": "No"
  },
@@ -19,7 +19,7 @@
    "title": "Medical program",
    "items": [
     "Conditions include cancer, chronic pain, PTSD, epilepsy, MS, Crohn's, ALS, HIV/AIDS and others.",
-    "Patients can have 3 ounces and grow plants at home if their card allows it.",
+    "Patients can have 3 ounces and, if their card allows it, grow at least 2 flowering and 2 non-flowering plants.",
     "South Dakota recognizes medical cards from other states."
    ]
   },
@@ -35,12 +35,12 @@
   {
    "name": "Medical Cannabis (IM 26)",
    "citation": "SDCL ch. 34-20G",
-   "url": "https://sdlegislature.gov/Statutes/34-20G"
+   "url": "https://sdlegislature.gov/Statutes?Statute=34-20G"
   },
   {
    "name": "Possession penalties",
    "citation": "SDCL § 22-42-6",
-   "url": "https://sdlegislature.gov/Statutes/22-42-6"
+   "url": "https://sdlegislature.gov/Statutes?Statute=22-42-6"
   }
  ],
  "agency": {

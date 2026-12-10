@@ -3,13 +3,13 @@
  "name": "Illinois",
  "status": "recreational",
  "decriminalized": false,
- "headline": "Legal for adults 21+ since 2020",
+ "headline": "Legal for adults 21+ since 2020; possession limits doubled in 2026",
  "lastVerified": "2026-12-10",
- "summary": "Illinois was the first state to legalize retail cannabis sales through its legislature. Residents 21+ can have up to 30 grams of flower; visitors can have half that. Only registered medical patients can grow at home.",
+ "summary": "Illinois was the first state to legalize retail cannabis sales through its legislature. A June 2026 law doubled the possession limits: residents 21+ can now have up to 60 grams of flower, and visitors can have half that. Only registered medical patients can grow at home.",
  "glance": {
   "recreational": "Yes – age 21+",
   "medical": "Yes",
-  "possession": "Residents: 30 g flower, 5 g concentrate, 500 mg THC edibles. Visitors: half",
+  "possession": "Residents: 60 g flower, 10 g concentrate, 1,000 mg THC products. Visitors: half",
   "homeGrow": "Medical patients only (5 plants)",
   "purchase": "Licensed dispensaries",
   "decriminalized": "N/A – legal"
@@ -18,8 +18,8 @@
   {
    "title": "How much you can have",
    "items": [
-    "Illinois residents: 30 grams of flower, 5 grams of concentrate and 500 mg of THC in infused products.",
-    "Non-residents: 15 grams flower, 2.5 grams concentrate, 250 mg THC in products."
+    "Illinois residents (since June 2026): 60 grams of flower, 10 grams of concentrate and 1,000 mg of THC in infused products.",
+    "Non-residents: 30 grams of flower, 5 grams of concentrate and 500 mg of THC in products."
    ]
   },
   {
@@ -38,7 +38,14 @@
   {
    "title": "Clearing old records",
    "items": [
-    "The 2019 law led to hundreds of thousands of low-level marijuana records being expunged or pardoned automatically."
+    "The 2019 law led to hundreds of thousands of low-level marijuana records being expunged or pardoned automatically.",
+    "The 2026 law expanded automatic expungement eligibility to past possession of up to 60 grams."
+   ]
+  },
+  {
+   "title": "Hemp products",
+   "items": [
+    "Since November 12, 2026, a new Illinois Hemp Act limits hemp products to 0.4 mg of THC per container, matching the federal change."
    ]
   }
  ],
@@ -52,6 +59,11 @@
    "name": "Compassionate Use of Medical Cannabis Program Act",
    "citation": "410 ILCS 130",
    "url": "https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=3503&ChapterID=35"
+  },
+  {
+   "name": "SB 3222 (2026) – IDFPR fact sheet",
+   "citation": "Amends 410 ILCS 705/10-10",
+   "url": "https://idfpr.illinois.gov/content/dam/soi/en/web/idfpr/forms/cannabis/sb-3222-fact-sheet.pdf"
   }
  ],
  "agency": {
@@ -81,6 +93,11 @@
    "date": "2020-12-31",
    "title": "Mass pardons",
    "text": "The governor pardoned over 9,000 low-level convictions; hundreds of thousands of arrest records were expunged."
+  },
+  {
+   "date": "2026-06-12",
+   "title": "Possession limits doubled",
+   "text": "Gov. Pritzker signed SB 3222, which also allowed drive-through sales and restricted intoxicating hemp."
   }
  ],
  "outlook": "Lawmakers have repeatedly considered allowing home growing for all adults."

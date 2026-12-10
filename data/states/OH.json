@@ -5,7 +5,7 @@
  "decriminalized": false,
  "headline": "Legal for adults 21+ since 2023; Legislature revised the law in 2026",
  "lastVerified": "2026-12-10",
- "summary": "Ohio voters legalized cannabis for adults in 2023, and sales began in August 2024. In 2026, a new state law (SB 56) changed parts of the voter-approved law, including rules on sharing and intoxicating hemp. Adults 21+ can have up to 2.5 ounces and grow plants at home.",
+ "summary": "Ohio voters legalized cannabis for adults in 2023, and sales began in August 2024. A 2026 state law (SB 56) rewrote parts of the voter-approved law, including tighter rules on where you can smoke, sharing, and out-of-state products. Adults 21+ can have up to 2.5 ounces and grow plants at home.",
  "glance": {
   "recreational": "Yes – age 21+",
   "medical": "Yes",
@@ -18,33 +18,33 @@
   {
    "title": "How much you can have",
    "items": [
-    "2.5 ounces of plant material and 15 grams of extract."
+    "2.5 ounces of plant material and 15 grams of extract.",
+    "Under SB 56, possessing adult-use marijuana bought outside Ohio is a crime."
    ]
   },
   {
    "title": "Growing at home",
    "items": [
-    "6 plants per adult, max 12 per residence, at your primary residence and out of view.",
-    "SB 56 bans home growing in places like halfway houses and recovery residences."
+    "6 plants per adult, max 12 per residence, at your primary residence and out of view. Going over these limits is now a criminal offense.",
+    "Home growing is banned in places like childcare homes, halfway houses and rentals whose lease prohibits it."
    ]
   },
   {
-   "title": "Sharing and buying",
+   "title": "Sharing",
    "items": [
-    "Under SB 56, adults may share with another adult only at a private residence and for free.",
-    "Intoxicating hemp products may only be sold in licensed dispensaries, with a temporary exception for THC drinks through December 31, 2026."
+    "Adults may share up to the possession limit with another adult only at a private residence and for free."
    ]
   },
   {
    "title": "Where you can use it",
    "items": [
-    "Private property. Public use is illegal. Landlords and employers can ban it."
+    "Smoking or vaporizing adult-use cannabis is only allowed in a private residence (and landlords can ban it). Public use is illegal."
    ]
   },
   {
-   "title": "Clearing old records",
+   "title": "Hemp products",
    "items": [
-    "SB 56 lets people expunge convictions for possessing amounts that are now legal."
+    "SB 56 bans the sale of intoxicating hemp products outside licensed dispensaries, in line with the federal hemp change."
    ]
   }
  ],
@@ -57,7 +57,7 @@
   {
    "name": "SB 56 (136th General Assembly)",
    "citation": "Effective March 20, 2026",
-   "url": "https://www.legislature.ohio.gov/legislation/136/sb56"
+   "url": "https://www.legislature.ohio.gov/legislation/legislation-documents?id=GA136-SB-56"
   }
  ],
  "agency": {
@@ -91,8 +91,8 @@
   {
    "date": "2026-03-20",
    "title": "SB 56 takes effect",
-   "text": "The Legislature revised the voter-passed law. A referendum effort to repeal the changes began collecting signatures."
+   "text": "The Legislature's rewrite of the voter-passed law took effect after a referendum campaign to block it fell short of signatures."
   }
  ],
- "outlook": "Watch for a possible citizen referendum on SB 56's changes and federal hemp rules."
+ "outlook": "With the referendum effort over, further changes would come from the Legislature or a new ballot initiative."
 }

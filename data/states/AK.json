@@ -10,7 +10,7 @@
   "recreational": "Yes – age 21+",
   "medical": "Yes",
   "possession": "1 oz",
-  "homeGrow": "6 plants per adult (3 flowering), 12 per home",
+  "homeGrow": "6 plants per adult (3 flowering); 12 per home (6 flowering)",
   "purchase": "Licensed retail stores",
   "decriminalized": "N/A – legal"
  },
@@ -32,7 +32,7 @@
   {
    "title": "Growing at home",
    "items": [
-    "Up to 6 plants per adult, no more than 3 flowering at once, with a cap of 12 plants per household.",
+    "Up to 6 plants per adult, no more than 3 flowering at once. A home can have no more than 12 plants (6 flowering), no matter how many adults live there.",
     "Plants must be out of public view and secured."
    ]
   },
@@ -49,13 +49,19 @@
    "items": [
     "Driving while impaired by marijuana is a DUI. Open containers in a vehicle are not allowed."
    ]
+  },
+  {
+   "title": "Clearing old records",
+   "items": [
+    "A 2026 law (HB 239) lets people with past low-level marijuana convictions ask to have those records kept private. Starting January 1, 2028, sealing becomes automatic."
+   ]
   }
  ],
  "laws": [
   {
    "name": "Regulation of Marijuana (Ballot Measure 2)",
    "citation": "Alaska Stat. ch. 17.38",
-   "url": "https://www.akleg.gov/basis/statutes.asp#17.38"
+   "url": "https://www.commerce.alaska.gov/web/Portals/9/pub/MCB/StatutesAndRegulations/AS17.38.pdf"
   },
   {
    "name": "Medical Uses of Marijuana",
@@ -102,7 +108,12 @@
    "date": "2019",
    "title": "On-site consumption approved",
    "text": "Regulators adopted rules letting licensed stores offer consumption areas."
+  },
+  {
+   "date": "2026-06",
+   "title": "Record sealing law",
+   "text": "HB 239 became law without the governor's signature, letting people seal old low-level marijuana convictions."
   }
  ],
- "outlook": "The legal market is mature. Recent debate focuses on taxes and on-site consumption rules rather than legality."
+ "outlook": "Debate now centers on taxes and on-site consumption. Automatic record sealing begins in 2028."
 }

@@ -3,13 +3,13 @@
  "name": "Massachusetts",
  "status": "recreational",
  "decriminalized": false,
- "headline": "Legal for adults 21+ since 2016; voters rejected repeal in 2026",
+ "headline": "Legal for adults 21+ since 2016; limit raised to 2 oz in 2026; repeal rejected",
  "lastVerified": "2026-12-10",
- "summary": "Adults 21+ can carry up to 1 ounce and keep up to 10 ounces at home. Home growing is allowed. In November 2026, about 76% of voters rejected a ballot question to repeal adult-use sales.",
+ "summary": "Adults 21+ can carry up to 2 ounces (raised from 1 ounce in April 2026) and keep up to 10 ounces at home. Home growing is allowed. In November 2026, about 76% of voters rejected a ballot question to repeal adult-use sales.",
  "glance": {
   "recreational": "Yes – age 21+",
   "medical": "Yes",
-  "possession": "1 oz in public; 10 oz at home",
+  "possession": "2 oz in public; 10 oz at home",
   "homeGrow": "6 plants per adult; 12 per home",
   "purchase": "Licensed retailers",
   "decriminalized": "N/A – legal"
@@ -18,7 +18,8 @@
   {
    "title": "How much you can have",
    "items": [
-    "1 ounce (or 5 grams of concentrate) in public, up to 10 ounces at home locked away."
+    "2 ounces (no more than 5 grams of concentrate) in public, up to 10 ounces at home locked away.",
+    "Having more than 2 but less than 3 ounces is a civil fine of up to $100."
    ]
   },
   {
@@ -43,7 +44,7 @@
  "laws": [
   {
    "name": "Adult Use of Marijuana",
-   "citation": "M.G.L. ch. 94G",
+   "citation": "M.G.L. ch. 94G (§ 7 personal use, amended by St. 2026, c. 65)",
    "url": "https://malegislature.gov/Laws/GeneralLaws/PartI/TitleXV/Chapter94G"
   },
   {
@@ -78,6 +79,11 @@
   {
    "date": "2024-03",
    "title": "Mass pardon of possession convictions"
+  },
+  {
+   "date": "2026-04-19",
+   "title": "Possession limit doubled",
+   "text": "Gov. Healey signed H.5350, raising the limit to 2 ounces and restructuring the Cannabis Control Commission."
   },
   {
    "date": "2026-11-03",
